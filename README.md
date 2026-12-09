@@ -27,7 +27,7 @@ flowchart TD
     K5["<b>K5 · the Choi corner</b><br/>complete positivity, through<br/>the Choi–Jamiołkowski map<br/><i>clauses 29–32</i>"]
     FE["<b>The far end</b><br/>effects, states and the trace rule<br/>p = tr(ρE), as a target"]
 
-    W["<b>The one world of record</b><br/>a cubic lattice with ℤ₄ gauge links:<br/>the tube form, a quarter flux quantum<br/>through one plaquette in each 2×2 cell"]
+    W["<b>The one world of record</b><br/>a cubic lattice with ℤ₄ gauge links:<br/>the tube form, a quarter flux quantum<br/>through one plaquette in each 2×2 cell<br/>(derived on records 134–138)"]
     K3C["<b>The K3 chain</b><br/>from the re-entering mark<br/>to the complex unit"]
     ASM["<b>The assembly theorem</b><br/>from the mark to the far end,<br/>at every situation, no open condition"]
     CALLS["<b>33 rulings, readings and inputs</b><br/>behind the chain's seven ends<br/>(BASIS 31)"]
@@ -41,22 +41,40 @@ flowchart TD
     CALLS --> W
     CALLS --> K3C
 
-    classDef typed fill:#e3f4e1,stroke:#3c8a3a,color:#123;
-    classDef target fill:#f4f4f4,stroke:#777,color:#222;
-    classDef supplied fill:#fff6d6,stroke:#b38f00,color:#332;
-    classDef inputs fill:#efe6fb,stroke:#6b4fa0,color:#213;
-    class K1,K2,K3C,ASM typed;
-    class K3,K4,K5,FE target;
-    class W,CALLS supplied;
+    classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
+    classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
+    classDef rulings fill:#fff3c4,stroke:#b38600,stroke-width:2px,color:#3a2e00;
+    classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
+    classDef target fill:#ffffff,stroke:#666,stroke-width:2px,stroke-dasharray:5 4,color:#222;
+    classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
+    class K1,K2,K3 proved;
+    class K3C,ASM,W onrulings;
+    class CALLS rulings;
+    class K4,K5 open;
+    class FE target;
     class IN inputs;
+    subgraph KEY["Key"]
+        direction LR
+        k1["Proved in Lean"]:::proved
+        k2["Proved on the author's rulings"]:::onrulings
+        k3["Rulings, readings, inputs taken as given"]:::rulings
+        k4["Not yet typed"]:::open
+        k5["Paper 5's target"]:::target
+        k6["The six inputs"]:::inputs
+    end
+    KEY ~~~ IN
 ```
 
-| Colour | Meaning |
-|---|---|
-| green | typed and proved in Lean |
-| grey | Paper 5's stage, typed as stated, for any fragment, with named hypotheses |
-| yellow | supplied, or resting on the author's rulings |
-| purple | in the inputs file; nothing in the chain is derived from it yet |
+| | Colour | Meaning |
+|---|---|---|
+| 🟩 | green | **Proved in Lean**, as stated, for any fragment of the world. Any hypotheses it takes are named in the statement. |
+| 🟦 | blue | **Proved in Lean on the author's rulings**: holds in the supplied one world, or rests on rulings and readings the count behind the ends lists. |
+| 🟨 | yellow | **The author's rulings, readings and inputs**, taken as given. These are what the chain stands on. |
+| 🟥 | red | **Not yet typed** in Lean for an arbitrary fragment. |
+| ⬜ | white, dashed | **Paper 5's target**: the statement the chain aims at. |
+| 🟪 | purple | **The six inputs** (FOUNDATION_INPUTS). Nothing in the chain is derived from them yet. |
+
+The same colours mean the same thing on every page.
 
 **Read it this way.** In the one world, a supplied lattice world, every stage is met and the assembly theorem reaches the far end with no open condition. For an arbitrary fragment of the world, K1 and K2 are typed with named hypotheses. K3 is reached at one place through the K3 chain. The routes through K4 and K5 to the far end are not typed. Each stage has a page under `Boards/`; [K4](Boards/K4) is the first written in full.
 

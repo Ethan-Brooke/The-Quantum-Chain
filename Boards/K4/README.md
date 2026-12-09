@@ -30,13 +30,38 @@ flowchart TD
     R499 --> TF
     R501 -.-> CK
 
-    classDef typed fill:#e3f4e1,stroke:#3c8a3a,color:#123;
-    classDef result fill:#dcecff,stroke:#2f5f9e,color:#123;
-    classDef pending fill:#f4f4f4,stroke:#999,color:#333,stroke-dasharray: 4 3;
-    class R492,R493,R495,R500,R497,R499,R501,R503,R504 typed;
-    class TF result;
-    class CK pending;
+    classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
+    classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
+    classDef rulings fill:#fff3c4,stroke:#b38600,stroke-width:2px,color:#3a2e00;
+    classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
+    classDef target fill:#ffffff,stroke:#666,stroke-width:2px,stroke-dasharray:5 4,color:#222;
+    classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
+    class R492,R493,R497,R501,R503 proved;
+    class R495,R500,R499,R504,TF onrulings;
+    class CK proved;
+    style CK stroke-dasharray:5 4
+    subgraph KEY["Key"]
+        direction LR
+        k1["Proved in Lean"]:::proved
+        k2["Proved on the author's rulings"]:::onrulings
+        k3["Rulings, readings, inputs taken as given"]:::rulings
+        k4["Not yet typed"]:::open
+        k5["Paper 5's target"]:::target
+        k6["The six inputs"]:::inputs
+    end
+    KEY ~~~ R492
 ```
+
+| | Colour | Meaning |
+|---|---|---|
+| 🟩 | green | **Proved in Lean**, as stated, for any fragment of the world. Any hypotheses it takes are named in the statement. |
+| 🟦 | blue | **Proved in Lean on the author's rulings**: holds in the supplied one world, or rests on rulings and readings the count behind the ends lists. |
+| 🟨 | yellow | **The author's rulings, readings and inputs**, taken as given. These are what the chain stands on. |
+| 🟥 | red | **Not yet typed** in Lean for an arbitrary fragment. |
+| ⬜ | white, dashed | **Paper 5's target**: the statement the chain aims at. |
+| 🟪 | purple | **The six inputs** (FOUNDATION_INPUTS). Nothing in the chain is derived from them yet. |
+
+The same colours mean the same thing on every page. A dashed green box is proved but not yet in this repository.
 
 ## The setting
 
