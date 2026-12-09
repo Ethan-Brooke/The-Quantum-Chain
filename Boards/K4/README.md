@@ -114,10 +114,29 @@ Symbols follow [NOTATION.md](../../NOTATION.md): lattice gauge theory for the li
 
 **The physics.** Reversing every link is complex conjugation of the dynamics: it swaps $i$ with $-i$. No real quantity can tell the two apart, but the imaginary part of a three-point invariant can, and it changes sign. The hand is therefore the observable that says which complex structure a site uses. Clause 27 asks exactly this: two systems joined must use the same $i$.
 
-**The math, step by step** (row 497, statements 1 to 3):
-1. A mirrored field ticks as the field through $\bar n$, a quarter turn back.
-2. So each read through $\bar n$ is a unit times the conjugate of the read through $n$, and each table is the conjugate of its partner.
-3. Hence $\Delta[\bar n] = \overline{\Delta[n]}$, and the imaginary part changes sign.
+**The math, step by step.** Let $D=\operatorname{diag}(1,-1)$.
+
+1. **Conjugating the links conjugates the reads** (`tick_mirF`, `readRow_negL`). The mirror map, which conjugates $\psi_+$, negates and conjugates $\psi_-$, and multiplies by a site-dependent power of $i$, carries a tick through $n$ to a tick through $\bar n$, a quarter turn back. So for every word of ticks, every pair of sites and either side, there is a unit $\varepsilon$ with
+   ```math
+   r[n] \;=\; \varepsilon\, D\, \overline{r[\bar n]}, \qquad |\varepsilon| = 1 .
+   ```
+2. **So each table is conjugated, with its off-diagonal entries reversed** (`table_negL`):
+   ```math
+   T_{ij}[n] = \overline{r_i[n]}\,r_j[n] = |\varepsilon|^2 D_{ii}D_{jj}\,\overline{T_{ij}[\bar n]},
+   \qquad
+   T[n] = D\,\overline{T[\bar n]}\,D .
+   ```
+3. **The $D$'s cancel in a product of three, leaving the conjugate** (`trace_turned`). Since $D^2=1$,
+   ```math
+   \Delta[n] = \operatorname{tr}\big(D\overline{T_1}D\cdot D\overline{T_2}D\cdot D\overline{T_3}D\big)
+   = \operatorname{tr}\big(\overline{T_1}\,\overline{T_2}\,\overline{T_3}\big)
+   = \overline{\Delta[\bar n]} .
+   ```
+4. **So the hand changes sign** (`hand_turned`): $h[n] = \operatorname{Im}\overline{\Delta[\bar n]} = -h[\bar n]$.
+
+The same step shows that a unitary change of basis, $T\mapsto VTV^{*}$ on all three, leaves $\Delta$ and so $h$ unchanged.
+
+**Checked numerically.** On 200 random link fields, with random words, sites and sides, step 1 and the sign change of step 4 agree exactly with a direct simulation ([`checks/check_k4_cards_1_3.py`](checks/check_k4_cards_1_3.py), sha256 `41548675…`).
 
 **In Lean:** `APFOne.TheHandOfAPlace.through_the_links_turned_over_every_hand_of_three_tables_is_reversed`; `a_unitary_table_on_both_sides_leaves_the_hand`.
 
@@ -199,12 +218,34 @@ Y = \overline{U_{12}(x)} = i^{-F_{12}(x)}.
 > - $K$ is the flux pattern of rows 495 and 496: A2's cheapest, with the unit seen at every site;
 > - in the tube form, $F_{12}(x)=1$ exactly when $x_1$ and $x_2$ are both even, and $F_{12}(x)=0$ otherwise. That is one quarter flux quantum in every $2\times2$ cell, threading straight tubes along axis 3.
 
-**The physics.** Every site must see a complex unit (card 2), so every site needs an odd flux beside it. Flux costs records. The cheapest way to put an odd plaquette beside every site is one per $2\times2$ cell, and homogeneity and closure in space line the plaquettes up into straight flux tubes. Homogeneity still allows two arrangements: one chirality for the whole world, or a checkerboard of opposite chiralities. Card 1 separates them. Under the checkerboard, a neighbouring cell reads $-i$ where this one reads $i$, so clause 27 fails. The tube form is left.
+**The physics.** Every site must see a complex unit (card 2), so every site needs an odd flux beside it. Flux costs records. The cheapest way to put an odd plaquette beside every site is one per $2\times2$ cell, and homogeneity and closure in space line those plaquettes up into straight flux tubes. Homogeneity still allows two arrangements: one chirality for the whole world, or a checkerboard of opposite chiralities. Card 1 separates them. Under the checkerboard, a neighbouring cell reads $-i$ where this one reads $i$, so clause 27 fails. The tube form is left.
 
-**In Lean:**
-- `APFOne.TubesInSpace.in_space_every_place_alike_closure_the_unit_at_every_place_by_loops_holds_or_knocks_and_A2s_least_price_give_no_hold_no_knock_K_and_the_tube_array` (row 504);
-- `one_hand_for_the_world_or_the_checkerboard` (row 500);
-- row 499, for clause 27 under the checkerboard.
+**The math, step by step** (rows 500 and 504, with 497 and 499):
+
+1. **Each site's cost counts its odd plaquettes** (`the_price_of_a_place_is_a_quarter_just_where_it_has_one_loop_square_no_hold_and_no_knock`, `with_a_loop_square_a_hold_or_a_knock_at_a_place_its_price_is_at_least_a_quarter`). A site is a corner of four plaquettes in each plane, and each odd plaquette costs $\tfrac14$ at each corner. So
+   ```math
+   \kappa(x) \;=\; \tfrac14\,\#\{\text{odd plaquettes at } x\} \;+\; (\text{holds and knocks at } x),
+   ```
+   and $\kappa(x)\ge\tfrac14$ wherever the site has its unit from a plaquette, a standing hold or a knock. Equality holds exactly when there is one odd plaquette and neither of the others.
+2. **Holds are all or none** (`every_place_alike_keeping_which_places_hold_makes_them_all_or_none`). If every site is alike, including in which sites hold, then no site holds or every site does. A world of standing holds pays at every site, as well as for the unit.
+3. **The least cost everywhere is $K$** (`with_holds_and_knocks_priced_A2s_price_is_at_least_a_quarter_everywhere_and_a_quarter_everywhere_just_where_K_holds_with_no_hold_and_no_knock`):
+   ```math
+   \kappa \equiv \tfrac14 \;\iff\; K,\ \text{no hold, no knock}.
+   ```
+4. **$K$ with closure and homogeneity gives straight tubes** (row 500, `one_hand_for_the_world_or_the_checkerboard`). With one plaquette of odd flux across axis 3, the quarter turn about it keeps every count. So no tube runs across axes 1 or 2, every section is the same array at every height, and every count is $F$ or $-F$. Two patterns remain: one chirality everywhere, or chiralities alternating as a checkerboard of cells.
+5. **Clause 27 removes the checkerboard** (row 497, statements 7 to 10; row 499). Moving one cell over, the checkerboard becomes its own conjugate, $n(x+2\hat2) = \bar n(x)$. So by card 1 every hand changes sign there,
+   ```math
+   h(x + 2\hat2) \;=\; -\,h(x) \quad\text{(checkerboard)},
+   \qquad
+   h(x + 2\hat2) \;=\; h(x) \quad\text{(tube form)},
+   ```
+   and every real map carrying one cell's words to the next sends $i$ to $-i$. The two cells do not share one $i$.
+6. **The tube form meets every condition** (`the_tube_form_with_no_hold_and_no_knock_is_every_place_alike_and_its_price_is_a_quarter_everywhere`). Its $F_{12}$ is $1$ exactly on the plaquettes whose lower corner has $x_1$ and $x_2$ even. So every site is a corner of exactly one odd plaquette, and $\kappa\equiv\tfrac14$.
+
+**Checked numerically** ([`checks/check_k4_cards_1_3.py`](checks/check_k4_cards_1_3.py)):
+- the tube form's $F_{12}$ is $1$ exactly on the even plaquettes;
+- every site is a corner of exactly one odd plaquette;
+- the east hand is $-2$ at the origin and $-2$ one cell over under the tube form, but $-2$ and $+2$ under the checkerboard.
 
 **What this card does not claim:** that the rulings it rests on follow from the six inputs, or that K4 holds for an arbitrary fragment.
 
