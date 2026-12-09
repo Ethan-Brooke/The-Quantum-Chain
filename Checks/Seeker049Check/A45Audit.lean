@@ -1,0 +1,27 @@
+import A45Price
+#print axioms Seeker.Reuse045.upper45
+#print axioms Seeker.Reuse045.use45
+#print axioms Seeker.Reuse045.phase45
+#print axioms Seeker.Reuse045.physical45
+#print axioms Seeker.Reuse045.allFamilies45
+#print axioms Seeker.Reuse045.noExtra45
+#print axioms Seeker.Reuse045.equal45
+#print axioms Seeker.Reuse045.paid45
+#print axioms Seeker.Reuse045.append45
+#print axioms Seeker.Reuse045.write45
+#print axioms Seeker.Reuse045.track45
+#print axioms Seeker.Reuse045.reproduce45
+#print axioms Seeker.Reuse045.flatten45
+#print axioms Seeker.Reuse045.constant45
+#print axioms Seeker.Reuse045.mem45
+#print axioms Seeker.Reuse045.same45
+#print axioms Seeker.Reuse045.noDecoder45
+#print axioms Seeker.Reuse045.noDemand45
+#print axioms Seeker.Reuse045.occupied45
+#print axioms Seeker.Reuse045.pairGuard45
+#print axioms Seeker.Reuse045.feedback45
+#print axioms Seeker.Reuse045.decision45
+#print axioms Seeker.Reuse045.guard45
+#print axioms Seeker.Reuse045.lowerBound45
+#print axioms Seeker.Reuse045.oneStep45
+#print axioms Seeker.Reuse045.sharp45

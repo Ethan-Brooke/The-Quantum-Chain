@@ -1,0 +1,19 @@
+import C47Prior
+#print axioms Seeker.Filter047.check47
+#print axioms Seeker.Filter047.remMul47
+#print axioms Seeker.Filter047.remAdd47
+#print axioms Seeker.Filter047.avoid47
+#print axioms Seeker.Filter047.list47
+#print axioms Seeker.Filter047.ratio47
+#print axioms Seeker.Filter047.repeated47
+#print axioms Seeker.Filter047.through47
+#print axioms Seeker.Filter047.clear47
+#print axioms Seeker.Filter047.direct47
+#print axioms Seeker.Filter047.length47
+#print axioms Seeker.Filter047.needsMove47
+#print axioms Seeker.Filter047.prior47
+#print axioms Seeker.Filter047.restrict47
+#print axioms Seeker.Filter047.reduce47
+#print axioms Seeker.Filter047.coarse47
+#print axioms Seeker.Filter047.stepCount47
+#print axioms Seeker.Filter047.earlier47

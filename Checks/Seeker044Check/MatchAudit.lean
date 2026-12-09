@@ -1,0 +1,34 @@
+import MatchService
+import MatchDecision
+#print axioms Seeker.ClosureTest.finishData
+#print axioms Seeker.ClosureTest.runAt
+#print axioms Seeker.ClosureTest.firstNecessary
+#print axioms Seeker.ClosureTest.secondTest
+#print axioms Seeker.ClosureTest.altEntry
+#print axioms Seeker.ClosureTest.sameHome
+#print axioms Seeker.ClosureTest.sameThree
+#print axioms Seeker.ClosureTest.sameIdentity
+#print axioms Seeker.ClosureTest.closureAlt
+#print axioms Seeker.ClosureTest.spanAll
+#print axioms Seeker.ClosureTest.sameFullAlgebra
+#print axioms Seeker.ClosureTest.bothRows
+#print axioms Seeker.ClosureTest.scaleHome
+#print axioms Seeker.ClosureTest.response
+#print axioms Seeker.ClosureTest.portNorm
+#print axioms Seeker.ClosureTest.responseNorm
+#print axioms Seeker.ClosureTest.vanished
+#print axioms Seeker.ClosureTest.active
+#print axioms Seeker.ClosureTest.bIff
+#print axioms Seeker.ClosureTest.ports
+#print axioms Seeker.ClosureTest.portEntry
+#print axioms Seeker.ClosureTest.nextByEntry
+#print axioms Seeker.ClosureTest.tableAlt
+#print axioms Seeker.ClosureTest.keptAlt
+#print axioms Seeker.ClosureTest.serveTwice
+#print axioms Seeker.ClosureTest.sameRoomAux
+#print axioms Seeker.ClosureTest.sameRoomB
+#print axioms Seeker.ClosureTest.sameData
+#print axioms Seeker.ClosureTest.entries
+#print axioms Seeker.ClosureTest.differentNext
+#print axioms Seeker.ClosureTest.noDecoder
+#print axioms Seeker.ClosureTest.boundary223

@@ -1,0 +1,37 @@
+import FlightEdge
+import FlightOutput
+#print axioms Seeker.CommonFlight.oneOrigin
+#print axioms Seeker.CommonFlight.bothCells
+#print axioms Seeker.CommonFlight.otherCells
+#print axioms Seeker.CommonFlight.twelveOn
+#print axioms Seeker.CommonFlight.twelveOff
+#print axioms Seeker.CommonFlight.sumBack
+#print axioms Seeker.CommonFlight.readSum
+#print axioms Seeker.CommonFlight.noExtra
+#print axioms Seeker.CommonFlight.tablePair
+#print axioms Seeker.CommonFlight.paths
+#print axioms Seeker.CommonFlight.witness
+#print axioms Seeker.CommonFlight.cancels
+#print axioms Seeker.CommonFlight.sameReaderDark
+#print axioms Seeker.CommonFlight.otherReaderBright
+#print axioms Seeker.CommonFlight.scaledCut
+#print axioms Seeker.CommonFlight.scaledRead
+#print axioms Seeker.CommonFlight.realGain
+#print axioms Seeker.CommonFlight.bright
+#print axioms Seeker.CommonFlight.dark
+#print axioms Seeker.CommonFlight.serve
+#print axioms Seeker.CommonFlight.entireBill
+#print axioms Seeker.CommonFlight.offFibre
+#print axioms Seeker.CommonFlight.edgeOnly
+#print axioms Seeker.CommonFlight.firstThree
+#print axioms Seeker.CommonFlight.justCenter
+#print axioms Seeker.CommonFlight.localBoth
+#print axioms Seeker.CommonFlight.onlyOneChange
+#print axioms Seeker.CommonFlight.seedSize
+#print axioms Seeker.CommonFlight.coordinates
+#print axioms Seeker.CommonFlight.exactPacket
+#print axioms Seeker.CommonFlight.fixedReceiver
+#print axioms Seeker.CommonFlight.asBuilt
+#print axioms Seeker.CommonFlight.samePost
+#print axioms Seeker.CommonFlight.identicalFinish
+#print axioms Seeker.CommonFlight.nativeTrial

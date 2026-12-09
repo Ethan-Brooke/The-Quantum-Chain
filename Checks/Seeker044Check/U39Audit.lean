@@ -1,0 +1,24 @@
+import U39Receipt
+#print axioms Seeker.Fixed039.keptGrid
+#print axioms Seeker.Fixed039.first39
+#print axioms Seeker.Fixed039.retry39
+#print axioms Seeker.Fixed039.second39
+#print axioms Seeker.Fixed039.shared39
+#print axioms Seeker.Fixed039.live39
+#print axioms Seeker.Fixed039.moves39
+#print axioms Seeker.Fixed039.common39
+#print axioms Seeker.Fixed039.absolute39
+#print axioms Seeker.Fixed039.relative39
+#print axioms Seeker.Fixed039.seen39
+#print axioms Seeker.Fixed039.inside39
+#print axioms Seeker.Fixed039.negativeFirst
+#print axioms Seeker.Fixed039.controlLaw
+#print axioms Seeker.Fixed039.negativeGrid
+#print axioms Seeker.Fixed039.validControl
+#print axioms Seeker.Fixed039.negativeRun
+#print axioms Seeker.Fixed039.phaseControl
+#print axioms Seeker.Fixed039.equalPower
+#print axioms Seeker.Fixed039.bothSigns
+#print axioms Seeker.Fixed039.noReader39
+#print axioms Seeker.Fixed039.persists39
+#print axioms Seeker.Fixed039.hidden39

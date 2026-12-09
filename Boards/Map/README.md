@@ -1,0 +1,58 @@
+# The full quantum chain: K1 to the far end (the map)
+
+Paper 5's five stages (K1 the score, K2 the readout algebra, K3 the quarter turn, K4 two systems together, K5 the Choi corner) and the far end (effects, states, the trace rule). Its entries are the assembly theorems (from the mark to the far end as ruled, in the one world), the theorem of record under the tube form taken clause by clause, the bridge, and the far end's targets.
+
+**Build this board alone:** `lake build Boards.Map.Board`. That builds its 26 entry modules and the 636 tree modules they import, and nothing else of the tree.
+
+- `Board.lean`: imports the entry modules.
+- `FILES.txt`: every module of the closure, with its path and sha256. Entry modules are marked.
+- `Audit.lean` and `Audit.out`: the axioms of every theorem in the closure, by `#auditModules` (`Boards/Audit`).
+
+## Axiom audit
+
+```
+modules: 636; theorems audited: 8335
+7 on [Classical.choice, Quot.sound]
+6464 on [Classical.choice, Quot.sound, propext]
+28 on [Quot.sound]
+596 on [Quot.sound, propext]
+543 on [propext]
+19 on [Classical.choice]
+678 on []
+outside the standard three: 0 []
+```
+
+Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. None uses sorryAx or any other axiom.
+
+## Entry modules
+
+- `Theorems.Thm_APFAssembly_from_the_mark_to_the_far_end_as_ruled_for_the_one_world_the_theorem_of_record_and_at_every_situation_the_far_end_as_ruled_with_no_open_condition`
+- `Theorems.Thm_APFAssembly_from_the_mark_to_the_far_end_as_ruled_on_rank_four_for_the_one_worlds_joint_where_the_carriers_share_a_parity_with_the_effect_and_measurement_clauses_named`
+- `Theorems.Thm_APFAssembly_from_the_mark_to_the_far_end_as_ruled_the_theorem_of_record_and_at_every_place_items_i_to_vi_KRank_KTensor_and_the_state_clause_with_the_open_conditions_named`
+- `Theorems.Thm_APFAssembly_from_the_mark_to_the_far_end_as_ruled_with_item_v_the_theorem_of_record_and_two_copies_of_the_one_world_side_by_side`
+- `Theorems.Thm_APFBridge_one_way_at_a_place_through_any_links_meets_Paper_5s_sound_target_items_i_to_iv_on_a_carrier_of_rank_two_and_one_rank_serves_every_place`
+- `Theorems.Thm_APFBridge_the_bridges_processes_at_a_place_each_act_through_one_kraus_operator_so_item_vi_holds_two_ticks_along_an_axis_move_a_state_and_KProcess_fails`
+- `Theorems.Thm_APFBridge_the_x_part_of_every_effect_is_half_the_gap_between_what_a_both_ones_number_and_its_mirror_leave_on_it_so_the_effect_clause_along_x_needs_words_telling_them_apart`
+- `Theorems.Thm_APFOne_a_process_tree_acts_on_a_mixture_through_the_operators_along_its_leaves_and_at_every_situation_the_one_world_meets_the_far_end_as_ruled`
+- `Theorems.Thm_APFOne_for_the_one_world_where_the_carriers_share_a_parity_trees_come_near_each_gate_and_the_joint_on_its_named_representation_meets_the_far_end_as_ruled_given_two_clauses`
+- `Theorems.Thm_APFOne_two_copies_of_the_one_world_side_by_side_meet_the_far_end_as_ruled_at_each_part_with_item_v_and_KTensor_on_one_representation_per_part`
+- `Theorems.Thm_APFPaper5_the_join_to_the_far_end_the_knock_is_the_carriers_i_near_side_numbers_are_phases_far_side_numbers_turn_the_carrier_and_together_they_make_every_matrix_of_it`
+- `Theorems.Thm_APFRecord_the_one_theorem_of_record_clause_by_clause_restated_with_clause_15_on_each_branch_line_of_the_tie_and_the_gap_line_reworded_on_the_authors_word`
+- `Theorems.Thm_APFRecord_the_one_theorem_of_record_clause_by_clause_restated_with_the_full_Choi_corner_at_every_two_places_and_the_gap_lines_worded_as_calls_37_to_43_read_them`
+- `Theorems.Thm_APFRecord_the_one_theorem_of_record_under_the_tube_form_clause_by_clause_K1_to_K5_each_of_Paper_5s_32_clauses_with_its_parts_or_its_named_gap`
+- `Theorems.Thm_APFSib_a_score_on_a_joint_that_meets_the_hinges_conditions_gives_every_effect_of_the_joint_the_share_that_the_far_ends_trace_rule_is_proved_of_with_meetings_read_and_held`
+- `Theorems.Thm_APFSib_a_symmetric_score_on_a_joint_that_the_common_quarter_turn_keeps_and_that_agrees_with_K1_on_pairs_read_together_gives_the_share_the_far_ends_trace_rule_is_proved_of`
+- `Theorems.Thm_APFSib_a_tally_of_unit_ways_on_a_joint_scored_over_pairs_gives_the_joints_weight_and_a_table_that_scores_tallies_so_gives_the_share_the_far_ends_trace_rule_is_proved_of`
+- `Theorems.Thm_APFSib_for_any_fragment_a_matrix_representation_of_its_effects_with_a_positive_unital_functional_for_each_state_gives_the_far_ends_sound_form_by_trace_duality`
+- `Theorems.Thm_APFSib_for_any_fragment_states_positive_and_unital_on_the_operator_system_extend_to_all_matrices_so_K2s_clauses_11_and_12_on_one_complex_block_give_the_far_ends_sound_form`
+- `Theorems.Thm_APFSib_for_the_one_world_where_the_carriers_share_a_parity_trees_come_near_every_measurement_on_rank_four_so_the_joint_meets_the_far_end_as_ruled_with_meetings_read_and_held`
+- `Theorems.Thm_APFSib_the_complex_unit_of_the_builders_bridge_to_the_far_end_is_the_common_knock_its_reading_of_a_number_is_the_two_arms_and_that_unit_is_central_in_what_the_counts_generate`
+- `Theorems.Thm_APFSib_the_far_ends_sound_form_asks_for_no_complex_theory_for_any_fragment_a_representation_by_real_symmetric_matrices_gives_items_i_to_iv`
+- `Theorems.Thm_APFTarget_KProcess_as_typed_gives_its_unitary_closure_reading_and_the_strong_target_held_to_the_closure_reading_gives_the_far_end_as_ruled`
+- `Theorems.Thm_APFTarget_the_complex_sound_form_gives_the_sound_form_and_makes_the_readout_algebra_complex_it_has_a_central_element_whose_square_is_minus_one`
+- `Theorems.Thm_APFTarget_the_full_finite_quantum_model_meets_the_sound_target_and_the_saturation_K_and_a_fragment_of_one_state_and_one_effect_meets_the_sound_target_and_not_the_saturation_K`
+- `Theorems.Thm_APFTarget_the_literal_saturation_K_gives_the_gaussian_rational_reading_which_gives_the_closure_reading_and_a_fragment_of_one_state_and_one_effect_fails_the_closure_reading`
+
+## What this board does not claim
+
+Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.

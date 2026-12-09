@@ -1,0 +1,139 @@
+# K1 and K2: the score and the readout algebra
+
+K1's score and its bilinear form, typed for any fragment with clause 2 carried as a hypothesis; K1's table under records 110 to 112; K1's knock on Spencer-Brown's ring. K2's closed words, congruence and quotient (clauses 4 to 6), the holds, and K2's end under record 122: the knock is a hold that comes back in four. Not typed: the adjoint on the quotient, and the counts' algebra as K2's readout quotient.
+
+**Build this board alone:** `lake build Boards.K1K2.Board`. That builds its 107 entry modules and the 485 tree modules they import, and nothing else of the tree.
+
+- `Board.lean`: imports the entry modules.
+- `FILES.txt`: every module of the closure, with its path and sha256. Entry modules are marked.
+- `Audit.lean` and `Audit.out`: the axioms of every theorem in the closure, by `#auditModules` (`Boards/Audit`).
+
+## Axiom audit
+
+```
+modules: 485; theorems audited: 5076
+7 on [Classical.choice, Quot.sound]
+3341 on [Classical.choice, Quot.sound, propext]
+42 on [Quot.sound]
+469 on [Quot.sound, propext]
+456 on [propext]
+20 on [Classical.choice]
+741 on []
+outside the standard three: 0 []
+```
+
+Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. None uses sorryAx or any other axiom.
+
+## Entry modules
+
+- `Theorems.Thm_APFMark_in_the_world_of_marks_with_anything_inside_a_family_is_counted_just_when_its_distinctions_are_distinct_K1_holds_of_it_and_its_score_is_a_records_cost_on_the_diagonal_nought_off_it`
+- `Theorems.Thm_APFMark_places_that_read_one_another_every_hold_step_of_K1_is_drawn_by_a_wire_the_quarter_turn_comes_round_in_four_on_every_row_and_Spencer_Browns_knock_is_a_crossing_and_four_steps_of_one_wire`
+- `Theorems.Thm_APFPaper5_K1_Spencer_Browns_modulator_steps_its_two_outputs_by_the_quarter_turn_his_crossing_fed_back_is_one_distinction_turned_over_and_his_memory_settles`
+- `Theorems.Thm_APFPaper5_K1_a_hold_that_settles_moves_nothing_one_that_undoes_itself_is_back_in_two_steps_and_the_quarter_turn_is_two_such_that_do_not_commute`
+- `Theorems.Thm_APFPaper5_K1_a_settled_state_of_Spencer_Browns_modulator_is_fixed_by_its_two_outputs_and_on_Sibs_tallies_what_the_number_does_not_see_is_ways_tallied_with_their_reverses`
+- `Theorems.Thm_APFPaper5_K1_a_two_sided_defender_turns_the_fact_over_and_on_four_states_one_that_loses_nothing_is_a_half_turn_or_a_quarter_turn`
+- `Theorems.Thm_APFPaper5_K1_additive_nonneg_linear`
+- `Theorems.Thm_APFPaper5_K1_alignment_count`
+- `Theorems.Thm_APFPaper5_K1_bilinearization`
+- `Theorems.Thm_APFPaper5_K1_bill_is_a_sum`
+- `Theorems.Thm_APFPaper5_K1_bill_not_a_sum_world`
+- `Theorems.Thm_APFPaper5_K1_counted_from_the_occupant_statement`
+- `Theorems.Thm_APFPaper5_K1_counted_pair_under_the_occupant_statement`
+- `Theorems.Thm_APFPaper5_K1_counted_pair_with_relation`
+- `Theorems.Thm_APFPaper5_K1_every_side_pattern`
+- `Theorems.Thm_APFPaper5_K1_hold_turns_one_over`
+- `Theorems.Thm_APFPaper5_K1_identity_exchange`
+- `Theorems.Thm_APFPaper5_K1_interface_bridge`
+- `Theorems.Thm_APFPaper5_K1_joint_pair_two_tables`
+- `Theorems.Thm_APFPaper5_K1_keeps_relations_iff_rearranged`
+- `Theorems.Thm_APFPaper5_K1_ledger_party_score`
+- `Theorems.Thm_APFPaper5_K1_list_reduced`
+- `Theorems.Thm_APFPaper5_K1_mark_table`
+- `Theorems.Thm_APFPaper5_K1_mark_table_instance`
+- `Theorems.Thm_APFPaper5_K1_moves_iff_quarter_turn`
+- `Theorems.Thm_APFPaper5_K1_moves_said_of_which_state`
+- `Theorems.Thm_APFPaper5_K1_no_half_of_a_quarter_turn`
+- `Theorems.Thm_APFPaper5_K1_occupant_history`
+- `Theorems.Thm_APFPaper5_K1_on_Sibs_tallies_a_tally_of_ways_holds_on_a_heading_at_least_the_sizes_of_its_two_differences_which_are_not_the_two_parts_of_its_number`
+- `Theorems.Thm_APFPaper5_K1_on_Sibs_tallies_one_tally_of_each_number_holds_no_way_with_its_reverse_and_where_A2_realizes_the_cheapest_tally_that_does_a_job_it_holds_none_the_job_does_not_read`
+- `Theorems.Thm_APFPaper5_K1_on_Spencer_Browns_ring_the_knock_is_the_one_held_state_the_circuit_reaches_once_its_input_is_crossed_and_it_takes_four_steps_from_every_held_state`
+- `Theorems.Thm_APFPaper5_K1_on_source_data`
+- `Theorems.Thm_APFPaper5_K1_oriented_count`
+- `Theorems.Thm_APFPaper5_K1_own_record_family_identity_exchange`
+- `Theorems.Thm_APFPaper5_K1_pair_parity`
+- `Theorems.Thm_APFPaper5_K1_pair_table_symm`
+- `Theorems.Thm_APFPaper5_K1_party_score`
+- `Theorems.Thm_APFPaper5_K1_party_score_joint_pair`
+- `Theorems.Thm_APFPaper5_K1_party_score_of_own_record`
+- `Theorems.Thm_APFPaper5_K1_plane_K1`
+- `Theorems.Thm_APFPaper5_K1_plane_cost_quadratic`
+- `Theorems.Thm_APFPaper5_K1_pooled_counts`
+- `Theorems.Thm_APFPaper5_K1_put_back_up_to_a_change_the_perturbations_cannot_see_gives_the_wave_without_end_and_with_the_ring_in_the_state_the_change_is_both_outputs_turned_over`
+- `Theorems.Thm_APFPaper5_K1_quarter_turn_forced_on_two`
+- `Theorems.Thm_APFPaper5_K1_rank_three`
+- `Theorems.Thm_APFPaper5_K1_rearrangement`
+- `Theorems.Thm_APFPaper5_K1_record_book_table`
+- `Theorems.Thm_APFPaper5_K1_record_model_bridge`
+- `Theorems.Thm_APFPaper5_K1_record_model_economy`
+- `Theorems.Thm_APFPaper5_K1_record_tables_and_turns`
+- `Theorems.Thm_APFPaper5_K1_records_meet_continuity_at_resolution`
+- `Theorems.Thm_APFPaper5_K1_residue_world_counted`
+- `Theorems.Thm_APFPaper5_K1_score_respects_classes`
+- `Theorems.Thm_APFPaper5_K1_shared_cost`
+- `Theorems.Thm_APFPaper5_K1_shared_cost_counting`
+- `Theorems.Thm_APFPaper5_K1_shared_count`
+- `Theorems.Thm_APFPaper5_K1_shared_count_card`
+- `Theorems.Thm_APFPaper5_K1_source_counted_family`
+- `Theorems.Thm_APFPaper5_K1_source_party_score_meets_K1`
+- `Theorems.Thm_APFPaper5_K1_support_novel_of_own_record`
+- `Theorems.Thm_APFPaper5_K1_table_kernel_and_support`
+- `Theorems.Thm_APFPaper5_K1_the_assembly_of_pass_190_needs_the_hinge_of_one_distinction_only_and_the_weaker_reading_and_in_the_world_of_several_places_every_one_of_its_hypotheses_is_proved`
+- `Theorems.Thm_APFPaper5_K1_the_two_ends_of_a_mark_make_the_wave_and_the_modulator_turns_a_quarter_for_each_crossing_of_its_input`
+- `Theorems.Thm_APFPaper5_K1_the_wave_without_end_from_the_forms_on_file_for_B06_and_one_hinge_and_what_holding_at_each_held_state_comes_to`
+- `Theorems.Thm_APFPaper5_K1_the_wave_without_end_needs_only_that_no_run_of_perturbations_tells_the_returned_state_from_the_held_one`
+- `Theorems.Thm_APFPaper5_K1_three_directions`
+- `Theorems.Thm_APFPaper5_K1_turn_on_a_pair`
+- `Theorems.Thm_APFPaper5_K1_turn_round_meets_occupant_reading`
+- `Theorems.Thm_APFPaper5_K1_turn_round_resolution`
+- `Theorems.Thm_APFPaper5_K1_turn_structure`
+- `Theorems.Thm_APFPaper5_K1_two_marks_minimum`
+- `Theorems.Thm_APFPaper5_K1_under_record_106_a_context_with_room_for_N_held_ways_holds_exactly_the_differences_of_size_at_most_N_so_it_resolves_the_circle_only_so_finely`
+- `Theorems.Thm_APFPaper5_K1_under_the_ruled_reading_the_wave_without_end_follows_from_the_forms_on_file_and_a_hinge_said_only_of_all_that_is_held`
+- `Theorems.Thm_APFPaper5_K1_weighted_record_model`
+- `Theorems.Thm_APFPaper5_K1_where_what_keeps_no_record_changes_nothing_recorded_to_hold_a_side_takes_a_record_exactly_when_some_perturbation_turns_it_over_and_the_wave_needs_only_that_and_a_protocol_that_puts_back`
+- `Theorems.Thm_APFPaper5_K2_a_free_process_changes_nothing_recorded`
+- `Theorems.Thm_APFPaper5_K2_a_hold_is_a_run_of_knocks_so_every_hold_rearranges_the_two_outputs_has_a_way_back_turns_both_over_in_two_and_keeps_a_table_exactly_where_it_treats_them_alike`
+- `Theorems.Thm_APFPaper5_K2_a_protocol_that_changes_what_is_recorded_bills_the_floor`
+- `Theorems.Thm_APFPaper5_K2_closed_boundary_on_words`
+- `Theorems.Thm_APFPaper5_K2_hold_as_defined`
+- `Theorems.Thm_APFPaper5_K2_hold_score`
+- `Theorems.Thm_APFPaper5_K2_hold_words`
+- `Theorems.Thm_APFPaper5_K2_hold_words_and_the_bound`
+- `Theorems.Thm_APFPaper5_K2_holds_are_table_symmetries`
+- `Theorems.Thm_APFPaper5_K2_holds_keep_table`
+- `Theorems.Thm_APFPaper5_K2_holds_no_reading_sees_and_stricter_tests`
+- `Theorems.Thm_APFPaper5_K2_holds_under_the_sentence`
+- `Theorems.Thm_APFPaper5_K2_kept_class_cost`
+- `Theorems.Thm_APFPaper5_K2_no_hold_on_the_recorded_side`
+- `Theorems.Thm_APFPaper5_K2_quarter_turns_are_holds`
+- `Theorems.Thm_APFPaper5_K2_recorded_classes`
+- `Theorems.Thm_APFPaper5_K2_source_symmetries_give_holds`
+- `Theorems.Thm_APFPaper5_K2_split_world`
+- `Theorems.Thm_APFPaper5_K2_state_class_candidates`
+- `Theorems.Thm_APFPaper5_K2_the_knock_rearranges_a_places_two_outputs_by_a_permutation_with_one_turned_over_keeps_the_table_that_treats_them_alike_and_comes_back_in_four_so_it_is_a_hold`
+- `Theorems.Thm_APFPaper5_K2_the_three_closure_facts_derived`
+- `Theorems.Thm_APFPaper5_K2_under_call_33_a_record_is_kept_over_a_stretch_a_mark_drawn_at_rest_keeps_one_through_the_rest_and_a_knock_that_turns_it_ends_it_while_the_mark_is_moved`
+- `Theorems.Thm_APFPaper5_K2_under_record_122_the_knock_is_a_hold_the_occupants_own_step_of_re_entry_it_comes_back_in_four_and_three_knocks_undo_it`
+- `Theorems.Thm_APFPaper5_K2_under_record_124_an_output_at_rest_keeps_a_record_exactly_when_it_is_drawn_and_knocked_on_keeps_none_so_call_16s_clause_on_records_follows_each_way_of_the_ruling_needed`
+- `Theorems.Thm_APFPaper6_the_mark_world_meets_K1_on_its_own_records_and_the_turn_is_a_hold`
+- `Theorems.Thm_APFSib_K1s_ruled_table_of_four_outputs_each_with_one_record_of_its_own_at_one_cost_is_nought_across_headings_with_one_number_so_the_hinges_two_assumed_conditions_hold_of_own_records`
+- `Theorems.Thm_APFSib_K1s_score_carried_over_a_ways_number_is_forced_to_be_the_weight_and_adds_over_a_tests_outcomes_while_on_a_joint_K1_adds_where_the_weight_multiplies`
+- `Theorems.Thm_APFSib_K2_at_a_place_two_ways_turns_and_makings_generate_every_complex_map_of_the_joint_with_adjoints_among_words_self_adjoint_makings_and_a_positive_unital_state_from_each_held_joint`
+- `Theorems.Thm_APFSib_K2_clause_7_a_at_a_place_the_record_shares_of_sixteen_completed_contexts_tell_held_joints_apart_exactly_up_to_a_complex_multiple`
+- `Theorems.Thm_APFSib_K2_clause_7_b_at_a_place_a_combination_of_words_is_record_null_exactly_when_its_matrix_is_nought_and_a_complex_multiple_of_a_held_joint_gives_the_same_state`
+- `Theorems.Thm_APFSib_K2_clause_7b_under_the_tube_form_at_every_place_and_every_two_places_a_combination_of_the_worlds_own_words_is_record_null_exactly_when_its_matrix_is_nought`
+- `Theorems.Thm_APFSib_K2_clause_8_at_a_place_the_two_ended_score_separates_every_map_the_one_ended_score_exactly_the_self_adjoint_ones_with_K4_and_K5_at_a_place`
+
+## What this board does not claim
+
+Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.

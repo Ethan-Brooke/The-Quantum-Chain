@@ -1,0 +1,26 @@
+import V41Done
+#print axioms Seeker.Round041.head41
+#print axioms Seeker.Round041.global41
+#print axioms Seeker.Round041.unchanged41
+#print axioms Seeker.Round041.factors41
+#print axioms Seeker.Round041.noDearer41
+#print axioms Seeker.Round041.separator41
+#print axioms Seeker.Round041.signUse41
+#print axioms Seeker.Round041.oneRing41
+#print axioms Seeker.Round041.supplied41
+#print axioms Seeker.Round041.lastPos
+#print axioms Seeker.Round041.lastNeg
+#print axioms Seeker.Round041.contrast41
+#print axioms Seeker.Round041.row41
+#print axioms Seeker.Round041.turned41
+#print axioms Seeker.Round041.leftSlice
+#print axioms Seeker.Round041.mixReduce
+#print axioms Seeker.Round041.entry41
+#print axioms Seeker.Round041.fields41
+#print axioms Seeker.Round041.free41
+#print axioms Seeker.Round041.total41
+#print axioms Seeker.Round041.move41
+#print axioms Seeker.Round041.pathRun41
+#print axioms Seeker.Round041.compare41
+#print axioms Seeker.Round041.ordering41
+#print axioms Seeker.Round041.crossed41

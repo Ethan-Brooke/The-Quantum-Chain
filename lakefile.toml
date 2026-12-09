@@ -1,0 +1,126 @@
+name = "TheQuantumChain"
+defaultTargets = ["Definitions", "Theorems", "Boards"]
+
+[[require]]
+name = "mathlib"
+git = "https://github.com/leanprover-community/mathlib4"
+rev = "0df444a360eaa60ab8c11dca51a86af692955474"
+
+[[lean_lib]]
+name = "Definitions"
+srcDir = "Chain"
+globs = ["Definitions.+"]
+
+[[lean_lib]]
+name = "Theorems"
+srcDir = "Chain"
+globs = ["Theorems.+"]
+
+[[lean_lib]]
+name = "SeekerSide"
+srcDir = "Checks/SeekerSide"
+globs = ["Theorems.Thm_APFB06_circle_world", "ActualRecombination", "ActualUse", "AddressedExchange", "AxisSupport", "B06QuarterResult", "BeforeFirstJ", "BlankDonor", "BookPersistence", "ChannelContact", "CodedReceiver", "CoherentCarrier", "CommonFlipRepair", "CommonSourceRun", "ContactCalibration", "CornerScalar", "CutRepair", "DarkBranch", "DonorCalibration", "DriveMatchedHistory", "DriveMatchedWord", "EndpointTarget", "FamilyRepair", "FieldContinuation", "FirstPairRecord", "FirstRecordTest", "FirstWriteEffect", "FixedStart", "FlightArrival", "FormedResponse", "FreeRedraw", "FromArchive", "FullTaskReadout", "GateGap", "GateOrder", "GateSymmetry", "GateWord", "GaussianBypass", "GeometricPackets", "GeometricService", "GridFollower", "GridInterface", "GuardTransfer", "GuardedService", "HandoffExecution", "HistoryClasses", "IndependentPackets", "InstalledBoundary", "JointObservation", "JointRestoration", "JointTicks", "KeeperInterior", "KnockProfile", "KnockService", "LoadedPreparation", "LoadedRecordBill", "LoadedResult", "LocalInlet", "LocalInterleavings", "LocalSeedControl", "MaintenanceChoice", "MarkHistory", "MarkSelector", "MeetingRepair", "MemoryConsumer", "MissingMate", "NativePortTurn", "NativePreparation", "OccupiedRhythm", "OneCellTrial", "OneGateFormation", "OriginalFirstRecord", "OriginalFlights", "OriginalInlet", "OriginalKeeper", "OtherTaskProbe", "PaidFormationSelection", "PaidRelativeTurn", "PairHistory", "ParityCarrier", "PhaseLock", "PhaseRepair", "PhaseResponse", "PhaseWire", "PhysicalRelation", "PortChannels", "PortExchange", "PortSelector", "PortService", "PositiveCell", "PrewriteReference", "PrewriteUse", "Price", "ProtocolPhase", "QuarterCriterion", "RawSelector", "CommonCarrier", "SixContributors", "RawWriteScore", "ReadAfterService", "ReadDelay", "ReadTiming", "ReceiverKernel", "ReceiverLinks", "ReciprocalPair", "RecordedArrival", "RecordedTaskSelection", "Recurrence", "RedrawSelection", "ReferenceEmitter", "ReferenceJoin", "ReferenceNetwork", "RegisterInput", "RegisterTransfer", "RelativeOrbit", "RelativePortPhase", "RelativeProbe", "RelativeRead", "RelativeRecombination", "RelativeRepair", "RelativeStageCheck", "RemoteArrival", "RemoteDonor", "RemoteEmitter", "RemotePartition", "RemotePreparation", "RemoteSwitch", "RemoteTransport", "RemoteTrial", "RemovalContract", "RepairCapacity", "ResponseDependence", "Retarget", "ReturnedSinglet", "RhythmAlignment", "RingBasin", "RouteService", "RouteSettings", "ScaleProfile", "ScaledService", "SeedParity", "SeedTransfer", "Selection", "ServedTransfer", "ServerCuts", "ServiceMemory", "ServingMotion", "ShortRetraction", "SibHandoffResult", "SignInputs", "SignRequirement", "SignSchedule", "SingleResponse", "Source224", "SourceComparison", "SourceHandoff", "SourceTurn", "SpatialReceiver", "SpatialTransport", "Spectator", "SpectatorParity", "StageParameters", "TaggedReturn", "TicksBeforePair", "TieOrbit", "TurnWriter", "TwistedExchange", "TwoRoutes", "TwoWaysRepair", "WriterBoundary", "WriterIdentity"]
+
+[[lean_lib]]
+name = "LofSeries"
+srcDir = "Checks/LofSeries"
+globs = ["Definitions.Def_LawsOfForm_Logic", "Definitions.Def_LawsOfForm_Observer", "Proofs.+", "Solutions.+", "SolutionsOne.+", "Theorems.Thm_LawsOfForm_algebraic_completeness", "Theorems.Thm_LawsOfForm_value_complete", "Theorems.Thm_LawsOfForm_propositional_translation", "Theorems.Thm_LawsOfForm_form"]
+
+[[lean_lib]]
+name = "LofSeriesRef"
+srcDir = "Checks/LofSeriesRef"
+globs = ["Ref.+", "RefOne.+"]
+
+[[lean_lib]]
+name = "LofSeriesCheck"
+srcDir = "Checks/LofSeriesCheck"
+globs = ["Check.+"]
+
+[[lean_lib]]
+name = "SeekerPackets"
+srcDir = "Checks/SeekerPackets"
+globs = ["FullLinkedService", "RingDescent", "RingProbe", "RingScore", "RingReference", "RingMark", "RingBoundary", "CoreTrace", "CorePlace", "CoreFamily", "R467Bound", "CoreCycle", "CoreTrial", "SettledPair", "SettledRest", "ContactCode", "ContactGate", "ContactService", "OriginPoint", "OriginWord", "OriginFlight", "OriginService", "OriginGeometry", "OriginControls", "AncestrySource", "AncestryDelivery", "AncestryTests", "AncestryClasses", "AncestryTransfer", "AncestryLink", "AncestryPhase", "AncestryWhole", "AncestryDecision", "AfterProduct", "AfterScreen", "AfterCarry", "AfterCriterion", "AfterDistinguish", "AfterTrial", "AfterMinimum", "AfterNamed", "ReturnMarks", "ReturnTransfer", "ReturnLive", "ReturnSettle", "ReturnCycle", "ReturnGuard", "ReturnHistory", "ReturnContrast", "ReturnSeries", "ControlGrid", "ControlWire", "ControlService", "ControlLoop", "ControlRead", "ControlBack", "ControlNetwork", "FieldLatch", "FieldSignal", "FieldRoute", "FieldPath", "FieldSwitch", "FieldWitness", "FieldChain", "FieldPolicy", "DispatchGuard", "DispatchBeat", "DispatchLimit", "DispatchContact", "DispatchOrbit", "DispatchPassage", "DispatchReturn", "DispatchStop", "DispatchUnit", "DispatchClosure", "DispatchDuo", "DispatchEnd", "OrderStage", "OrderForced", "OrderWeave", "OrderFrames", "OrderReference", "OrderOrbit", "OrderGate", "OrderReturn", "OrderFork", "InterferenceMass", "InterferencePath", "InterferenceSupport", "InterferenceSplit", "InterferenceLinks", "InterferenceService", "InterferenceFlux", "InterferenceTrial", "InterferenceWriter", "InterferenceDelivery", "MarkPhaseMirror", "MarkPhaseFlight", "MarkPhaseTwin", "MarkPhaseWays", "MarkPhaseReplay", "MarkPhaseService", "MarkPhaseOdd", "MarkPhaseSheet", "MarkPhaseBoundary", "CouplingCommon", "CouplingParity", "CouplingPlate", "CouplingService", "CouplingTransport", "CouplingReal", "CouplingPaths", "CouplingControl", "CouplingGauge", "CouplingResult", "DeriveMotion", "DeriveProfile", "DeriveFlat", "DeriveNames", "DeriveOriginal", "DeriveTransport", "DeriveResult", "DownstreamProfile", "DownstreamTable", "DownstreamService", "DownstreamFlat", "DownstreamUse", "DownstreamResult", "R467Flight", "R467Marks", "R467Residual", "R467Result", "R467Audit", "TwoSitesBasis", "TwoSitesCause", "TwoSitesLocal", "TwoSitesRows", "TwoSitesBits", "TwoSitesMinimum", "TwoSitesAutonomous", "TwoSitesArrival", "TwoSitesResult", "TwoSitesTrio", "TwoSitesVacuum", "ArrivalNumbers", "ArrivalWord", "ArrivalExecution", "ArrivalMatrix", "ArrivalRepeat", "ArrivalService", "ArrivalResult", "ReuseMode", "ReuseKnocks", "ReuseWords", "ReusePair", "ReusePhase", "ReuseMarks", "ReuseResult", "ReuseLoop", "CostMinimum", "CostRoom", "CostCandidates", "CostScale", "CostGrowth", "CostPrefix", "CostService", "CostResult", "ScaleTicks", "ScaleWords", "ScaleCorners", "ScaleService", "ScaleMix", "ScaleResult", "ScaleFloor", "ScaleRemote", "ScaleTest", "FlightSeed", "ScaleAudit", "FlightTwelve", "FlightRest", "FlightService", "FlightCross", "FlightEdge", "FlightOutput", "FlightAudit", "ReachMirror", "ReachWord", "ReachLocal", "ReachProbe", "ReachClass", "ReachVisit", "ReachPrice", "ReachAudit"]
+
+[[lean_lib]]
+name = "Seeker034Check"
+srcDir = "Checks/Seeker034Check"
+globs = ["PairFuture", "PairOrigin", "PairPaths", "PairPhase", "PairRead", "PairSupport", "PairedAudit"]
+
+[[lean_lib]]
+name = "Seeker035Check"
+srcDir = "Checks/Seeker035Check"
+globs = ["Core035Audit", "CoreAdaptive", "CoreAlgebra", "CoreBridge", "CoreClosure", "CoreDuty", "CoreEffects", "CoreFactor", "CoreMark", "CoreNeeds", "CoreScore"]
+
+[[lean_lib]]
+name = "Seeker044Check"
+srcDir = "Checks/Seeker044Check"
+globs = ["MatchBase", "MatchEffects", "MatchSpan", "MatchChannel", "MatchTest", "MatchValues", "MatchService", "MatchRoom", "MatchDecision", "MatchAudit", "ReturnBasis", "ReturnCriterion", "TrackLive", "TrackStep", "TrackPaths", "TrackFinish", "TrackAudit", "T38Probe", "T38Run", "T38Cost", "T38Record", "T38Audit", "U39Spin", "U39Gauge", "U39Turn", "U39World", "U39Receipt", "U39Audit", "V41Split", "V41Use", "V41Ring", "V41Tail", "V41Slice", "V41Walk", "V41Done", "V41Audit", "X42Box", "X42Orbit", "X42Step", "X42Trace", "X42Rank", "X42Short", "X42Flight", "X42Restore", "X42Serve", "X42Signs", "X42Audit", "Y43Parity", "Y43Block", "Y43Budget", "Y43Local", "Y43Audit", "Y43Vertical", "Z44Edge", "Z44Product", "Z44Track", "Z44Rigid", "Z44Choice", "Z44Phase", "Z44Serve", "Z44Link", "Z44Audit"]
+
+[[lean_lib]]
+name = "Seeker049Check"
+srcDir = "Checks/Seeker049Check"
+globs = ["A45Audit", "A45Bill", "A45Choice", "A45Depth", "A45Family", "A45History", "A45Price", "A45Result", "A45Sharp", "B46Audit", "B46Bound", "B46First", "B46Lift", "B46Line", "B46Lock", "B46LossAudit", "B46Return", "B46Table", "B46Whole", "C47Audit", "C47Direct", "C47Gate", "C47Prior", "C47Rays", "D48Audit", "D48Carry", "D48Filter", "D48Whole", "E49Audit", "E49Carry", "E49Chart", "E49Inlet", "E49Joined", "E49Maps", "E49Result", "E49Scale", "Sib49Knock"]
+
+[[lean_lib]]
+name = "AraiCheck"
+srcDir = "Checks"
+globs = ["AraiCheck.+"]
+
+[[lean_lib]]
+name = "BuilderCheck460"
+srcDir = "Checks"
+globs = ["BuilderCheck460.+"]
+
+[[lean_lib]]
+name = "CoreQuestionCheck"
+srcDir = "Checks"
+globs = ["CoreQuestionCheck.+"]
+
+[[lean_lib]]
+name = "Derive1328"
+srcDir = "Checks"
+globs = ["Derive1328.+"]
+
+[[lean_lib]]
+name = "FrameCheck"
+srcDir = "Checks"
+globs = ["FrameCheck.+"]
+
+[[lean_lib]]
+name = "Item4Check"
+srcDir = "Checks"
+globs = ["Item4Check.+"]
+
+[[lean_lib]]
+name = "KnockCheck"
+srcDir = "Checks"
+globs = ["KnockCheck.+"]
+
+[[lean_lib]]
+name = "Mechanics"
+srcDir = "Checks"
+globs = ["Mechanics.+"]
+
+[[lean_lib]]
+name = "R2Check"
+srcDir = "Checks"
+globs = ["R2Check.+"]
+
+[[lean_lib]]
+name = "TubeCheck"
+srcDir = "Checks"
+globs = ["TubeCheck.+"]
+
+[[lean_lib]]
+name = "WayRoundCheck"
+srcDir = "Checks"
+globs = ["WayRoundCheck.+"]
+
+[[lean_lib]]
+name = "SeekerReply"
+srcDir = "Checks"
+globs = ["SeekerReply.+"]
+
+[[lean_lib]]
+name = "Boards"
+globs = ["Boards.+"]

@@ -1,0 +1,9 @@
+modules: 485; theorems audited: 5076
+7 on [Classical.choice, Quot.sound]
+3341 on [Classical.choice, Quot.sound, propext]
+42 on [Quot.sound]
+469 on [Quot.sound, propext]
+456 on [propext]
+20 on [Classical.choice]
+741 on []
+outside the standard three: 0 []

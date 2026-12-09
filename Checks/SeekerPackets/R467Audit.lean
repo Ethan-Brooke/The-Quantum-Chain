@@ -1,0 +1,22 @@
+import R467Result
+#print axioms Seeker.RowBridge.advanceRuns
+#print axioms Seeker.RowBridge.advanceTwice
+#print axioms Seeker.RowBridge.heldField
+#print axioms Seeker.RowBridge.guardTrace
+#print axioms Seeker.RowBridge.advanceFree
+#print axioms Seeker.RowBridge.fourOnly
+#print axioms Seeker.RowBridge.fiveRequired
+#print axioms Seeker.RowBridge.scheduleExact
+#print axioms Seeker.RowBridge.listedRest
+#print axioms Seeker.RowBridge.listedSteps
+#print axioms Seeker.RowBridge.listedCanRest
+#print axioms Seeker.RowBridge.byMemory
+#print axioms Seeker.RowBridge.listedSame
+#print axioms Seeker.RowBridge.sameRecords
+#print axioms Seeker.RowBridge.noRecordPrediction
+#print axioms Seeker.RowBridge.noUniformRead
+#print axioms Seeker.RowBridge.sameLedger
+#print axioms Seeker.RowBridge.residual
+#print axioms Seeker.RowBridge.flatPlaceSteps
+#print axioms Seeker.RowBridge.flatBlock
+#print axioms Seeker.RowBridge.comparison
