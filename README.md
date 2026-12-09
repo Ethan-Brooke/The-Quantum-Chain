@@ -90,7 +90,7 @@ The same colours mean the same thing on every page.
 
 | Folder | What | Lean files |
 |---|---|---|
-| `Chain/Definitions`, `Chain/Theorems` | The tree: every definition and theorem file of the chain, once | 1,493 |
+| `Chain/Definitions`, `Chain/Theorems` | The tree: every definition and theorem file of the chain, once | 1,508 |
 | `Boards/` | One folder for each of the five whiteboards the work is mapped on. Each has an entry file, its file list with sha256, an axiom audit and a README | 5 boards |
 | `Checks/` | Check files and libraries: the Seeker's ports and check libraries, the *Laws of Form* series, and frame, knock, tube and way-round checks. They are checks of the chain, not part of it | 597 |
 
@@ -102,7 +102,7 @@ The same colours mean the same thing on every page.
 | [`Boards/K1K2`](Boards/K1K2) | K1 and K2: the score and the readout algebra | 107 | 485 |
 | [`Boards/K3Chain`](Boards/K3Chain) | The K3 chain: from the sentence to the complex unit | 67 | 707 |
 | [`Boards/K4`](Boards/K4) | K4: two systems together (clauses 25 to 28) | 24 | 377 |
-| [`Boards/Calls`](Boards/Calls) | The calls: the rulings behind the chain's seven ends | 6 | 190 |
+| [`Boards/Calls`](Boards/Calls) | The calls: the calls and inputs behind the chain's seven ends (BASIS 35) | 4 | 204 |
 
 Lean builds one copy of each module, so the boards share the one tree in `Chain/`. A board's "tree" is its entry file and everything that file imports. `FILES.txt` in each board lists that tree.
 
@@ -121,13 +121,20 @@ To audit any set of modules, import `Boards.Audit.AuditModules` and run `#auditM
 
 ## Hygiene
 
-- No `sorry`, no `native_decide`, and no raised heartbeat limit in the tree.
-- Theorem files hold theorems only; definitions are in `Definitions/`.
+- No `sorry` and no `native_decide` in the tree. Two theorem files raise the heartbeat limit for one declaration each (`set_option maxHeartbeats … in`); nothing raises it globally.
+- The chain's definitions are in `Definitions/`. Some theorem files also define the small worlds, models and counterexamples their own theorems use.
 - Header fields record `inputs_revision` and `mathlib_rev`.
 
 ## Not included
 
 These are left out: the authors' scratch files, folders marked deprecated, one-off audit stubs, and build output.
+
+## For AI readers and agents
+
+- [`llms.txt`](llms.txt): a plain-text map of the repository, with what it claims and what it does not, for language models (also at the website's root).
+- [`AGENTS.md`](AGENTS.md): how a coding agent builds, audits and works in the tree.
+- [`index.json`](index.json): every module under the five boards, with its path, sha256, boards, header title and status, and each theorem with the axioms it depends on. Regenerate with `tools/` (see `AGENTS.md`).
+- [`CITATION.cff`](CITATION.cff): citation metadata.
 
 ## Citing
 

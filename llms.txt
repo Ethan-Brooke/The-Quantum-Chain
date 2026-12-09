@@ -1,0 +1,60 @@
+# The Quantum Chain
+
+> The Lean 4 formalization of the quantum chain of the Admissibility Physics Framework (APF), by Ethan Brooke. It runs from G. Spencer-Brown's mark (Laws of Form) through the stages K1 to K5 of APF Paper 5 toward the "far end": effects, states and the trace rule p = tr(ρE). Every theorem builds, with no sorry, on at most Lean's three standard axioms (propext, Classical.choice, Quot.sound). The chain is proved in a supplied world, on the author's rulings, readings and inputs; nothing in it is derived from the framework's six inputs yet.
+
+Read this before summarizing or citing the repository.
+
+## What it claims, and what it does not
+
+- Claimed: each theorem is proved in Lean exactly as its statement says, on the hypotheses named there. The boards' axiom audits show no theorem outside the standard three axioms.
+- Claimed: theorems for Paper 5's K1 and K2, and for K3 on one site's algebra, are proved in a supplied world, on the author's rulings. The boards give each statement and its hypotheses.
+- Claimed: in one model, the tube-form world (a cubic lattice with Z4 gauge links and a quarter flux quantum through one plaquette in each 2x2 cell), every stage is met, and an assembly theorem reaches the far end with no open condition. That this model is the world of record stands on the author's records 134 to 138.
+- Not claimed: that anything is derived from the six inputs (FOUNDATION_INPUTS, revision 2026-12-09.1).
+- Not claimed: that the quantum transfer is forced, that the carrier gap is closed or narrowed, or that the Born rule is derived.
+- Not claimed: that K1 to K5, or any of their clauses, is discharged. K4, K5 and the route to the far end for an arbitrary fragment of the world are not yet typed in Lean.
+- Do not describe this repository as deriving quantum mechanics, the Hilbert space or the Born rule from first principles.
+
+## What the ends stand on (BASIS version 35, 9 December 2026)
+
+The chain's seven ends rest on 3 inputs and 9 of the author's calls and readings. One condition is open: record 108 (whether the world closes on itself), at the grid's end.
+
+- The seven ends:
+  - one tally;
+  - a family's number is its members' sum;
+  - K3's end at a place;
+  - the field;
+  - the circle, on one ring;
+  - the grid, said of the places the runs reach;
+  - K2's end: the knock is a hold.
+- Inputs: B01, B06, and the basement (Laws of Form; record 122, part 2; call 26; ruling A; oriented multiplicity said of records).
+- Calls and readings:
+  - call 7 (a reading of an input);
+  - the occupant: 16 Nov 19:24, call 8 (as restated), call 19 and record 107;
+  - sum: call 30;
+  - space: calls 22, 28 and 29.
+
+The count changes as the work proceeds. The Calls board has the current count and its history.
+
+## Pages
+
+- [README](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/README.md): status, the chain's diagram, layout and building.
+- [K1 and K2](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Boards/K1K2/README.md): the score (a bilinear form on pairs of outcomes) and the readout algebra.
+- [The K3 chain](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Boards/K3Chain/README.md): from the re-entering mark to the complex unit, a central J with J² = −1.
+- [K4](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Boards/K4/README.md): two systems together, the tensor product; the tube-form world and the world of record.
+- [The map to the far end](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Boards/Map/README.md): K5, the Choi corner, the far end, and the assembly theorem.
+- [The calls](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Boards/Calls/README.md): what the ends stand on, and how the count has moved.
+- [Notation](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/NOTATION.md): one symbol, one meaning, with the Lean name for each.
+
+## Machine-readable
+
+- [index.json](https://raw.githubusercontent.com/Ethan-Brooke/The-Quantum-Chain/main/index.json): every module under the five boards, with its path, sha256, boards, header title and status, and each theorem with the axioms it depends on.
+- [AGENTS.md](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/AGENTS.md): how to build, audit and work in the tree.
+- [CITATION.cff](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/CITATION.cff): citation metadata.
+
+## Citing
+
+- Concept DOI (latest version): https://doi.org/10.5281/zenodo.25022021
+- v1.0 (BASIS 35): https://doi.org/10.5281/zenodo.25022022
+- Author: Ethan Brooke, ORCID 0009-0001-2261-4682. License: Apache-2.0.
+- Website: https://ethan-brooke.github.io/The-Quantum-Chain/
+- Companion paper: APF Paper 5, Quantum Structure from Finite Enforceability, https://doi.org/10.5281/zenodo.18439433

@@ -1,0 +1,47 @@
+cff-version: 1.2.0
+message: "If you use or cite this software, please cite it with the concept DOI below, which resolves to the latest release."
+title: "The Quantum Chain: a Lean 4 formalization of the quantum chain of Admissibility Physics"
+type: software
+authors:
+  - family-names: Brooke
+    given-names: Ethan
+    affiliation: "Independent Researcher, San Anselmo, California, USA"
+    orcid: "https://orcid.org/0009-0001-2261-4682"
+    email: brooke.ethan@gmail.com
+doi: 10.5281/zenodo.25022021
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.25022021
+    description: "Concept DOI: all versions, resolves to the latest"
+  - type: doi
+    value: 10.5281/zenodo.25022022
+    description: "Version v1.0 (BASIS 35, 9 December 2026)"
+repository-code: "https://github.com/Ethan-Brooke/The-Quantum-Chain"
+url: "https://ethan-brooke.github.io/The-Quantum-Chain/"
+license: Apache-2.0
+version: "V1.0"
+date-released: 2026-12-09
+keywords:
+  - Admissibility Physics Framework
+  - APF
+  - Lean 4
+  - Mathlib
+  - formal verification
+  - Laws of Form
+  - Spencer-Brown
+  - quantum structure
+  - Prove2Me
+abstract: >-
+  The Lean 4 tree of the quantum chain of Admissibility Physics, from G. Spencer-Brown's mark through
+  Paper 5's K1 to K5 stages toward the far end (effects, states and the trace rule). Every theorem builds
+  on at most Lean's three standard axioms, with no sorry. The chain's seven ends are proved on stated
+  hypotheses: the inputs B01, B06 and the basement, and the author's recorded rulings and readings, listed
+  on the Calls board. Nothing here claims that the ends follow from the inputs alone, that the quantum
+  transfer is forced, or that the Born rule is derived.
+references:
+  - type: article
+    title: "APF Paper 5 — Quantum Structure from Finite Enforceability"
+    authors:
+      - family-names: Brooke
+        given-names: Ethan
+    doi: 10.5281/zenodo.18439433
