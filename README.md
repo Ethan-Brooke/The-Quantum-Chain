@@ -76,7 +76,7 @@ flowchart TD
 
 The same colours mean the same thing on every page.
 
-**Read it this way.** On the left is Paper 5's chain for an arbitrary fragment of the world. K1, K2 and K3 are proved, K3 for one site's algebra. K4, K5 and the route to the far end are not typed. On the right is the tube-form world. There every stage is met, and the assembly theorem reaches the far end with no open condition; those are complete proofs about that one model. That this model is the world of record (W-04) stands on the author's records 134 to 138. Each stage has a page under `Boards/`; [K4](Boards/K4) is the first written in full.
+**Read it this way.** On the left is Paper 5's chain for an arbitrary fragment of the world. K1, K2 and K3 are proved, K3 for one site's algebra. K4, K5 and the route to the far end are not typed. On the right is the tube-form world. There every stage is met, and the assembly theorem reaches the far end with no open condition; those are complete proofs about that one model. That this model is the world of record (W-04) stands on the author's records 134 to 138. Each part of the chain has a page, in the same format: a diagram, then theorem cards with every symbol defined. The pages are [K1 and K2](Boards/K1K2), [the K3 chain](Boards/K3Chain), [K4](Boards/K4), [the map to the far end](Boards/Map) and [the calls](Boards/Calls).
 
 ## Layout
 

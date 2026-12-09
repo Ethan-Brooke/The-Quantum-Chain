@@ -1,12 +1,119 @@
-# The full quantum chain: K1 to the far end (the map)
+# The map · From the mark to the far end
 
-Paper 5's five stages (K1 the score, K2 the readout algebra, K3 the quarter turn, K4 two systems together, K5 the Choi corner) and the far end (effects, states, the trace rule). Its entries are the assembly theorems (from the mark to the far end as ruled, in the one world), the theorem of record under the tube form taken clause by clause, the bridge, and the far end's targets.
+The far end is what a quantum theory finally delivers. Its **effects** are positive operators below the identity. Its **states** are density matrices. Its **trace rule** reads the weight of an effect on a state as $\operatorname{tr}(\rho E)$. Paper 5 calls a fragment of the world **sound** when it can be written this way. This page shows how the chain reaches that target. In the tube-form world it does so completely, at every situation. For an arbitrary fragment it is reached only through a final step that changes the form, not the content.
 
-**Build this board alone:** `lake build Boards.Map.Board`. That builds its 26 entry modules and the 636 tree modules they import, and nothing else of the tree.
+> **Status.** In the tube-form world the assembly theorem is proved with no hypothesis: the far end as ruled holds at every situation. That this world is the world of record rests on records 134 to 138. For any fragment, two conditional theorems are proved: the trace-duality step, and the observation that the sound form needs no complex theory. The route from K1 through K5 to the far end, for an arbitrary fragment, is not typed. Nothing here is derived from the six inputs, and nothing here says a weight is a probability.
 
-- `Board.lean`: imports the entry modules.
-- `FILES.txt`: every module of the closure, with its path and sha256. Entry modules are marked.
-- `Audit.lean` and `Audit.out`: the axioms of every theorem in the closure, by `#auditModules` (`Boards/Audit`).
+## The chain on this page
+
+```mermaid
+flowchart TD
+    WR["<b>The world of record (W-04)</b><br/>the tube form is the world,<br/>derived on records 134–138"]
+    W["<b>The tube-form world</b><br/>a cubic lattice with ℤ₄ gauge links,<br/>a quarter flux quantum per 2×2 cell"]
+    BR["<b>The bridge</b> (any links)<br/>one way at a place meets the sound target<br/>on a carrier of rank two"]
+    KR["<b>Item vi</b><br/>each process acts through<br/>Kraus operators summing to one"]
+    R4["<b>Rank four for the joint</b><br/>two ways at a place,<br/>two clauses named"]
+    RUL["<b>Rulings of 28 and 30 Nov</b><br/>the assembly theorem; a process includes<br/>a steered tree of its instruments"]
+    ASM["<b>The assembly theorem</b><br/>at every situation, the far end as ruled,<br/>no open condition"]
+    FEW["<b>The far end, in the tube-form world</b><br/>effects, states and p = tr(ρE): met"]
+    TD["<b>Trace duality, any fragment</b><br/>matrix effects and a positive unital<br/>functional per state give density matrices"]
+    REAL["<b>No complex theory needed, any fragment</b><br/>a real symmetric representation<br/>gives items i–iv"]
+    ROUTE["<b>The route K1 → K5 → far end,<br/>for an arbitrary fragment</b>"]
+
+    WR -. "picks this world" .-> W
+    W --> BR --> ASM
+    BR --> KR --> ASM
+    W --> R4 --> ASM
+    RUL --> ASM
+    ASM --> FEW
+    TD -.-> ROUTE
+    REAL -.-> ROUTE
+
+    classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
+    classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
+    classDef rulings fill:#fff3c4,stroke:#b38600,stroke-width:2px,color:#3a2e00;
+    classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
+    classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
+    class W,BR,KR,R4,ASM,FEW,TD,REAL proved;
+    class WR onrulings;
+    class RUL rulings;
+    class ROUTE open;
+    subgraph KEY["Key"]
+        direction LR
+        k1["Proved in Lean"]:::proved
+        k2["Proved on the author's rulings"]:::onrulings
+        k3["Rulings, readings, inputs taken as given"]:::rulings
+        k4["Not yet typed"]:::open
+        k6["The six inputs"]:::inputs
+    end
+    KEY ~~~ WR
+```
+
+| | Colour | Meaning |
+|---|---|---|
+| 🟩 | green | **Proved in Lean**, as stated, with nothing left open. Each box says its scope: any fragment of the world, or the one tube-form world. Any hypotheses it takes are named in the statement. |
+| 🟦 | blue | **Proved in Lean, standing on the author's rulings**: the proof is complete, but what it shows holds because of rulings and readings the count behind the ends lists. |
+| 🟨 | yellow | **The author's rulings, readings and inputs**, taken as given. These are what the chain stands on. |
+| 🟥 | red | **Not yet done**: not typed in Lean for an arbitrary fragment, or not derived. |
+| 🟪 | purple | **The six inputs** (FOUNDATION_INPUTS). Nothing in the chain is derived from them yet. |
+
+The same colours mean the same thing on every page.
+
+## Theorem cards
+
+### 1 · The bridge: record weights are squared amplitudes, and they add up
+
+> ```math
+> w_s(q) \;=\; \big|\, f\,r_1(q) + b\,r_2(q) \,\big|^{2},
+> \qquad
+> \sum_{q} w_s(q) \;=\; 2^{\,n}\,\big(|f|^{2} + |b|^{2}\big)
+> ```
+>
+> where
+> - a number $v$ is held alone at a site $p$, with its two parts read as complex numbers $f$ and $b$;
+> - $r_1(q)$ and $r_2(q)$ are the row a list of $n$ ticks reads at $q$ on side $s$, from a unit in each part;
+> - $w_s(q)$ is the **record weight** at $q$ on side $s$;
+> - the sum runs over every site the list can reach. The factor $2^{n}$ is the coin's: each tick is $\sqrt2$ times a unitary.
+
+**The physics.** The walk is linear and commutes with multiplication by $i$, so what reaches a detector is a complex amplitude, $f r_1 + b r_2$, and the weight recorded is its squared modulus. The total weight is conserved up to the coin's fixed factor $2^n$. This is the discrete analogue of unitarity. Scaled by $2^{-n}$, each measurement's effects are positive contractions that sum to one. Each mixture's matrix is a density matrix. The weight of an effect on a mixture is $\operatorname{Re}\operatorname{tr}(\rho E)$. That is items (i) to (iv) of the sound target, on a carrier of rank two at every site.
+
+**In Lean:** `APFBridge.one_rank_for_the_bridges_at_every_place`, `under_the_tube_form_the_bridge_at_every_place_meets_the_sound_target_with_one_rank`. **Not claimed:** that a weight is a probability.
+
+### 2 · The assembly theorem: the far end as ruled, at every situation
+
+> ```math
+> \forall\, s_0:\quad \mathcal F(s_0)\;\models\;\text{the far end as ruled}
+> ```
+>
+> where
+> - $s_0$ is any situation of the tube-form world;
+> - $\mathcal F(s_0)$ is the fragment of labelled instrument trees at $s_0$, with the process trees as its processes. Its instruments are the world's own: the clean gadget, the $x$-reading, the quarter word and the weak gadget;
+> - **the far end as ruled** is four conditions:
+>   1. a sound representation of rank two;
+>   2. item (vi), each process acting through a Kraus family $\sum_k K_k^{*}K_k = 1$;
+>   3. the closure reading of saturation: effects, states and measurements with any number of outcomes;
+>   4. every unitary approached by a process.
+
+**The physics.** This is the whole far end, met in one concrete world with no hypothesis left open. Instruments act as quantum operations in Kraus form, every finite measurement is available, and the dynamics reaches every unitary. Its scope is the tube-form world. That this world is the world of record is W-04, on the author's records.
+
+**In Lean:** `APFAssembly.from_the_mark_to_the_far_end_as_ruled_for_the_one_world`.
+
+### 3 · For any fragment: trace duality, the last step
+
+> ```math
+> \omega_s(E) \;=\; \operatorname{tr}\!\big(\rho_s\, \pi(E)\big),\qquad \rho_s \ge 0,\;\; \operatorname{tr}\rho_s = 1
+> ```
+>
+> where
+> - $\pi(E)\in M_n(\mathbb C)$ is a given matrix for each effect $E$: a positive contraction, with each measurement's effects summing to $1$;
+> - $\omega_s$ is, for each state $s$, a linear functional on all of $M_n(\mathbb C)$. It respects the adjoint, is non-negative on positive matrices, takes $1$ to $1$, and gives the fragment's weight on each effect;
+> - $\rho_s$ is the **density matrix** read off $\omega_s$ by its values on the matrix units.
+
+**The physics.** In finite dimensions, a state of a matrix algebra is a density matrix. Given matrices for the effects and positive unital functionals for the states, the fragment has the far end's sound form, items (i) to (iv). This is the last step of Paper 5's soundness theorem, and only that. The file says plainly that it changes the form, not the content: the hard part is that a fragment *has* such matrices and functionals, and that is what K1 to K5 must supply. A companion theorem shows the sound form asks for no complex theory: a representation by real symmetric matrices also gives items (i) to (iv).
+
+**In Lean:** `APFSib.TraceDualityThm.for_any_fragment_effects_and_positive_unital_functionals_give_the_far_ends_sound_form`. **Not done (red):** the route from K1 to K5 that would supply those hypotheses for an arbitrary fragment.
+
+**What this page does not claim:** that Born's rule is derived, that the rulings follow from the six inputs, or that K1 to K5 are discharged for an arbitrary fragment.
 
 ## Axiom audit
 

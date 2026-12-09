@@ -1,12 +1,129 @@
-# The K3 chain: from the sentence to the complex unit
+# The K3 chain · From the re-entering mark to the complex unit
 
-From the basement's sentence through the keeper, the wave without end and the modulator to the complex unit: K3's named hypothesis holds for the algebra the counts generate. Then the count, the sign, the circle and the place (records 106 to 109), and the end at a place and the family on Spencer-Brown's ring (records 112 to 118). The grid from records, the circle on the chain and the end at a place are among the chain's ends.
+K3 asks for a **quarter turn**: an element $J$ of the readout algebra that commutes with everything and squares to $-1$. That is exactly what makes a real algebra of observables complex. The K3 chain builds such a $J$ from below. It starts from Spencer-Brown's *Laws of Form*, where a held state is a mark that re-enters itself. Through a circuit whose two outputs step by a quarter turn, it reaches the common knock, which no count can see and which squares to $-1$. Then a purely algebraic step, the descent, turns that element into the algebra's complex structure.
 
-**Build this board alone:** `lake build Boards.K3Chain.Board`. That builds its 67 entry modules and the 707 tree modules they import, and nothing else of the tree.
+> **Status.** The descent and the modulator are proved in Lean outright: the descent for any rings, the modulator on Spencer-Brown's circuit. The chain from the sentence to the complex unit is proved on seven named hypotheses, met in the supplied world on the author's rulings (records 86 to 89, 98 to 118). K3 is reached **for one site's algebra**. The algebra of several sites, and an arbitrary fragment, are not covered. Nothing here is derived from the six inputs.
 
-- `Board.lean`: imports the entry modules.
-- `FILES.txt`: every module of the closure, with its path and sha256. Entry modules are marked.
-- `Audit.lean` and `Audit.out`: the axioms of every theorem in the closure, by `#auditModules` (`Boards/Audit`).
+## The chain on this page
+
+```mermaid
+flowchart TD
+    BASE["<b>The basement</b> (ruled 26 Nov)<br/>Laws of Form, chapter 11:<br/>a held state is a mark that re-enters"]
+    RUL["<b>Rulings of 19–21 Nov and records 86–89</b><br/>a corner is a quarter turn; once round is<br/>the reverse; enforceable: some step would<br/>turn the distinction"]
+    MOD["<b>The modulator</b><br/>Spencer-Brown's circuit of eight marks steps<br/>its two outputs by the quarter turn<br/>(u, v) ↦ (−v, u)"]
+    RING["<b>The knock on the ring</b> (rows 416–417)<br/>the one held state reached once the input<br/>is crossed; four steps, no fewer"]
+    WAVE["<b>The wave without end</b><br/>knocked over and brought back"]
+    ARMS["<b>A number at a place as two arms</b><br/>the knock of both modulators is<br/>the common knock"]
+    CENT["<b>The common knock is central</b><br/>where no count sees it: it commutes with<br/>the algebra the effects generate, and<br/>squares to −1"]
+    CHAIN["<b>The chain</b><br/>from the sentence to the complex unit,<br/>on seven named hypotheses"]
+    DESC["<b>The descent</b> (any rings)<br/>a central J with J² = −1<br/>makes a real algebra complex"]
+    K3P["<b>K3, for one site's algebra</b><br/>the algebra the counts generate has<br/>exactly one central J with J² = −1"]
+    REC["<b>Records 104–118</b><br/>the count, the sign, the place, the ring:<br/>the end at a place and the grid"]
+    ENDS["<b>The chain's ends</b><br/>the grid from records, the circle,<br/>the end at a place (rows 370, 405–409, 505)"]
+    OPEN["<b>K3 for several sites, or for<br/>an arbitrary fragment</b>"]
+
+    BASE --> MOD
+    BASE --> WAVE
+    RUL --> MOD
+    MOD --> ARMS
+    RING --> ARMS
+    WAVE --> ARMS
+    ARMS --> CENT --> CHAIN --> K3P
+    DESC --> K3P
+    REC --> ENDS
+    CHAIN --> ENDS
+    K3P -.-> OPEN
+
+    classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
+    classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
+    classDef rulings fill:#fff3c4,stroke:#b38600,stroke-width:2px,color:#3a2e00;
+    classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
+    classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
+    class MOD,RING,WAVE,ARMS,CENT,DESC proved;
+    class CHAIN,K3P,ENDS onrulings;
+    class BASE,RUL,REC rulings;
+    class OPEN open;
+    subgraph KEY["Key"]
+        direction LR
+        k1["Proved in Lean"]:::proved
+        k2["Proved on the author's rulings"]:::onrulings
+        k3["Rulings, readings, inputs taken as given"]:::rulings
+        k4["Not yet typed"]:::open
+        k6["The six inputs"]:::inputs
+    end
+    KEY ~~~ BASE
+```
+
+| | Colour | Meaning |
+|---|---|---|
+| 🟩 | green | **Proved in Lean**, as stated, with nothing left open. Each box says its scope: any fragment of the world, or the one tube-form world. Any hypotheses it takes are named in the statement. |
+| 🟦 | blue | **Proved in Lean, standing on the author's rulings**: the proof is complete, but what it shows holds because of rulings and readings the count behind the ends lists. |
+| 🟨 | yellow | **The author's rulings, readings and inputs**, taken as given. These are what the chain stands on. |
+| 🟥 | red | **Not yet done**: not typed in Lean for an arbitrary fragment, or not derived. |
+| 🟪 | purple | **The six inputs** (FOUNDATION_INPUTS). Nothing in the chain is derived from them yet. |
+
+The same colours mean the same thing on every page.
+
+## Theorem cards
+
+### 1 · Spencer-Brown's modulator steps its outputs by a quarter turn
+
+> ```math
+> Q(u,v) = (-v,\,u),\qquad Q^{2} = -1,\qquad Q^{4} = 1
+> ```
+>
+> where
+> - $u$ and $v$ are the two outputs of Spencer-Brown's modulator (*Laws of Form*, chapter 11), read at gates 3 and 7 of its eight marks, with a mark turned over read as a change of sign;
+> - $Q$ is one **half-wave**: the input held at its other value for four gate steps or more, until the circuit settles;
+> - the modulator's input is the crossing fed back, the oscillator that re-entry produces.
+
+**The physics.** A distinction that re-enters itself does not sit still. It oscillates, and the modulator, fed that oscillation, carries its two outputs round a cycle of four: $(u,v)\to(-v,u)\to(-u,-v)\to(v,-u)\to(u,v)$. Two steps give the reverse, and four give the identity. That is the arithmetic of $i$, produced by a circuit of marks with no number put in.
+
+**The math, step by step:**
+1. Each gate is one cross over its inputs side by side, so the circuit is a map on its eight values.
+2. At each held input exactly two states are fixed, and four gate steps carry each fixed state at one input to the next one at the other input.
+3. Reading gates 3 and 7, each half-wave gives gate 3 the turned-over value of gate 7, and gives gate 7 the value of gate 3. This is $Q$.
+4. On its other gates the circuit is not this quarter turn, so the quarter turn is a fact about these two outputs.
+
+**In Lean:** `APFPaper5.K1.Spencer_Browns_modulator_steps_its_two_outputs_by_the_quarter_turn`, `the_two_outputs_after_any_number_of_half_waves_are_the_quarter_turn_taken_that_many_times`, `on_its_other_marks_the_modulator_is_not_the_quarter_turn_of_its_two_outputs`.
+
+### 2 · The common knock is a central square root of −1
+
+> ```math
+> J^{2} = -1,\qquad J^{*}J = 1,\qquad J\,a = a\,J \;\;\text{for every } a \in \mathcal A_{\mathrm{eff}}
+> ```
+>
+> where
+> - $J$ is the **common knock**: both modulators of a place knocked together, acting on the number held there read as two arms;
+> - $\mathcal A_{\mathrm{eff}}$ is the algebra generated by the place's effects and its two one-arm knocks;
+> - "no count sees the common knock" means every count taken after a process is unchanged by $J$. With doing nothing counted as a process, this is what lets $J$ commute with every effect.
+
+**The physics.** A global phase of $i$ changes no probability. In the chain this is a theorem, not an assumption: if no count can see the common knock, the count is the weight, and the knock commutes with every effect while squaring to $-1$. It is the overall phase, found inside the algebra of observables as an element of its centre.
+
+**In Lean:** `APFSib.ChainJoined.the_chain_joined_on_two_arms_the_count_is_the_weight_and_the_common_knock_is_a_central_square_root_of_minus_one`. In the library's own world of a number at a place it holds with no hypothesis (`APFSib.ChainToK3`).
+
+### 3 · The descent: a central square root of −1 makes the algebra complex
+
+> ```math
+> \iota:\mathcal A\hookrightarrow\mathcal B,\quad J\in\mathcal B,\quad J^{2}=-1,\quad [J,\iota(\mathcal A)]=0,\quad J\,\iota(\mathcal A)\subseteq\iota(\mathcal A)
+> \;\;\Longrightarrow\;\;
+> \exists!\, j\in\mathcal A:\; \iota(j)=J,\;\; j\in Z(\mathcal A),\;\; j^{2}=-1
+> ```
+>
+> ```math
+> \mathbb C \to \mathcal A,\qquad x+iy \;\mapsto\; x + y\,j \quad\text{(central, so } \mathcal A \text{ is a complex algebra)}
+> ```
+>
+> where
+> - $\mathcal A$ and $\mathcal B$ are **any** rings, with $\iota$ one-to-one, a faithful image;
+> - $Z(\mathcal A)$ is the centre of $\mathcal A$;
+> - the negative controls are also proved: no central element of a full real matrix algebra $M_n(\mathbb R)$, $n\ge1$, squares to $-1$, and no central quaternion does.
+
+**The physics.** Why is quantum mechanics complex? Real and quaternionic quantum theories are the standard alternatives. This step says exactly what separates the complex case: a central square root of $-1$ in the algebra of observables. The real matrices and the quaternions have none, and the controls are proved. Once $j$ exists, every observable commutes with multiplication by $i$, and the algebra is complex.
+
+**In Lean:** `APFSib.Descent.the_quarter_turn_descends_to_exactly_one_central_element_that_squares_to_minus_one`, `a_central_element_that_squares_to_minus_one_makes_a_real_algebra_complex`, `no_central_element_of_a_full_real_matrix_block_squares_to_minus_one`, `no_central_quaternion_squares_to_minus_one`.
+
+**What this page does not claim:** that the basement or the rulings follow from the six inputs, or that K3 holds for the algebra of several sites or for an arbitrary fragment.
 
 ## Axiom audit
 

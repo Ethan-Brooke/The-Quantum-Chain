@@ -1,12 +1,131 @@
-# K1 and K2: the score and the readout algebra
+# K1 and K2 · The score and the readout algebra
 
-K1's score and its bilinear form, typed for any fragment with clause 2 carried as a hypothesis; K1's table under records 110 to 112; K1's knock on Spencer-Brown's ring. K2's closed words, congruence and quotient (clauses 4 to 6), the holds, and K2's end under record 122: the knock is a hold that comes back in four. Not typed: the adjoint on the quotient, and the counts' algebra as K2's readout quotient.
+**K1** asks for a score on pairs of outcomes: a number for how a test and a preparation go together, which turns out to be an inner product. **K2** asks that the tests themselves form an algebra of observables, with words of tests taken modulo what no score can tell apart. Together they give the Hilbert-space metric and the algebra it acts on, before anything is complex. K3 supplies the complex structure.
 
-**Build this board alone:** `lake build Boards.K1K2.Board`. That builds its 107 entry modules and the 485 tree modules they import, and nothing else of the tree.
+> **Status.** K1's score and K2's quotient are proved in Lean for **any fragment**, with their hypotheses named. What K1's count *is* comes down to the author's records 110 to 112. Those force K1's table up to one sentence, "an output is party to no record but its own", which is neither ruled nor derived. K2's end rests on record 122. In the tube-form world, K1 and K2 are met and the readout is realised as matrices. Nothing here is derived from the six inputs.
 
-- `Board.lean`: imports the entry modules.
-- `FILES.txt`: every module of the closure, with its path and sha256. Entry modules are marked.
-- `Audit.lean` and `Audit.out`: the axioms of every theorem in the closure, by `#auditModules` (`Boards/Audit`).
+## The chain on this page
+
+```mermaid
+flowchart TD
+    K1S["<b>K1's score, any fragment</b><br/>the symmetric part of the ordered pairing<br/>is a real inner product; clause 2 named"]
+    R110["<b>Records 110–112</b><br/>a count reads each way through K1's table<br/>on its two outputs, with signs; each output<br/>keeps a record of its own"]
+    T386["<b>Rows 386–392</b><br/>the count is K1's score of an output with<br/>itself, times the overlap; with own records<br/>at one cost, the table is forced"]
+    OWN["<b>An output is party to no record<br/>but its own</b><br/>not ruled, not derived (row 393)"]
+    T416["<b>Rows 416–417 · the knock forced</b><br/>on Spencer-Brown's ring, the one held state<br/>the circuit reaches once its input is crossed;<br/>four steps settle every held state"]
+    K2Q["<b>K2's quotient, any fragment</b><br/>closed words modulo a congruence<br/><i>clauses 4–6</i>"]
+    RQ["<b>The readout quotient</b><br/>a null space kept by contexts and adjoints<br/>is a two-sided *-ideal; the quotient<br/>carries the adjoint and every score"]
+    HYP["<b>Clauses 8, 11 and 12</b><br/>named hypotheses: separation, positivity,<br/>the state's extension"]
+    ADJ["<b>The adjoint on the quotient,<br/>for any fragment</b><br/>that the null space is kept by adjoints"]
+    CNT["<b>The counts' algebra as K2's<br/>readout quotient, any fragment</b>"]
+    K2E["<b>Row 456 · K2's end</b><br/>the knock is a hold of order four:<br/>K⁴ = 1 and K³ = K⁻¹"]
+    R122["<b>Record 122</b><br/>the knock is the occupant's own<br/>step of re-entry"]
+    OW["<b>In the tube-form world</b><br/>K1 and K2 met; the readout<br/>realised as matrices"]
+
+    K1S --> T386
+    R110 --> T386
+    T386 --> OWN
+    T416 --> K2E
+    R122 --> K2E
+    K2Q --> RQ
+    HYP -.-> K2Q
+    ADJ -.-> RQ
+    CNT -.-> K2Q
+    K1S --> K2Q
+
+    classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
+    classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
+    classDef rulings fill:#fff3c4,stroke:#b38600,stroke-width:2px,color:#3a2e00;
+    classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
+    classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
+    class K1S,K2Q,RQ,T416,OW proved;
+    class T386,K2E onrulings;
+    class R110,R122,HYP rulings;
+    class OWN,ADJ,CNT open;
+    subgraph KEY["Key"]
+        direction LR
+        k1["Proved in Lean"]:::proved
+        k2["Proved on the author's rulings"]:::onrulings
+        k3["Rulings, readings, inputs taken as given"]:::rulings
+        k4["Not yet typed"]:::open
+        k6["The six inputs"]:::inputs
+    end
+    KEY ~~~ K1S
+```
+
+| | Colour | Meaning |
+|---|---|---|
+| 🟩 | green | **Proved in Lean**, as stated, with nothing left open. Each box says its scope: any fragment of the world, or the one tube-form world. Any hypotheses it takes are named in the statement. |
+| 🟦 | blue | **Proved in Lean, standing on the author's rulings**: the proof is complete, but what it shows holds because of rulings and readings the count behind the ends lists. |
+| 🟨 | yellow | **The author's rulings, readings and inputs**, taken as given. These are what the chain stands on. |
+| 🟥 | red | **Not yet done**: not typed in Lean for an arbitrary fragment, or not derived. |
+| 🟪 | purple | **The six inputs** (FOUNDATION_INPUTS). Nothing in the chain is derived from them yet. |
+
+The same colours mean the same thing on every page.
+
+## Theorem cards
+
+### 1 · K1's score is a real inner product
+
+> ```math
+> g(x,y) = \tfrac12\big(C(\theta x,y) + C(\theta y,x)\big),\qquad
+> \omega(x,y) = \tfrac12\big(C(\theta x,y) - C(\theta y,x)\big),\qquad
+> C(\theta x,y) = g(x,y) + \omega(x,y)
+> ```
+>
+> ```math
+> g(x,x) = C(\theta x, x),\qquad \omega(x,x) = 0,\qquad
+> g(x+y,x+y) + g(x-y,x-y) = 2g(x,x) + 2g(y,y)
+> ```
+>
+> where
+> - $V_P$ and $V_E$ are the real spaces of preparation classes (states) and test classes (effects);
+> - $C: V_E\times V_P\to\mathbb R$ is the **ordered pairing**, the score of a test against a preparation, assumed real-bilinear (clause 2, named as `IsBilinear`);
+> - $\theta: V_P\to V_E$ is a linear isomorphism, pairing each preparation with its own test;
+> - $g$ is the **ledger form**, the symmetric part, and $\omega$ is the **orientation form**, the antisymmetric part.
+>
+> If the diagonal $C(\theta x,x)$ is non-negative and vanishes only at $x=0$, then $g$ is **positive definite**: a real inner product on states.
+
+**The physics.** In quantum theory, the probability that a state passes a test comes from an inner product. Here that structure is read off the score. Its symmetric part is a metric, positive definite as soon as a state always passes its own test. Its antisymmetric part is the kind of term that becomes the imaginary part of a Hermitian inner product once the algebra is complex (K3). The parallelogram law is what makes $g$ come from a norm. Nothing here uses that $\theta$ is invertible, only that it is linear.
+
+**In Lean:** `APFPaper5.K1.ledgerForm_symm`, `exchanged_eq_ledger_add_orientation`, `orientationForm_antisymm`, `diagonal_parallelogram`, `ledgerForm_posDef`. Status: conditional on the named hypotheses, proved for any fragment.
+
+### 2 · The readout algebra is a quotient by the null ideal
+
+> ```math
+> \mathcal N = \{\, a \in \mathcal W \;:\; s(a) = 0 \text{ for every score } s \text{ in the family} \,\},
+> \qquad
+> \mathcal A = \mathcal W / \mathcal N
+> ```
+>
+> where
+> - $\mathcal W$ is the algebra of **words**: tests composed in sequence, with formal combinations;
+> - a family of scores is **closed under contexts and adjoints**: if $s$ is in it, then $a\mapsto s(uav)$ for any words $u,v$, and $a\mapsto s(a^{*})$, are combinations of scores in it;
+> - $\mathcal N$ is the **null space**: the combinations no score in the family can see;
+> - $\mathcal A$ is the **readout algebra**: words up to everything no score tells apart.
+>
+> Then $\mathcal N$ is a two-sided ideal with $\mathcal N^{*}=\mathcal N$, so $\mathcal A$ is a $*$-algebra. The quotient map is onto with kernel $\mathcal N$, and every score that vanishes on $\mathcal N$ factors through $\mathcal A$ in exactly one way.
+
+**The physics.** This is the operational equivalence of measurement sequences, and the same step as the null-ideal quotient in the GNS construction. Two procedures that no experiment can tell apart are the same observable. Because the family is closed under context ($uav$) and under the adjoint, the identification respects multiplication and the $*$, so what is left is an algebra of observables.
+
+**In Lean:** `APFSib.ReadoutQuotient.the_score_null_space_of_a_context_and_adjoint_saturated_family_is_an_adjoint_stable_two_sided_ideal`, `the_quotient_by_an_adjoint_stable_two_sided_ideal_carries_the_adjoint`, `every_score_that_is_nought_on_the_ideal_factors_through_the_quotient_in_one_way`. **Not done (red):** that the null space of an arbitrary fragment is closed under adjoints. That is the hypothesis this card takes.
+
+### 3 · K2's end: the knock is a hold of order four
+
+> ```math
+> K \in \mathrm{Hold},\qquad K^{4} = 1,\qquad K^{3} = K^{-1}
+> ```
+>
+> where
+> - $K$ is the **knock**: the occupant's own step of re-entry, Spencer-Brown's mark crossing back into itself (record 122);
+> - a **hold** is a step that keeps every record: a symmetry of the readout, changing nothing any score sees;
+> - in the tube-form world $K$ acts as multiplication by $i$ at every site.
+
+**The physics.** A step that keeps every record and returns after four applications generates a $\mathbb Z_4$ symmetry of the readout, the four powers of $i$. On Spencer-Brown's ring it is forced as well (rows 416 and 417). With the input crossed, the knock's state is the one held state the circuit reaches, and four steps, no fewer, settle every held state. This order-four step is what K3 turns into a central $J$ with $J^2=-1$.
+
+**In Lean:** `APFPaper5.K2.UnderRecord122.under_record_122_the_knock_is_a_hold_it_comes_back_in_four_and_three_knocks_undo_it`; `APFPaper5.K1.TheKnockForced.the_knock_crosses_the_input_is_held_and_four_or_more_steps_give_its_ring` and `three_steps_are_not_enough_from_any_held_state`.
+
+**What this page does not claim:** that records 110 to 112 or 122 follow from the six inputs, or that K2's clauses 8, 11 and 12 hold for an arbitrary fragment.
 
 ## Axiom audit
 
