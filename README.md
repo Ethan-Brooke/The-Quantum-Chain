@@ -17,6 +17,8 @@ Each file's header carries its own `status`, `source` and `statement`. They say 
 
 Paper 5 sets out what a quantum theory has to supply, in five stages and a target. Each stage is a set of clauses, K1 to K5, and the target is the "far end": effects, states and the trace rule. The diagram shows how each stage stands in this repository. An arrow means "rests on". A dashed arrow is a reading, or holds only in the one world. A dashed line with no arrowhead joins things that the chain does not yet connect: the six inputs sit at the top, and the red box between them and K1 is the step that has not been done.
 
+**Go to a stage:** [K1 · K2](Boards/K1K2) · [K3 chain](Boards/K3Chain) · [K4](Boards/K4) · [K5 and the far end](Boards/Map) · [The calls](Boards/Calls)
+
 ```mermaid
 flowchart TD
     IN["<b>The six inputs</b><br/>FOUNDATION_INPUTS 2026-11-28.1<br/>with the Laws of Form basement"]
@@ -55,6 +57,18 @@ flowchart TD
     class CALLS rulings;
     class K4,K5,GAP,FEG open;
     class IN inputs;
+    click K1 "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2" "K1 and K2"
+    click K2 "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2" "K1 and K2"
+    click K3 "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain" "The K3 chain"
+    click K3C "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain" "The K3 chain"
+    click K4 "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4" "K4"
+    click K5 "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map" "The map to the far end"
+    click W "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4" "The tube form"
+    click WR "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4" "W-04"
+    click ASM "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map" "The assembly theorem"
+    click FEW "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map" "The far end"
+    click FEG "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map" "The far end"
+    click CALLS "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls" "The calls"
     subgraph KEY["Key"]
         direction LR
         k1["Proved in Lean"]:::proved
@@ -65,6 +79,8 @@ flowchart TD
     end
     KEY ~~~ IN
 ```
+
+**Go to a stage:** [K1 · K2](Boards/K1K2) · [K3 chain](Boards/K3Chain) · [K4](Boards/K4) · [K5 and the far end](Boards/Map) · [The calls](Boards/Calls)
 
 | | Colour | Meaning |
 |---|---|---|
