@@ -22,19 +22,19 @@ Paper 5 sets out what a quantum theory has to supply, in five stages and a targe
 ```mermaid
 flowchart TD
     IN["<b>The six inputs</b><br/>FOUNDATION_INPUTS 2026-11-28.1<br/>with the Laws of Form basement"]
-    K1["<b>K1 · the score</b><br/>a bilinear form on pairs of outcomes<br/><i>clauses 1–3</i>"]
-    K2["<b>K2 · the readout algebra</b><br/>words modulo a congruence:<br/>the algebra of observables<br/><i>clauses 4–12</i>"]
-    K3["<b>K3 · the quarter turn</b><br/>a central J with J² = −1:<br/>the algebra is complex<br/><i>clauses 13–24</i>"]
-    K4["<b>K4 · two systems together</b><br/>the tensor product, both factors<br/>sharing one i<br/><i>clauses 25–28</i>"]
-    K5["<b>K5 · the Choi corner</b><br/>complete positivity, through<br/>the Choi–Jamiołkowski map<br/><i>clauses 29–32</i>"]
-    FEG["<b>The far end, for any fragment</b><br/>effects, states and the trace rule<br/>p = tr(ρE): the route through<br/>K4 and K5 is not typed"]
+    K1["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K1 · the score</a></b><br/>a bilinear form on pairs of outcomes<br/><i>clauses 1–3</i>"]
+    K2["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K2 · the readout algebra</a></b><br/>words modulo a congruence:<br/>the algebra of observables<br/><i>clauses 4–12</i>"]
+    K3["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>K3 · the quarter turn</a></b><br/>a central J with J² = −1:<br/>the algebra is complex<br/><i>clauses 13–24</i>"]
+    K4["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4'>K4 · two systems together</a></b><br/>the tensor product, both factors<br/>sharing one i<br/><i>clauses 25–28</i>"]
+    K5["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>K5 · the Choi corner</a></b><br/>complete positivity, through<br/>the Choi–Jamiołkowski map<br/><i>clauses 29–32</i>"]
+    FEG["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The far end, for any fragment</a></b><br/>effects, states and the trace rule<br/>p = tr(ρE): the route through<br/>K4 and K5 is not typed"]
 
-    WR["<b>The world of record (W-04)</b><br/>the tube form is the world,<br/>derived on records 134–138"]
-    W["<b>The tube-form world</b><br/>a cubic lattice with ℤ₄ gauge links,<br/>a quarter flux quantum through one<br/>plaquette in each 2×2 cell"]
-    K3C["<b>The K3 chain</b><br/>from the re-entering mark<br/>to the complex unit"]
-    ASM["<b>The assembly theorem</b><br/>in the tube-form world, from the mark<br/>to the far end as ruled, at every<br/>situation, no open condition"]
-    FEW["<b>The far end, in the tube-form world</b><br/>effects, states and the trace rule<br/>p = tr(ρE): met"]
-    CALLS["<b>33 rulings, readings and inputs</b><br/>behind the chain's seven ends<br/>(BASIS 31)"]
+    WR["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4'>The world of record (W-04)</a></b><br/>the tube form is the world,<br/>derived on records 134–138"]
+    W["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4'>The tube-form world</a></b><br/>a cubic lattice with ℤ₄ gauge links,<br/>a quarter flux quantum through one<br/>plaquette in each 2×2 cell"]
+    K3C["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>The K3 chain</a></b><br/>from the re-entering mark<br/>to the complex unit"]
+    ASM["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The assembly theorem</a></b><br/>in the tube-form world, from the mark<br/>to the far end as ruled, at every<br/>situation, no open condition"]
+    FEW["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The far end, in the tube-form world</a></b><br/>effects, states and the trace rule<br/>p = tr(ρE): met"]
+    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>33 rulings, readings and inputs</a></b><br/>behind the chain's seven ends<br/>(BASIS 31)"]
 
     GAP["<b>The derivation from the six inputs</b><br/>not done: nothing in the chain<br/>is derived from the inputs yet"]
     IN -.- GAP -.- K1
@@ -57,18 +57,6 @@ flowchart TD
     class CALLS rulings;
     class K4,K5,GAP,FEG open;
     class IN inputs;
-    click K1 "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2" "K1 and K2"
-    click K2 "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2" "K1 and K2"
-    click K3 "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain" "The K3 chain"
-    click K3C "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain" "The K3 chain"
-    click K4 "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4" "K4"
-    click K5 "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map" "The map to the far end"
-    click W "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4" "The tube form"
-    click WR "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4" "W-04"
-    click ASM "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map" "The assembly theorem"
-    click FEW "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map" "The far end"
-    click FEG "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map" "The far end"
-    click CALLS "https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls" "The calls"
     subgraph KEY["Key"]
         direction LR
         k1["Proved in Lean"]:::proved
