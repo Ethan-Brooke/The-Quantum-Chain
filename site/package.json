@@ -1,0 +1,6 @@
+{
+  "name": "the-quantum-chain-site",
+  "private": true,
+  "description": "Build tools for the website: KaTeX typesets the math at build time; Mermaid is shipped with the page.",
+  "dependencies": { "katex": "0.16.9", "mermaid": "10.9.1" }
+}

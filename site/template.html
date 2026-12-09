@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Quantum Chain</title>
+<meta name="claude:search" content="An explorable map of a Lean-formalized chain of theorems from a score on pairs of outcomes to the trace rule of quantum theory. A route map at the top shows each stage coloured by how it stands; each theorem card opens in layers: the physics, the math step by step, and the Lean proof. Like an annotated proof atlas or an interactive textbook chapter.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
+<style>
+/* VOICE formal and exact: a proof atlas, read slowly
+   IDEA an atlas plate: the chain drawn as a route map of stations, each plate below opens like a fold-out
+   PICTURE the route map of the chain, two lines (any fragment, the tube-form world), stations coloured by status
+   COLOUR deep sea #0a2540 plate, white page, status colours green, blue, gold, red, violet; pink #ff5c8a for links
+   TYPE Hanken Grotesk 300 display, Hanken Grotesk text, KaTeX for mathematics
+   LAYOUT plate band with title and route map across the top; sticky stage links; stages as bands of cards in one column */
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#0b1420);--ink:light-dark(#0e1726,#e6edf6);--mute:light-dark(#4a5568,#a9b6c6);--rule:light-dark(#d9e1ea,#22324a);--plate:#0a2540;--sky:#8fd3ff;--pink:light-dark(#c2185b,#ff7aa2);--box:light-dark(#f4f8fc,#0f1c2d);--green:light-dark(#2e7d32,#7fd18a);--blue:light-dark(#1f5fa8,#8fb8ff);--gold:light-dark(#9a7400,#f2c94c);--red:light-dark(#b3261e,#ff8a80);--violet:light-dark(#6a3fa0,#c9a6ff)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:64px}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 "Hanken Grotesk",system-ui,sans-serif;overflow-x:clip}
+a{color:var(--pink)}
+.band{padding-block:clamp(24px,3.5vw,52px);padding-inline:max(5vw,16px)}
+.wrap{max-width:980px;margin-inline:auto}
+pre,.scroll{overflow-x:auto}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+.plate{background:var(--plate);color:#eaf4ff}
+.plate h1{font-weight:300;font-size:clamp(36px,5.6vw,60px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
+.plate p.lede{max-width:66ch;color:#c9dcef;margin:0 0 18px}
+.plate a{color:#ffb3c9}
+.route{position:relative;height:330px;min-width:820px}
+.route svg{position:absolute;inset:0;width:100%;height:100%}
+.route .st{cursor:pointer}
+.route .st:focus{outline:none}
+.route .st:focus circle,.route .st:hover circle{stroke:#fff;stroke-width:3}
+.key{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:12px;font-size:14px;color:#c9dcef}
+.key span{display:inline-flex;align-items:center;gap:7px}
+.key i{width:12px;height:12px;border-radius:50%;display:inline-block}
+.claim{margin-top:14px;font-size:15px;color:#c9dcef;max-width:80ch}
+</style>
+<header class="plate band">
+<div class="wrap" style="max-width:1240px">
+<h1>The Quantum Chain</h1>
+<p class="lede">A chain of theorems, proved in Lean 4, from a score on pairs of outcomes to the trace rule of quantum theory. The map shows how each stage stands. Choose a station to open its plates, then open each theorem in layers: the physics, the math step by step, and the proof in Lean.</p>
+<div class="scroll"><div class="route" id="route"><svg id="routeSvg" role="img" aria-label="Route map of the chain"></svg></div></div>
+<div class="key">
+<span><i style="background:#7fd18a"></i>Proved in Lean</span>
+<span><i style="background:#8fb8ff"></i>Proved, standing on the author's rulings</span>
+<span><i style="background:#f2c94c"></i>Rulings and inputs taken as given</span>
+<span><i style="background:#ff8a80"></i>Not yet done</span>
+<span><i style="background:#c9a6ff"></i>The six inputs</span>
+</div>
+<p class="claim">Every theorem here is proved as stated, on Lean's standard axioms, with no sorry. The chain is proved in a supplied world on the author's rulings, 33 of which stand behind its ends. Nothing here is derived from the six inputs, and nothing here claims that Born's rule is derived. Source: <a href="https://github.com/Ethan-Brooke/The-Quantum-Chain">github.com/Ethan-Brooke/The-Quantum-Chain</a>.</p>
+</div>
+</header>
+
+<style>
+nav.stages{position:sticky;top:0;z-index:5;background:color-mix(in srgb,var(--bg) 92%,transparent);backdrop-filter:blur(6px);border-bottom:1px solid var(--rule)}
+nav.stages .in{display:flex;flex-wrap:wrap;gap:4px 22px;padding:12px max(5vw,16px);max-width:1240px;margin-inline:auto;font-weight:600}
+nav.stages a{color:var(--ink);text-decoration:none;padding:6px 0;border-bottom:2px solid transparent}
+nav.stages a:hover,nav.stages a:focus{border-bottom-color:var(--pink);outline:none}
+</style>
+<nav class="stages"><div class="in">{{NAV}}<a href="#notation">Notation</a></div></nav>
+
+<style>
+.stage{border-bottom:1px solid var(--rule)}
+.shead{padding-bottom:8px}
+.shead h2,.stage .body h2{font-weight:300;font-size:clamp(30px,4vw,44px);line-height:1.08;letter-spacing:-.02em;margin:0 0 12px;max-width:980px;text-wrap:balance}
+.shead>*,.stage .body>*{max-width:980px;margin-inline:auto}
+.shead h2{margin-inline:auto}
+.status{border-left:3px solid var(--blue);padding:2px 0 2px 14px;color:var(--mute);font-size:16px}
+.status p{margin:0}
+.src{font-size:15px}
+.dag{padding-block:8px}
+.dag pre.mermaid{max-width:1100px;margin-inline:auto;background:transparent;text-align:center}
+.setting,.card{border:1px solid var(--rule);border-radius:10px;padding:clamp(16px,2.4vw,28px);margin-block:22px;background:var(--bg)}
+.card h3{font-size:clamp(21px,2.4vw,26px);line-height:1.2;margin:0 0 14px;font-weight:600;text-wrap:balance}
+.box{background:var(--box);border:1px solid var(--rule);border-radius:8px;padding:6px 18px}
+.box ul{padding-left:1.2em}
+details.layer{border-top:1px solid var(--rule);margin-top:10px}
+details.layer summary{cursor:pointer;list-style:none;padding:12px 0;font-weight:600;display:flex;align-items:center;gap:10px;min-height:44px}
+details.layer summary::-webkit-details-marker{display:none}
+details.layer summary::before{content:"";width:9px;height:9px;border-right:2px solid var(--pink);border-bottom:2px solid var(--pink);transform:rotate(-45deg);transition:transform .2s}
+details.layer[open] summary::before{transform:rotate(45deg)}
+details.layer summary:focus-visible{outline:2px solid var(--pink);outline-offset:2px}
+details.layer .in{padding:0 0 8px}
+.note{color:var(--mute);font-size:15px;margin-top:10px}
+.math{overflow-x:auto;overflow-y:hidden;padding:2px 0}.katex-display{margin:.6em 0}
+code{font-size:.86em;overflow-wrap:anywhere;background:var(--box);padding:1px 5px;border-radius:4px}
+table{border-collapse:collapse;width:100%;font-size:15px}
+th,td{border-bottom:1px solid var(--rule);padding:7px 8px;text-align:left;vertical-align:top}
+.tablewrap{overflow-x:auto}
+@media(max-width:600px){body{font-size:16px}table{font-size:13px}}
+</style>
+<main>
+{{STAGES}}
+<section class="stage" id="notation"><div class="band body"><h2>Notation</h2>{{NOTATION}}</div></section>
+</main>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/mermaid/10.9.1/mermaid.min.js"></script>
+<script>
+{
+const C={g:'#7fd18a',b:'#8fb8ff',y:'#f2c94c',r:'#ff8a80',v:'#c9a6ff'};
+const A=[{t:'Six inputs',u:'the foundation',s:'v',h:'calls'},{t:'Not derived',u:'from the inputs yet',s:'r',h:'calls',gap:1},{t:'K1',u:'the score',s:'g',h:'k1k2'},{t:'K2',u:'readout algebra',s:'g',h:'k1k2'},{t:'K3',u:'J² = −1, one site',s:'g',h:'k3'},{t:'K4',u:'two systems',s:'r',h:'k4'},{t:'K5',u:'Choi corner',s:'r',h:'map'},{t:'Far end',u:'any fragment',s:'r',h:'map'}];
+const B=[{t:'W-04',u:'world of record',s:'b',h:'k4'},{t:'Tube-form world',u:'ℤ₄ flux tubes',s:'g',h:'k4'},{t:'The bridge',u:'rank two, every site',s:'g',h:'map'},{t:'Assembly',u:'every situation',s:'g',h:'map'},{t:'Far end',u:'met in this world',s:'g',h:'map'}];
+const svg=document.getElementById('routeSvg');
+const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;const m=70,ya=H*.36,yb=H*.76;
+ const xa=i=>m+i*(W-2*m)/(A.length-1);const xb=i=>xa(3)+i*(xa(7)-xa(3))/(B.length-1);
+ let s='';
+ s+=`<text x="${m-40}" y="20" fill="#8fd3ff" font-size="14">Paper 5's chain, for any fragment of the world</text>`;
+ s+=`<text x="${m-40}" y="${yb+5}" fill="#8fd3ff" font-size="14">In the tube-form world</text>`;
+ for(let i=0;i<A.length-1;i++){const d=A[i].gap||A[i+1].gap;s+=`<line x1="${xa(i)}" y1="${ya}" x2="${xa(i+1)}" y2="${ya}" stroke="${d?'#ff8a80':'#cfe6ff'}" stroke-width="${d?3:6}" ${d?'stroke-dasharray="6 6"':''} stroke-linecap="round"/>`}
+ for(let i=0;i<B.length-1;i++){s+=`<line x1="${xb(i)}" y1="${yb}" x2="${xb(i+1)}" y2="${yb}" stroke="${i==0?'#8fb8ff':'#cfe6ff'}" stroke-width="${i==0?3:6}" ${i==0?'stroke-dasharray="6 6"':''} stroke-linecap="round"/>`}
+ const xk=xa(4),xs=xb(3),ym=(ya+yb)/2;
+ s+=`<path d="M${xk} ${ya+14} C ${xk} ${ym}, ${xs} ${ym}, ${xs} ${yb-14}" fill="none" stroke="#8fb8ff" stroke-width="2.5" stroke-dasharray="6 6"/>`;
+ s+=`<text x="${(xk+xs)/2+10}" y="${ym-4}" fill="#8fb8ff" font-size="13">the K3 chain meets at the complex unit</text>`;
+ const st=(x,y,n,above)=>{const ty=above?y-44:y+34,fs=W<900?13:15;return `<g class="st" tabindex="0" role="link" data-h="${n.h}" aria-label="${esc(n.t+', '+n.u)}"><circle cx="${x}" cy="${y}" r="13" fill="${C[n.s]}" stroke="#0a2540" stroke-width="3"/><text x="${x}" y="${ty}" text-anchor="middle" fill="#ffffff" font-size="${fs}" font-weight="700">${esc(n.t)}</text><text x="${x}" y="${ty+17}" text-anchor="middle" fill="#a9c7e6" font-size="${fs-2}">${esc(n.u)}</text></g>`};
+ A.forEach((n,i)=>s+=st(xa(i),ya,n,true));B.forEach((n,i)=>s+=st(xb(i),yb,n,false));
+ svg.innerHTML=s;
+ svg.querySelectorAll('.st').forEach(g=>{const go=()=>{location.hash=g.dataset.h};g.addEventListener('click',go);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+};
+const ro=new ResizeObserver(draw);ro.observe(svg);
+document.querySelectorAll('main table').forEach(t=>{const w=document.createElement('div');w.className='tablewrap';t.parentNode.insertBefore(w,t);w.appendChild(t)});
+if(window.mermaid){const dark=document.documentElement.dataset.theme==='dark'||(!document.documentElement.dataset.theme&&matchMedia('(prefers-color-scheme: dark)').matches);mermaid.initialize({startOnLoad:false,theme:dark?'dark':'neutral',securityLevel:'strict',flowchart:{htmlLabels:true}});mermaid.run({querySelector:'pre.mermaid'}).catch(()=>{})}
+}
+</script>
+</body>
+</html>

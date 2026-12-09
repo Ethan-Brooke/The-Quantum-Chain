@@ -2,3 +2,4 @@
 *.olean
 *.ilean
 *.trace
+site/node_modules/
