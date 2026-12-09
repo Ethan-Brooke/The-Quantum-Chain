@@ -18,7 +18,7 @@ flowchart TD
     HYP["<b>Clauses 8, 11 and 12</b><br/>named hypotheses: separation, positivity,<br/>the state's extension"]
     ADJ["<b>The adjoint on the quotient,<br/>for any fragment</b><br/>that the null space is kept by adjoints"]
     CNT["<b>The counts' algebra as K2's<br/>readout quotient, any fragment</b>"]
-    K2E["<b>Row 456 · K2's end</b><br/>the knock is a hold of order four:<br/>K⁴ = 1 and K³ = K⁻¹"]
+    K2E["<b>Row 456 · K2's end</b><br/>the knock Z is a hold of order four:<br/>Z⁴ = 1 and Z³ = Z⁻¹"]
     R122["<b>Record 122</b><br/>the knock is the occupant's own<br/>step of re-entry"]
     OW["<b>In the tube-form world</b><br/>K1 and K2 met; the readout<br/>realised as matrices"]
 
@@ -65,65 +65,94 @@ The same colours mean the same thing on every page.
 
 ## Theorem cards
 
+Symbols follow [NOTATION.md](../../NOTATION.md).
+
 ### 1 · K1's score is a real inner product
 
 > ```math
-> g(x,y) = \tfrac12\big(C(\theta x,y) + C(\theta y,x)\big),\qquad
-> \omega(x,y) = \tfrac12\big(C(\theta x,y) - C(\theta y,x)\big),\qquad
-> C(\theta x,y) = g(x,y) + \omega(x,y)
-> ```
->
-> ```math
-> g(x,x) = C(\theta x, x),\qquad \omega(x,x) = 0,\qquad
-> g(x+y,x+y) + g(x-y,x-y) = 2g(x,x) + 2g(y,y)
+> \langle \theta s, t\rangle \;=\; g(s,t) + \omega(s,t),
+> \qquad
+> g(s,t) = \tfrac12\big(\langle\theta s,t\rangle + \langle\theta t,s\rangle\big),
+> \qquad
+> \omega(s,t) = \tfrac12\big(\langle\theta s,t\rangle - \langle\theta t,s\rangle\big)
 > ```
 >
 > where
-> - $V_P$ and $V_E$ are the real spaces of preparation classes (states) and test classes (effects);
-> - $C: V_E\times V_P\to\mathbb R$ is the **ordered pairing**, the score of a test against a preparation, assumed real-bilinear (clause 2, named as `IsBilinear`);
-> - $\theta: V_P\to V_E$ is a linear isomorphism, pairing each preparation with its own test;
-> - $g$ is the **ledger form**, the symmetric part, and $\omega$ is the **orientation form**, the antisymmetric part.
+> - $V$ is the real space of preparation classes (states), and $V^{*}$ the space of test classes (effects);
+> - $\langle e,s\rangle$ is the **score** of test $e$ on preparation $s$, assumed real-bilinear (clause 2, named as `IsBilinear`);
+> - $\theta:V\to V^{*}$ is linear, pairing each preparation with its own test;
+> - $g$ is the **ledger form**, the symmetric part, and $\omega$ the **orientation form**, the antisymmetric part.
 >
-> If the diagonal $C(\theta x,x)$ is non-negative and vanishes only at $x=0$, then $g$ is **positive definite**: a real inner product on states.
+> Then $g$ is a symmetric bilinear form with $g(s,s)=\langle\theta s,s\rangle$, and $\omega$ is alternating. If in addition $\langle\theta s,s\rangle\ge0$, with equality only at $s=0$, then $g$ is **positive definite**: a real inner product on states.
 
-**The physics.** In quantum theory, the probability that a state passes a test comes from an inner product. Here that structure is read off the score. Its symmetric part is a metric, positive definite as soon as a state always passes its own test. Its antisymmetric part is the kind of term that becomes the imaginary part of a Hermitian inner product once the algebra is complex (K3). The parallelogram law is what makes $g$ come from a norm. Nothing here uses that $\theta$ is invertible, only that it is linear.
+**The physics.** In quantum theory the probability that a state passes a test comes from an inner product. Here that structure is read off the score. Its symmetric part is a metric, positive definite as soon as every state passes its own test with a non-negative score that vanishes only for the zero state. Its antisymmetric part has the form that becomes the imaginary part of a Hermitian inner product once the algebra is complex, as in a Kähler triple $(g,J,\omega)$ with $\omega(s,t)=g(Js,t)$. That last link is K3's business, and nothing here assumes it.
 
-**In Lean:** `APFPaper5.K1.ledgerForm_symm`, `exchanged_eq_ledger_add_orientation`, `orientationForm_antisymm`, `diagonal_parallelogram`, `ledgerForm_posDef`. Status: conditional on the named hypotheses, proved for any fragment.
+**The math, step by step:**
+1. **Split into symmetric and antisymmetric parts** (`exchanged_eq_ledger_add_orientation`). Adding the two definitions gives $\langle\theta s,t\rangle = g(s,t)+\omega(s,t)$.
+2. **Symmetry and alternation** (`ledgerForm_symm`, `orientationForm_antisymm`, `ledgerForm_diag`, `orientationForm_diag`). Exchanging $s$ and $t$ fixes $g$ and negates $\omega$. On the diagonal, $\omega(s,s)=0$ and $g(s,s)=\langle\theta s,s\rangle$.
+3. **Bilinearity** (`ledgerForm_add_left`, `ledgerForm_smul_left`). Since the score is bilinear and $\theta$ is linear, $g(s+s',t)=g(s,t)+g(s',t)$ and $g(as,t)=a\,g(s,t)$.
+4. **The parallelogram law** (`diagonal_parallelogram`). Expanding by steps 2 and 3,
+   ```math
+   g(s+t,s+t) + g(s-t,s-t) = 2\,g(s,s) + 2\,g(t,t),
+   ```
+   so the diagonal $s\mapsto g(s,s)$ is a quadratic form, and $g$ is recovered from it by polarization.
+5. **Positivity** (`ledgerForm_posDef`). Under `FaithfulNonnegDiagonal`, $g(s,s)=\langle\theta s,s\rangle\ge0$, with equality only at $s=0$.
+
+Nothing here uses that $\theta$ is invertible, or that the score is non-degenerate: only that $\theta$ is linear.
+
+**Checked numerically.** On 500 random bilinear scores and linear maps $\theta$, every identity of steps 1 to 4 holds. With a faithful non-negative diagonal, $g$ is positive definite in every case ([`checks/check_k1_card.py`](checks/check_k1_card.py), sha256 `5523970a…`).
 
 ### 2 · The readout algebra is a quotient by the null ideal
 
 > ```math
-> \mathcal N = \{\, a \in \mathcal W \;:\; s(a) = 0 \text{ for every score } s \text{ in the family} \,\},
+> \mathcal N \;=\; \{\, a\in\mathcal W \;:\; \sigma(a)=0 \ \text{for every } \sigma\in\Sigma \,\},
 > \qquad
-> \mathcal A = \mathcal W / \mathcal N
+> \mathcal A \;=\; \mathcal W/\mathcal N
 > ```
 >
 > where
-> - $\mathcal W$ is the algebra of **words**: tests composed in sequence, with formal combinations;
-> - a family of scores is **closed under contexts and adjoints**: if $s$ is in it, then $a\mapsto s(uav)$ for any words $u,v$, and $a\mapsto s(a^{*})$, are combinations of scores in it;
-> - $\mathcal N$ is the **null space**: the combinations no score in the family can see;
-> - $\mathcal A$ is the **readout algebra**: words up to everything no score tells apart.
+> - $\mathcal W$ is a real algebra with an adjoint $a\mapsto a^{*}$: the **words** of tests, composed in sequence, with their formal combinations;
+> - $\Sigma$ is a family of real linear **scores** on $\mathcal W$, closed under contexts and adjoints. For each $\sigma\in\Sigma$ and all words $u,v$, the maps $a\mapsto\sigma(uav)$ and $a\mapsto\sigma(a^{*})$ are combinations of scores in $\Sigma$;
+> - $\mathcal N$ is the **null space**, the combinations no score sees, and $\mathcal A$ is the **readout algebra**.
 >
-> Then $\mathcal N$ is a two-sided ideal with $\mathcal N^{*}=\mathcal N$, so $\mathcal A$ is a $*$-algebra. The quotient map is onto with kernel $\mathcal N$, and every score that vanishes on $\mathcal N$ factors through $\mathcal A$ in exactly one way.
+> Then $\mathcal N$ is a two-sided ideal with $\mathcal N^{*}=\mathcal N$, so $\mathcal A$ is a $*$-algebra. The quotient map is onto with kernel $\mathcal N$, and every score vanishing on $\mathcal N$ factors through $\mathcal A$ in exactly one way. If some score has $\sigma(1)=1$, then $1\notin\mathcal N$, and $\mathcal A$ is not zero.
 
-**The physics.** This is the operational equivalence of measurement sequences, and the same step as the null-ideal quotient in the GNS construction. Two procedures that no experiment can tell apart are the same observable. Because the family is closed under context ($uav$) and under the adjoint, the identification respects multiplication and the $*$, so what is left is an algebra of observables.
+**The physics.** This is the operational equivalence of measurement sequences, and the same step as the null-ideal quotient in the GNS construction. Two procedures no experiment can tell apart are the same observable. Because the scores are closed under context, $uav$, and under the adjoint, the identification respects multiplication and the $*$. What is left is an algebra of observables.
 
-**In Lean:** `APFSib.ReadoutQuotient.the_score_null_space_of_a_context_and_adjoint_saturated_family_is_an_adjoint_stable_two_sided_ideal`, `the_quotient_by_an_adjoint_stable_two_sided_ideal_carries_the_adjoint`, `every_score_that_is_nought_on_the_ideal_factors_through_the_quotient_in_one_way`. **Not done (red):** that the null space of an arbitrary fragment is closed under adjoints. That is the hypothesis this card takes.
+**The math, step by step:**
+1. **$\mathcal N$ is a subspace**, as an intersection of kernels of linear maps.
+2. **It is a two-sided ideal** (`the_score_null_space_of_a_context_and_adjoint_saturated_family_is_an_adjoint_stable_two_sided_ideal`). If $a\in\mathcal N$ and $\sigma\in\Sigma$, then $\sigma(uav)=\sum_k c_k\,\sigma_k(a)=0$, since each $\sigma_k$ vanishes on $a$. So $uav\in\mathcal N$.
+3. **It is closed under the adjoint.** In the same way, $\sigma(a^{*})=\sum_k c_k\,\sigma_k(a)=0$, so $a^{*}\in\mathcal N$.
+4. **The quotient carries the structure** (`the_quotient_by_an_adjoint_stable_two_sided_ideal_carries_the_adjoint`, `the_quotient_map_is_onto_and_its_kernel_is_the_ideal`). The product and the adjoint pass to classes, because $\mathcal N$ is a two-sided $*$-ideal.
+5. **Scores factor uniquely** (`every_score_that_is_nought_on_the_ideal_factors_through_the_quotient_in_one_way`). A score that vanishes on $\mathcal N$ is constant on each class, so it defines exactly one map on $\mathcal A$.
 
-### 3 · K2's end: the knock is a hold of order four
+This card is pure algebra. There is no number to check by simulation; the proof is the check.
+
+**Not done (red):** that the scores of an arbitrary fragment are closed under adjoints. That is the hypothesis this card takes, and K2's clauses 8, 11 and 12 are named hypotheses beside it.
+
+### 3 · K2's end: the knock comes back in four
 
 > ```math
-> K \in \mathrm{Hold},\qquad K^{4} = 1,\qquad K^{3} = K^{-1}
+> Z \in \mathcal H,\qquad Z^{4} = \mathrm{id},\qquad Z^{3}\circ Z = \mathrm{id}
 > ```
 >
 > where
-> - $K$ is the **knock**: the occupant's own step of re-entry, Spencer-Brown's mark crossing back into itself (record 122);
-> - a **hold** is a step that keeps every record: a symmetry of the readout, changing nothing any score sees;
-> - in the tube-form world $K$ acts as multiplication by $i$ at every site.
+> - $Z$ is the **knock**: the occupant's own step of re-entry, Spencer-Brown's mark crossing back into itself;
+> - $\mathcal H$ is the set of **holds**. Under record 122, a hold is a run of knocks, so $Z$ is one by definition;
+> - in the tube-form world, $Z$ acts as multiplication by $i$ at every site: a $\mathbb Z_4$ clock operator.
 
-**The physics.** A step that keeps every record and returns after four applications generates a $\mathbb Z_4$ symmetry of the readout, the four powers of $i$. On Spencer-Brown's ring it is forced as well (rows 416 and 417). With the input crossed, the knock's state is the one held state the circuit reaches, and four steps, no fewer, settle every held state. This order-four step is what K3 turns into a central $J$ with $J^2=-1$.
+**The physics.** A step that returns after four applications generates the four powers of a phase, $\{1,i,-1,-i\}$, which is a $\mathbb Z_4$ symmetry. K3 turns this order-four step into a central $J$ with $J^2=-1$.
 
-**In Lean:** `APFPaper5.K2.UnderRecord122.under_record_122_the_knock_is_a_hold_it_comes_back_in_four_and_three_knocks_undo_it`; `APFPaper5.K1.TheKnockForced.the_knock_crosses_the_input_is_held_and_four_or_more_steps_give_its_ring` and `three_steps_are_not_enough_from_any_held_state`.
+**The math, step by step:**
+1. **The knock is a hold** under record 122: a hold is a run of knocks, and $Z$ is a run of one.
+2. **Four knocks are no step** (`the_knock_four_times_is_no_step`): $Z^{4}=\mathrm{id}$.
+3. **So three knocks undo one**: $Z^{3}(Z(x)) = Z^{4}(x) = x$ for every state $x$.
+4. **On Spencer-Brown's ring the knock is forced, not ruled** (rows 416 and 417). With the input crossed, the only held state the circuit reaches is the knock's, and four steps, but never three, settle every held state:
+   - `from_a_held_state_with_the_input_crossed_any_held_ring_the_circuit_reaches_is_the_knocks`;
+   - `the_knock_crosses_the_input_is_held_and_four_or_more_steps_give_its_ring`;
+   - `three_steps_are_not_enough_from_any_held_state`.
+
+**Checked:** the ring statements are finite, and Lean's decision procedure checks them case by case over the four settled states of the modulator.
 
 **What this page does not claim:** that records 110 to 112 or 122 follow from the six inputs, or that K2's clauses 8, 11 and 12 hold for an arbitrary fragment.
 
