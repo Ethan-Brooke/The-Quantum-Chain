@@ -15,7 +15,7 @@ Each file's header carries its own `status`, `source` and `statement`. They say 
 
 ## The chain
 
-Paper 5 sets out what a quantum theory has to supply, in five stages and a target. Each stage is a set of clauses, K1 to K5, and the target is the "far end": effects, states and the trace rule. The diagram shows how each stage stands in this repository. An arrow means "rests on". A dashed arrow is a reading, or holds only in the one world.
+Paper 5 sets out what a quantum theory has to supply, in five stages and a target. Each stage is a set of clauses, K1 to K5, and the target is the "far end": effects, states and the trace rule. The diagram shows how each stage stands in this repository. An arrow means "rests on". A dashed arrow is a reading, or holds only in the one world. A dashed line with no arrowhead joins things that the chain does not yet connect: the six inputs sit at the top, and the red box between them and K1 is the step that has not been done.
 
 ```mermaid
 flowchart TD
@@ -32,7 +32,8 @@ flowchart TD
     ASM["<b>The assembly theorem</b><br/>from the mark to the far end,<br/>at every situation, no open condition"]
     CALLS["<b>33 rulings, readings and inputs</b><br/>behind the chain's seven ends<br/>(BASIS 31)"]
 
-    IN -. "not derived" .-> K1
+    GAP["<b>The derivation from the six inputs</b><br/>not done: nothing in the chain<br/>is derived from the inputs yet"]
+    IN -.- GAP -.- K1
     K1 --> K2 --> K3 --> K4 --> K5 --> FE
     K3C -. "at one place" .-> K3
     W --> ASM
@@ -50,7 +51,7 @@ flowchart TD
     class K1,K2,K3 proved;
     class K3C,ASM,W onrulings;
     class CALLS rulings;
-    class K4,K5 open;
+    class K4,K5,GAP open;
     class FE target;
     class IN inputs;
     subgraph KEY["Key"]
