@@ -61,57 +61,99 @@ The same colours mean the same thing on every page.
 
 ## Theorem cards
 
+Symbols follow [NOTATION.md](../../NOTATION.md).
+
 ### 1 · The bridge: record weights are squared amplitudes, and they add up
 
 > ```math
-> w_s(q) \;=\; \big|\, f\,r_1(q) + b\,r_2(q) \,\big|^{2},
+> w_\pm(y) \;=\; \big|\, f\,r_1(y) + b\,r_2(y) \,\big|^{2},
 > \qquad
-> \sum_{q} w_s(q) \;=\; 2^{\,n}\,\big(|f|^{2} + |b|^{2}\big)
+> \sum_{y}\big(w_+(y) + w_-(y)\big) \;=\; 2^{\,t}\,\big(|f|^{2} + |b|^{2}\big)
 > ```
 >
 > where
-> - a number $v$ is held alone at a site $p$, with its two parts read as complex numbers $f$ and $b$;
-> - $r_1(q)$ and $r_2(q)$ are the row a list of $n$ ticks reads at $q$ on side $s$, from a unit in each part;
-> - $w_s(q)$ is the **record weight** at $q$ on side $s$;
-> - the sum runs over every site the list can reach. The factor $2^{n}$ is the coin's: each tick is $\sqrt2$ times a unitary.
+> - $\psi_+=f$ and $\psi_-=b$ are held at a site $x$, and nothing elsewhere;
+> - $r(y)=\big(r_1(y),r_2(y)\big)$ is what a word of $t$ ticks reads at $y$, on side $+$ or $-$, from a unit in each slot;
+> - $w_\pm(y)$ is the **record weight** at $y$ on that side;
+> - the sum runs over every site the word reaches. The factor $2^{t}$ is the coin's: $C^{*}C = 2\cdot\mathbb 1$.
 
-**The physics.** The walk is linear and commutes with multiplication by $i$, so what reaches a detector is a complex amplitude, $f r_1 + b r_2$, and the weight recorded is its squared modulus. The total weight is conserved up to the coin's fixed factor $2^n$. This is the discrete analogue of unitarity. Scaled by $2^{-n}$, each measurement's effects are positive contractions that sum to one. Each mixture's matrix is a density matrix. The weight of an effect on a mixture is $\operatorname{Re}\operatorname{tr}(\rho E)$. That is items (i) to (iv) of the sound target, on a carrier of rank two at every site.
+**The physics.** The walk is linear and commutes with multiplication by $i$, so what reaches a detector is a complex amplitude $f r_1 + b r_2$, and the recorded weight is its squared modulus. The total weight is conserved up to the coin's fixed factor, the discrete form of unitarity. Scaled by $2^{-t}$, each measurement's effects are positive contractions summing to the identity, each mixture is a density matrix, and the weight of an effect on a state is $\operatorname{Re}\operatorname{tr}(\rho E)$. Those are items (i) to (iv) of the sound target, on a carrier of rank two at every site.
 
-**In Lean:** `APFBridge.one_rank_for_the_bridges_at_every_place`, `under_the_tube_form_the_bridge_at_every_place_meets_the_sound_target_with_one_rank`. **Not claimed:** that a weight is a probability.
+**The math, step by step** (`APFBridge`):
+1. **Linearity** (`runThrough_lin2`, `runThrough_iTurn`). Every word of ticks is additive, keeps whole multiples site by site, and commutes with multiplication by $i$. So the read at $y$ is $f\,r_1(y) + b\,r_2(y)$.
+2. **Each tick doubles the weight.** With the coin $C=\left(\begin{smallmatrix}1&i\\1&-i\end{smallmatrix}\right)$,
+   ```math
+   |\psi_+ + i\psi_-|^2 + |\psi_+ - i\psi_-|^2 \;=\; 2\big(|\psi_+|^2 + |\psi_-|^2\big),
+   ```
+   and the shift only moves the two parts and multiplies them by phases $U_\mu^{\pm1}$. So $t$ ticks multiply the total by $2^{t}$.
+3. **So a measurement's weights sum to $2^{t}$ times the input's weight**, and its outcome matrices sum to $2^{t}\cdot\mathbb 1$.
+4. **Scaling by $2^{-t}$ gives the sound target** (`one_rank_for_the_bridges_at_every_place`): positive contractions $E$ with $\sum_k E_k=\mathbb 1$, density matrices $\rho$, and weight $\operatorname{Re}\operatorname{tr}(\rho E)$, on $\mathbb C^2$ at every site.
+
+**Checked numerically.** On 200 random link fields and words of up to six ticks, the total weight is $2^{t}(|f|^2+|b|^2)$ every time ([`checks/check_map_cards.py`](checks/check_map_cards.py), sha256 `02104996…`).
+
+**Not claimed:** that a weight is a probability.
 
 ### 2 · The assembly theorem: the far end as ruled, at every situation
 
 > ```math
-> \forall\, s_0:\quad \mathcal F(s_0)\;\models\;\text{the far end as ruled}
+> \forall\, s_0:\qquad \mathcal F(s_0) \text{ meets the far end as ruled}
 > ```
 >
 > where
 > - $s_0$ is any situation of the tube-form world;
 > - $\mathcal F(s_0)$ is the fragment of labelled instrument trees at $s_0$, with the process trees as its processes. Its instruments are the world's own: the clean gadget, the $x$-reading, the quarter word and the weak gadget;
-> - **the far end as ruled** is four conditions:
->   1. a sound representation of rank two;
->   2. item (vi), each process acting through a Kraus family $\sum_k K_k^{*}K_k = 1$;
+> - **the far end as ruled** is:
+>   1. a sound representation on $\mathbb C^2$;
+>   2. item (vi): each process $\mathcal E$ acts through Kraus operators, $\mathcal E(\rho)=\sum_k K_k\rho K_k^{*}$ with $\sum_k K_k^{*}K_k=\mathbb 1$;
 >   3. the closure reading of saturation: effects, states and measurements with any number of outcomes;
->   4. every unitary approached by a process.
+>   4. `KProcessUnitary`: every unitary is approached by a process.
 
-**The physics.** This is the whole far end, met in one concrete world with no hypothesis left open. Instruments act as quantum operations in Kraus form, every finite measurement is available, and the dynamics reaches every unitary. Its scope is the tube-form world. That this world is the world of record is W-04, on the author's records.
+**The physics.** This is the whole far end, met in one concrete world with no hypothesis left open. Instruments act as quantum operations in Kraus form, every finite measurement is available, and the dynamics comes arbitrarily close to every unitary on the site's qubit.
 
-**In Lean:** `APFAssembly.from_the_mark_to_the_far_end_as_ruled_for_the_one_world`.
+**The math, step by step** (`APFAssembly.from_the_mark_to_the_far_end_as_ruled_for_the_one_world`):
+1. **The theorem of record** (row 85) is carried as stated, by its own type: in the tube-form world each of Paper 5's clauses holds with its parts.
+2. **Instruments at every situation.** For each $s_0$ there are instruments whose operators and next situations are exactly the four gadgets named above.
+3. **Item (vi).** Each process tree acts on a mixture through the operators along its leaves, and these satisfy $\sum_k K_k^{*}K_k=\mathbb 1$.
+4. **Closure.** Labelled trees approach every effect, state and measurement of every number of outcomes.
+5. **Unitaries.** The process trees come near each gate, so every unitary on $\mathbb C^2$ is approached.
+
+This card is a composition of theorems on other pages and in the tree. Its numerical content is checked there, in the bridge (card 1) and the tube form ([K4](../K4)).
+
+**Its scope:** the tube-form world. That this world is the world of record is W-04, on the author's records 134 to 138.
 
 ### 3 · For any fragment: trace duality, the last step
 
 > ```math
-> \omega_s(E) \;=\; \operatorname{tr}\!\big(\rho_s\, \pi(E)\big),\qquad \rho_s \ge 0,\;\; \operatorname{tr}\rho_s = 1
+> \varphi_s(A) \;=\; \operatorname{tr}\big(\rho_s\,A\big),
+> \qquad
+> (\rho_s)_{ij} \;=\; \varphi_s(e_{ji}),
+> \qquad
+> \rho_s \ge 0,\;\; \operatorname{tr}\rho_s = 1
 > ```
 >
 > where
-> - $\pi(E)\in M_n(\mathbb C)$ is a given matrix for each effect $E$: a positive contraction, with each measurement's effects summing to $1$;
-> - $\omega_s$ is, for each state $s$, a linear functional on all of $M_n(\mathbb C)$. It respects the adjoint, is non-negative on positive matrices, takes $1$ to $1$, and gives the fragment's weight on each effect;
-> - $\rho_s$ is the **density matrix** read off $\omega_s$ by its values on the matrix units.
+> - $\pi(E)\in M_n(\mathbb C)$ is a given matrix for each effect $E$: a positive contraction, with each measurement's effects summing to $\mathbb 1$;
+> - $\varphi_s$ is, for each state $s$, a linear functional on all of $M_n(\mathbb C)$. It respects the adjoint, $\varphi_s(A^{*})=\overline{\varphi_s(A)}$, has $\operatorname{Re}\varphi_s(A)\ge0$ for $A\ge0$, has $\varphi_s(\mathbb 1)=1$, and gives the fragment's weight, $\operatorname{Re}\varphi_s(\pi(E))$;
+> - $e_{ij}$ are the matrix units, and $\rho_s$ is the **density matrix** read off them.
 
-**The physics.** In finite dimensions, a state of a matrix algebra is a density matrix. Given matrices for the effects and positive unital functionals for the states, the fragment has the far end's sound form, items (i) to (iv). This is the last step of Paper 5's soundness theorem, and only that. The file says plainly that it changes the form, not the content: the hard part is that a fragment *has* such matrices and functionals, and that is what K1 to K5 must supply. A companion theorem shows the sound form asks for no complex theory: a representation by real symmetric matrices also gives items (i) to (iv).
+**The physics.** In finite dimensions, a state of a matrix algebra is a density matrix. Given matrices for the effects and positive unital functionals for the states, the fragment has the far end's sound form, items (i) to (iv). This is the last step of Paper 5's soundness theorem, and only that. As the file says, it changes the form, not the content. The hard part is that a fragment *has* such matrices and functionals, and that is what K1 to K5 must supply.
 
-**In Lean:** `APFSib.TraceDualityThm.for_any_fragment_effects_and_positive_unital_functionals_give_the_far_ends_sound_form`. **Not done (red):** the route from K1 to K5 that would supply those hypotheses for an arbitrary fragment.
+**The math, step by step** (`APFSib.TraceDualityThm`):
+1. **A linear functional on $M_n$ is the trace against its matrix.** Writing $A=\sum_{ij}A_{ij}e_{ij}$,
+   ```math
+   \varphi(A) = \sum_{ij} A_{ij}\,\varphi(e_{ij}) = \sum_{ij} \rho_{ji}A_{ij} = \operatorname{tr}(\rho A),
+   \qquad \rho_{ji} = \varphi(e_{ij}).
+   ```
+2. **$\rho$ is Hermitian**, because $\varphi$ respects the adjoint and $e_{ij}^{*}=e_{ji}$.
+3. **$\rho$ is positive.** For any vector $v$, the matrix $(v_i\overline{v_j})$ is positive, and $\langle v,\rho v\rangle=\varphi\big((v_i\overline{v_j})\big)$ has non-negative real part.
+4. **$\operatorname{tr}\rho = \varphi(\mathbb 1) = 1$.**
+5. **So** $\operatorname{Re}\operatorname{tr}(\rho_s\,\pi(E))$ is the fragment's weight, and items (i) to (iv) hold (`for_any_fragment_effects_and_positive_unital_functionals_give_the_far_ends_sound_form`).
+
+A companion theorem shows the sound form needs no complex theory: a representation by real symmetric matrices also gives items (i) to (iv).
+
+**Checked numerically.** For 300 random states on $M_n(\mathbb C)$, $n\le4$, the matrix read off the matrix units is Hermitian, positive and of trace one, and reproduces the state on a random matrix ([`checks/check_map_cards.py`](checks/check_map_cards.py)).
+
+**Not done (red):** the route from K1 to K5 that would supply these hypotheses for an arbitrary fragment.
 
 **What this page does not claim:** that Born's rule is derived, that the rulings follow from the six inputs, or that K1 to K5 are discharged for an arbitrary fragment.
 
