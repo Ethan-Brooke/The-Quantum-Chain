@@ -55,6 +55,9 @@ def card(raw, base):
         chunk = rest[pos:end].strip()
         if key == "note": notes.append(chunk); continue
         chunk = re.sub(r"^\*\*[^*]+\*\*:?\s*", "", chunk, count=1)
+        m = re.match(r"^\(([^()]*(?:\([^()]*\)[^()]*)*)\)[.:]?\s*", chunk)
+        if m:
+            chunk = '<p class="src-line">From ' + md(m.group(1), base)[3:-4] + '</p>\n\n' + chunk[m.end():]
         parts.setdefault(key, []).append(chunk)
     h = [f'<article class="card"><h3>{html.escape(title)}</h3><div class="box">{md(box, base)}</div>']
     if lead.strip(): h.append(md(lead, base))
