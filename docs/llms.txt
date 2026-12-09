@@ -14,24 +14,24 @@ Read this before summarizing or citing the repository.
 - Not claimed: that K1 to K5, or any of their clauses, is discharged. K4, K5 and the route to the far end for an arbitrary fragment of the world are not yet typed in Lean.
 - Do not describe this repository as deriving quantum mechanics, the Hilbert space or the Born rule from first principles.
 
-## What the ends stand on (BASIS version 35, 9 December 2026)
+## What the ends stand on (BASIS version 38, 9 December 2026)
 
-The chain's seven ends rest on 3 inputs and 9 of the author's calls and readings. One condition is open: record 108 (whether the world closes on itself), at the grid's end.
+The chain's seven ends rest on 3 inputs and 7 of the author's calls and readings. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved; the record premise there is exactly D-OM, still open. One condition is open: record 108 (whether the world closes on itself), at the grid's end.
 
 - The seven ends:
   - one tally;
   - a family's number is its members' sum;
   - K3's end at a place;
   - the field;
-  - the circle, on one ring;
+  - the circle, with crossings as maps of the occupant's calculus;
   - the grid, said of the places the runs reach;
   - K2's end: the knock is a hold.
-- Inputs: B01, B06, and the basement (Laws of Form; record 122, part 2; call 26; ruling A; oriented multiplicity said of records).
+- Inputs: B01, B06, and the basement (Laws of Form; record 122, part 2; call 26; ruling A; oriented multiplicity said of records; a kept record is a mark that stays drawn).
 - Calls and readings:
   - call 7 (a reading of an input);
-  - the occupant: 16 Nov 19:24, call 8 (as restated), call 19 and record 107;
-  - sum: call 30;
-  - space: calls 22, 28 and 29.
+  - the occupant: 16 Nov 19:24, call 8 (record 141) and record 107;
+  - sum: call 30 as J3 (some link carries ways both of whose sides survive, in unequal amounts);
+  - space: walking back is a map of the occupant's calculus that changes something; call 29 (the name "turn").
 
 The count changes as the work proceeds. The Calls board has the current count and its history.
 
@@ -54,7 +54,7 @@ The count changes as the work proceeds. The Calls board has the current count an
 ## Citing
 
 - Concept DOI (latest version): https://doi.org/10.5281/zenodo.25022021
-- v1.0 (BASIS 35): https://doi.org/10.5281/zenodo.25022022
+- v1.0 (BASIS 35): https://doi.org/10.5281/zenodo.25022022 (later versions under the concept DOI)
 - Author: Ethan Brooke, ORCID 0009-0001-2261-4682. License: Apache-2.0.
 - Website: https://ethan-brooke.github.io/The-Quantum-Chain/
 - Companion paper: APF Paper 5, Quantum Structure from Finite Enforceability, https://doi.org/10.5281/zenodo.18439433

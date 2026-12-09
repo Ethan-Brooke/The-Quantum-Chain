@@ -1,12 +1,18 @@
 /-
 Board Calls: imports the end modules of this whiteboard. `lake build Boards.Calls.Board` builds exactly its chain.
-The seven ends of record at the builder's BASIS version 35 (9 December 2026, record 140): row 528 (statements 13, 2, 5,
-9 and 12: one tally, the members' sum, K3's end at a place, the field and the circle, each for contexts of any number of
-held rings), row 529 (the grid, said of the places the runs reach) and the K2 end under record 122; with row 530, the
-worlds for every end with hypotheses and the need of the premises it types.
+The seven ends of record at the builder's BASIS version 38 (9 December 2026, record 143): row 528 (one tally, the
+members' sum, K3's end at a place and the field, for contexts of any number of held rings), row 529 (the grid on the
+places the runs reach), row 532 (K2's end in the scope of 16 November 19:24) and row 550 (the circle under record 143:
+crossings as maps of the calculus and J3 as ruled). With them: row 530 (worlds and need); rows 538 and 540 (one tally,
+K3 and the grid on the original occupant); row 541 (gauge: loops and frames); row 542 (a family is a superposition).
 See README.md in this folder for the files and their sha256.
 -/
 import Theorems.Thm_APFOccupant_the_ends_at_a_place_and_at_the_field_hold_for_contexts_of_any_number_of_held_rings_so_no_end_needs_two
 import Theorems.Thm_APFOriented_the_grids_end_said_of_the_places_the_runs_reach_so_no_call_says_every_place_is_reached_route_7_as_ruled
-import Theorems.Thm_APFPaper5_K2_under_record_122_the_knock_is_a_hold_the_occupants_own_step_of_re_entry_it_comes_back_in_four_and_three_knocks_undo_it
+import Theorems.Thm_APFPaper5_K2_under_record_122_in_the_scope_of_16_November_19_24_the_knock_is_a_hold_that_turns_nothing_drawn_it_comes_back_in_four_and_three_knocks_undo_it
+import Theorems.Thm_APFOccupant_J3_as_ruled_in_record_143_some_link_carries_ways_both_sides_surviving_in_unequal_amounts_exactly_when_its_number_never_comes_back_and_the_circles_end_under_it
 import Theorems.Thm_APFOccupant_worlds_for_the_ends_of_basis_35_and_the_need_of_B01_and_the_sentence_at_the_ends_at_one_tally_and_at_a_place_and_of_the_sentence_at_runs_at_the_grid
+import Theorems.Thm_APFOccupant_the_end_at_one_tally_on_the_original_occupant_its_object_and_records_pinned_B01s_premise_proved_and_its_record_premise_exactly_D_OM_on_the_family_map
+import Theorems.Thm_APFOccupant_K3s_end_at_a_place_and_the_grids_end_on_the_original_occupant_their_B01_premise_proved_their_record_premise_D_OM_on_families_and_on_runs
+import Theorems.Thm_APFOccupant_a_family_is_its_members_superposed_one_number_per_ring_what_its_number_fixes_agrees_on_one_tally_and_the_two_families_superposed_are_one_state_mixed_two
+import Theorems.Thm_APFOccupant_against_gauge_and_quantum_form_a_loops_number_is_unchanged_by_a_change_of_frame_the_circle_holds_on_loops_and_tallies_read_ring_by_ring_miss_what_rings_share

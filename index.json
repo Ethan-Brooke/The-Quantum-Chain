@@ -1,12 +1,12 @@
 {
  "about": "Index of the Lean modules under the five boards of The Quantum Chain: each module with its path, sha256, the boards whose import closure contains it, its header title and status, its theorems with the axioms each depends on, and its definitions. Auto-generated declarations (equation lemmas, matchers, recursors, instances) are omitted. Generated from the build; do not edit by hand.",
- "release": "after v1.0 (BASIS 35)",
+ "release": "v1.1 (BASIS 38)",
  "lean": "v4.33.1",
  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
  "counts": {
-  "modules": 853,
-  "theorems": 8672,
-  "definitions": 2833,
+  "modules": 871,
+  "theorems": 8743,
+  "definitions": 2850,
   "theorems_outside_the_standard_three": 0
  },
  "modules": [
@@ -898,6 +898,25 @@
    ]
   },
   {
+   "module": "Definitions.Def_APFOccupant_CrossingsAsMapsOfTheCalculusAHopsMapARunsMapAndNumberAndTheTurnNamed",
+   "path": "Chain/Definitions/Def_APFOccupant_CrossingsAsMapsOfTheCalculusAHopsMapARunsMapAndNumberAndTheTurnNamed.lean",
+   "sha256": "4519f7174ae1184218c748b6944ea7182f2b421ad99a30a237f79ffb3c6e8998",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Crossings as maps of the calculus: a hop's map (forward the crossing, back the crossing seen through a map of the calculus), a run's map (its hops done in order), a run's number (its map at one), and the turn named",
+   "status": "DEFINITIONS. No ruling is typed here: a run is its hops done in order, and the turn is a name.",
+   "theorems": [],
+   "definitions": [
+    "APFOccupant.Crossings.hopMap",
+    "APFOccupant.Crossings.iG",
+    "APFOccupant.Crossings.runMap",
+    "APFOccupant.Crossings.runNum",
+    "APFOccupant.Crossings.turnOf"
+   ]
+  },
+  {
    "module": "Definitions.Def_APFOccupant_TheFourHeldStatesOfASideAndRingAndTwoBooleanTestsForTheFiniteCheckThatFindsThem",
    "path": "Chain/Definitions/Def_APFOccupant_TheFourHeldStatesOfASideAndRingAndTwoBooleanTestsForTheFiniteCheckThatFindsThem.lean",
    "sha256": "5f492173d0d9a3c02ba03d9a28f7746cdac0f9d18bca605ac6301a8f93ca0c96",
@@ -916,6 +935,83 @@
     "APFOccupant.HeldRing.all8",
     "APFOccupant.HeldRing.anyAgree",
     "APFOccupant.HeldRing.same"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFOccupant_TheOccupantsCalculusEachWayReadAsAWholeGaussianNumberItsReverseAsMinusItsKnockAsTimesIATallyAsTheSumARunAsTheProduct",
+   "path": "Chain/Definitions/Def_APFOccupant_TheOccupantsCalculusEachWayReadAsAWholeGaussianNumberItsReverseAsMinusItsKnockAsTimesIATallyAsTheSumARunAsTheProduct.lean",
+   "sha256": "9a85d899adb552221ab36466fe846f006ce4aa071c04b88ae50c0d2aa3fcce0c",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The occupant's calculus, a candidate description for a test world: each way read as a whole Gaussian number, its reverse as minus, its knock as times i; a tally read as the sum, a run as the product",
+   "status": "SUPPLIED definitions, for a test. Nothing here is an input and nothing is installed.",
+   "theorems": [
+    {
+     "name": "APFOccupant.OccupantCalculus.num_knock",
+     "axioms": []
+    },
+    {
+     "name": "APFOccupant.OccupantCalculus.num_rev",
+     "axioms": []
+    }
+   ],
+   "definitions": [
+    "APFOccupant.OccupantCalculus",
+    "APFOccupant.OccupantCalculus.knock",
+    "APFOccupant.OccupantCalculus.num",
+    "APFOccupant.OccupantCalculus.ofRun",
+    "APFOccupant.OccupantCalculus.ofTally",
+    "APFOccupant.OccupantCalculus.rev"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFOccupant_TheOriginalObjectOfARawPossibilityItsB01ClassAndTheReadingOfEachOriginalWordOffItsProfile",
+   "path": "Chain/Definitions/Def_APFOccupant_TheOriginalObjectOfARawPossibilityItsB01ClassAndTheReadingOfEachOriginalWordOffItsProfile.lean",
+   "sha256": "16bb88714e351f6c60a01305f0dd5b26fc81e4e582f7466018c41d469ddb80ee",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The original object of a raw possibility, its B01 class, and the reading of each original word off its profile",
+   "status": "SUPPLIED definitions. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFOccupant.OnTheOriginal.Obj",
+    "APFOccupant.OnTheOriginal.profileReading"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFOccupant_TheReducedTallyOnOneRingEachWayLessWhatItsReverseCancelsAndTheHeldFamilyThatHoldsIt",
+   "path": "Chain/Definitions/Def_APFOccupant_TheReducedTallyOnOneRingEachWayLessWhatItsReverseCancelsAndTheHeldFamilyThatHoldsIt.lean",
+   "sha256": "0f74f509ca7e41be0ab3fb24d2ec4db88ea2e0351017588057fabd87d6237ed2",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The reduced tally on one ring, each way less what its reverse cancels, and the held family that holds it",
+   "status": "SUPPLIED definitions. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFOccupant.Reduced.ringOf",
+    "APFOccupant.Reduced.rings",
+    "APFOccupant.Reduced.strip"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFOccupant_TheUnitWaysOnAHeadingAsAnOccupantCalculusTheirReverseKnockAndNumber",
+   "path": "Chain/Definitions/Def_APFOccupant_TheUnitWaysOnAHeadingAsAnOccupantCalculusTheirReverseKnockAndNumber.lean",
+   "sha256": "fbcd1f18354f2159c8d66ab3a8b12723cec086948d7bed0648b66a69a76a5306",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The unit ways on a heading as an occupant calculus: their reverse, knock and number",
+   "status": "SUPPLIED definition. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFOccupant.Test.unitWaysOnAHeading"
    ]
   },
   {
@@ -2752,7 +2848,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The occupant's two forms on a distinction: record form, where the records it keeps give it a side, and raw form, where they give it none",
@@ -3299,7 +3396,8 @@
    "path": "Chain/Definitions/Def_APFPaper5_K2_AKeptRecordIsAMarkThatStaysDrawnAndAMarkThatStaysDrawnIsAKeptRecord.lean",
    "sha256": "b010a3b303ec3c7cbaf3bf3c3bb7acbcc1282df7f5e4d2286e833bd00c143559",
    "boards": [
-    "K1K2"
+    "K1K2",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A kept record is a mark that stays drawn, and a mark that stays drawn is a kept record",
@@ -5310,7 +5408,8 @@
    "path": "Chain/Definitions/Def_APFSib_AHeldStateIsAMarkThatReEnters.lean",
    "sha256": "6d5a95b15a1bdd981a0ba3f947365e38ba5d621473e5606b341c318ae2450c89",
    "boards": [
-    "K1K2"
+    "K1K2",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A mark that re-enters, a state held on a distinction with the run of its own re-entry, and the author's ruling of 2026-11-26 that a held state is a mark that re-enters, as a named hypothesis",
@@ -5737,7 +5836,8 @@
    "path": "Chain/Definitions/Def_APFSib_E4OfLawsOfFormAsWrittenOnPage66CrossByCrossItsRenamingToTheDrawingOfPage67AndOneMoveInAnyOrder.lean",
    "sha256": "ded3f27d438e4fdd0ea91269edb18ea3ab300922ba3bac38ece7d940ac4febf9",
    "boards": [
-    "K1K2"
+    "K1K2",
+    "Calls"
    ],
    "entry_of": [],
    "title": "E4 of Laws of Form as written on page 66, cross by cross; the renaming that carries its eight crosses to the eight markers of the drawing on page 67; and one move of the circuit in any order",
@@ -19019,6 +19119,132 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFOccupant_J3_as_ruled_in_record_143_some_link_carries_ways_both_sides_surviving_in_unequal_amounts_exactly_when_its_number_never_comes_back_and_the_circles_end_under_it",
+   "path": "Chain/Theorems/Thm_APFOccupant_J3_as_ruled_in_record_143_some_link_carries_ways_both_sides_surviving_in_unequal_amounts_exactly_when_its_number_never_comes_back_and_the_circles_end_under_it.lean",
+   "sha256": "b03c60a6f09fbb8d203c4e26ff8a0a6299b7b0b2f5e8f22b43621b95d379490f",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "J3 as ruled in record 143: some link carries ways both sides of which survive in unequal amounts, exactly when its number never comes back; and the circle's end under it",
+   "status": "PROVED, on the named hypotheses.",
+   "theorems": [
+    {
+     "name": "APFOccupant.J3.J3_exactly_when_the_number_never_comes_back",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.J3.a_world_meets_the_end_under_record_143",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.J3.the_circles_end_under_record_143",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.J3.the_number_by_the_two_sides",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.J3.three_ways_and_the_W04_field_meet_J3",
+     "axioms": [
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_K3s_end_at_a_place_and_the_grids_end_on_the_original_occupant_their_B01_premise_proved_their_record_premise_D_OM_on_families_and_on_runs",
+   "path": "Chain/Theorems/Thm_APFOccupant_K3s_end_at_a_place_and_the_grids_end_on_the_original_occupant_their_B01_premise_proved_their_record_premise_D_OM_on_families_and_on_runs.lean",
+   "sha256": "ade52e3c032eaf0f0a44b5e68cecb6bbb17ab28d8fde3ddee93691347b11ec55",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K3's end at a place and the grid's end on the original occupant: their B01 premise proved, their record premise D-OM on families and on runs",
+   "status": "PROVED. D-OM, on families or on runs, the hop's keeping of one profile and record 108's condition are named hypotheses; none is supplied.",
+   "theorems": [
+    {
+     "name": "APFOccupant.OnTheOriginal.k3s_end_at_a_place_on_the_original_occupant",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.OnTheOriginal.the_grids_end_on_the_original_occupant",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_a_family_is_its_members_superposed_one_number_per_ring_what_its_number_fixes_agrees_on_one_tally_and_the_two_families_superposed_are_one_state_mixed_two",
+   "path": "Chain/Theorems/Thm_APFOccupant_a_family_is_its_members_superposed_one_number_per_ring_what_its_number_fixes_agrees_on_one_tally_and_the_two_families_superposed_are_one_state_mixed_two.lean",
+   "sha256": "88558891f4ad42997231a0776150a44697cd7b9b18df3f7908ebfeb13b7ddacd",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "A family is its members superposed, one number per ring; what its number fixes agrees on one tally; and the two families, superposed, are one state, taken member by member, two",
+   "status": "PROVED. A check, not an end.",
+   "theorems": [
+    {
+     "name": "APFOccupant.OneOccupant.a_family_is_its_members_superposed",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.OneOccupant.superposed_one_state_member_by_member_two",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.OneOccupant.what_the_number_fixes_agrees_on_one_tally",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFOccupant_a_held_rings_own_distinctions_are_two_its_four_held_states_are_told_apart_by_marks_3_and_7_and_by_no_one_mark",
    "path": "Chain/Theorems/Thm_APFOccupant_a_held_rings_own_distinctions_are_two_its_four_held_states_are_told_apart_by_marks_3_and_7_and_by_no_one_mark.lean",
    "sha256": "2f409cc9284794424a370ac870d242cf1cec2e6d92582de01564c82a5be99dbf",
@@ -19153,6 +19379,505 @@
     },
     {
      "name": "APFOccupant.HeldRing.up_to_crossing_marks_2_and_6_are_3_and_7",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_a_link_whose_number_never_comes_back_against_its_mirror_gives_the_circle_so_every_raw_link_of_three_and_every_raw_link_of_unequal_counts_does",
+   "path": "Chain/Theorems/Thm_APFOccupant_a_link_whose_number_never_comes_back_against_its_mirror_gives_the_circle_so_every_raw_link_of_three_and_every_raw_link_of_unequal_counts_does.lean",
+   "sha256": "e94375444b58f4e24f1565087abe6f6007d2b8e24f0ff5cf6f944c48e6fc8752",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A link whose number never comes back against its mirror gives the circle, so every raw link of three and every raw link of unequal counts does",
+   "status": "PROVED, on the named hypotheses.",
+   "theorems": [
+    {
+     "name": "APFOccupant.LinkCircle.every_raw_link_of_three_gives_the_circle",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.LinkCircle.every_raw_link_of_unequal_counts_gives_the_circle",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.LinkCircle.powers_of_a_turn_that_never_comes_back_are_dense",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.LinkCircle.the_circles_end_from_one_link_that_never_comes_back",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_a_raw_tally_on_one_ring_with_no_way_beside_its_reverse_and_not_all_one_way_turns_by_infinite_order_exactly_when_its_two_counts_differ_at_three_ways_the_eight_mixes",
+   "path": "Chain/Theorems/Thm_APFOccupant_a_raw_tally_on_one_ring_with_no_way_beside_its_reverse_and_not_all_one_way_turns_by_infinite_order_exactly_when_its_two_counts_differ_at_three_ways_the_eight_mixes.lean",
+   "sha256": "7d88db1c72c0b0164fd9193eaa5e83778676927d358bdb0f786f7470e9b194a2",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A raw tally on one ring, with no way beside its reverse and not all one way, turns by infinite order exactly when its two counts differ; at three ways, the eight mixes",
+   "status": "PROVED, on the named hypotheses.",
+   "theorems": [
+    {
+     "name": "APFOccupant.RawTally.a_raw_tally_turns_by_infinite_order_exactly_when_its_two_counts_differ",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RawTally.a_turn_comes_back_exactly_when_its_number_does",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RawTally.at_three_ways_a_raw_tally_turns_by_infinite_order",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RawTally.at_three_ways_no_reverse_and_spread_are_the_working_mix",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RawTally.comes_back_exactly_on_the_axes_and_diagonals",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_against_gauge_and_quantum_form_a_loops_number_is_unchanged_by_a_change_of_frame_the_circle_holds_on_loops_and_tallies_read_ring_by_ring_miss_what_rings_share",
+   "path": "Chain/Theorems/Thm_APFOccupant_against_gauge_and_quantum_form_a_loops_number_is_unchanged_by_a_change_of_frame_the_circle_holds_on_loops_and_tallies_read_ring_by_ring_miss_what_rings_share.lean",
+   "sha256": "38a975868e858762dc6538c6192fb87a8a5e98ef8e852181ddfcf2df7cd35a4c",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "Against gauge and quantum form: a loop's number is unchanged by a change of frame, the circle holds on loops, and tallies read ring by ring miss what rings share",
+   "status": "PROVED. Statements 1 to 3 are checks; statement 4 is a world (two families), not an end.",
+   "theorems": [
+    {
+     "name": "APFOccupant.GaugeCheck.a_change_of_frame_leaves_a_loops_number",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.GaugeCheck.a_loop_through_the_link_never_comes_back",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.GaugeCheck.quarter_turn_facts",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.GaugeCheck.tallies_read_ring_by_ring_miss_what_the_rings_share",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.GaugeCheck.the_circles_end_on_loops",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_crossings_as_maps_of_the_calculus",
+   "path": "Chain/Theorems/Thm_APFOccupant_crossings_as_maps_of_the_calculus.lean",
+   "sha256": "e084b78874313909d61b9f7e2028d93911f359e0958fe5a704b0935216a752f8",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A crossing that keeps side-by-side drawing and the knock is multiplication by its link's number; a run is its crossings done in order, so its number is its links' product; a walk back that is a map of the calculus changing something carries the mirror; with the turn named, the circle's end holds with no premise of calls 22 and 29",
+   "status": "PROVED, on the named hypotheses.",
+   "theorems": [
+    {
+     "name": "APFOccupant.Crossings.a_numbers_turn_times_its_mirror_is_the_number",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Crossings.a_runs_number_is_its_links_product",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Crossings.a_world_meets_the_crossings_end",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Crossings.hop_is_multiplication",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Crossings.keeps_drawing_and_knock_is_multiplication",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Crossings.the_circles_end_with_crossings_as_maps_of_the_calculus",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Crossings.the_empty_runs_number_is_one",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Crossings.walking_back_carries_the_mirror",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_every_tally_on_one_ring_has_one_reduced_tally_with_no_way_beside_its_reverse_and_the_same_number_and_a_held_family_that_holds_it",
+   "path": "Chain/Theorems/Thm_APFOccupant_every_tally_on_one_ring_has_one_reduced_tally_with_no_way_beside_its_reverse_and_the_same_number_and_a_held_family_that_holds_it.lean",
+   "sha256": "4b39555e8731729c51a476a1d0e6d16563ee7ef77710b7ae07533e366f3fda20",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Every tally on one ring has one reduced tally, with no way beside its reverse and the same number, and a held family that holds it",
+   "status": "PROVED.",
+   "theorems": [
+    {
+     "name": "APFOccupant.Reduced.one_number_one_reduced_tally",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Reduced.reducing_keeps_the_number",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Reduced.strip_at",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Reduced.the_family_entry",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Reduced.the_held_family_holds_its_tally",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Reduced.the_held_family_is_held",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Reduced.the_reduced_tally_has_no_way_beside_its_reverse",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_the_circles_end_with_a_link_read_as_the_number_of_the_ways_it_carries_call_8s_reading_said_of_links_as_ruled_in_record_141",
+   "path": "Chain/Theorems/Thm_APFOccupant_the_circles_end_with_a_link_read_as_the_number_of_the_ways_it_carries_call_8s_reading_said_of_links_as_ruled_in_record_141.lean",
+   "sha256": "19fd6ad939e0a972621425f95543d66bd2900a921fba999dc25ad8c97b4b161b",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The circle's end with a link read as the number of the ways it carries: call 8's reading said of links, as ruled in record 141",
+   "status": "PROVED, on the named hypotheses.",
+   "theorems": [
+    {
+     "name": "APFOccupant.LinkRead.a_world_meets_the_circles_end_with_the_link_read_so",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.LinkRead.the_circles_end_with_the_link_read_by_the_reading",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_the_circles_link_which_three_held_ways_two_of_one_way_and_one_a_knock_from_it_read_norm_ten_and_for_every_other_mix_of_three_a_world_whose_turns_are_not_dense",
+   "path": "Chain/Theorems/Thm_APFOccupant_the_circles_link_which_three_held_ways_two_of_one_way_and_one_a_knock_from_it_read_norm_ten_and_for_every_other_mix_of_three_a_world_whose_turns_are_not_dense.lean",
+   "sha256": "4b305426b0d969f11d89e150ee0e547ad61b5be9957213ad1d6a0e77b7cd482b",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The circle's link, which three held ways: two of one way and one a knock from it read norm 10, and for every other mix of three a world whose turns are not dense",
+   "status": "PROVED. Statements 7 and 8 are worlds (refutations of a reading), not ends.",
+   "theorems": [
+    {
+     "name": "APFOccupant.TheMix.a_mix_by_its_counts",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.a_way_knocked_moves_to",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.a_world_where_the_link_reads_parts_equal_in_size",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.every_other_mix_of_three_reads_parts_equal_in_size",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.one_mark_apart_is_one_knock_apart",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.the_circles_end_fails_for_every_other_mix_of_three",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.the_counts_of_a_mix",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.the_number_of_a_mix_by_its_counts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.the_sum_of_a_mix_by_its_counts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.the_twenty_mixes_by_their_counts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.three_ways_are_two_of_a_way_and_one_of_the_way_it_knocks_to",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.TheMix.two_of_a_way_and_one_a_knock_from_it_read_norm_ten",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_the_end_at_one_tally_on_the_original_occupant_its_object_and_records_pinned_B01s_premise_proved_and_its_record_premise_exactly_D_OM_on_the_family_map",
+   "path": "Chain/Theorems/Thm_APFOccupant_the_end_at_one_tally_on_the_original_occupant_its_object_and_records_pinned_B01s_premise_proved_and_its_record_premise_exactly_D_OM_on_the_family_map.lean",
+   "sha256": "ee5a3b318d31d0b690f5cece73f2b8e9c238624c9d6c7b84b1c72579da3bc2fa",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The end at one tally on the original occupant: its object and records pinned, B01's premise proved, and its record premise exactly D-OM on the family map",
+   "status": "PROVED. Statement 4 takes D-OM on the family map as a named hypothesis; it is not supplied.",
+   "theorems": [
+    {
+     "name": "APFOccupant.OnTheOriginal.one_profile_exactly_when_one_execution_on_in_budget_words",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.OnTheOriginal.raw_possibilities_whose_families_have_one_tally_are_one_object",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.OnTheOriginal.reading_a_class",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.OnTheOriginal.the_end_at_one_tally_on_a_selected_sector",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.OnTheOriginal.the_end_at_one_tally_on_the_original_occupant",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.OnTheOriginal.the_profiles_readings_tell_original_objects_apart",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.OnTheOriginal.the_record_premise_is_D_OM",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -19331,6 +20056,74 @@
     },
     {
      "name": "APFOccupant.AnyRings.with_two_rings_it_is_the_chains_number",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_the_occupants_calculus_tested_the_unit_ways_meet_it_its_tally_reads_only_oriented_multiplicity_runs_compose_and_the_only_walk_back_other_than_none_is_the_mirror",
+   "path": "Chain/Theorems/Thm_APFOccupant_the_occupants_calculus_tested_the_unit_ways_meet_it_its_tally_reads_only_oriented_multiplicity_runs_compose_and_the_only_walk_back_other_than_none_is_the_mirror.lean",
+   "sha256": "15bbb9cb51c6105cea598e5c35677ad83fdb9b919e87a53b16cac35cfa2e99bd",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The occupant's calculus, tested: the unit ways meet it, its tally reads only oriented multiplicity, runs compose, and the only walk back other than none is the mirror",
+   "status": "PROVED, on the named hypotheses of each statement. The calculus is a description assumed for a test.",
+   "theorems": [
+    {
+     "name": "APFOccupant.Test.a_tally_reads_only_its_oriented_multiplicity",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Test.a_walk_back_is_no_change_or_the_mirror",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Test.a_walk_back_that_changes_something_is_the_mirror",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Test.it_is_the_trees_unit_ways",
+     "axioms": []
+    },
+    {
+     "name": "APFOccupant.Test.knocked_four_times_reads_as_itself",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Test.knocked_twice_reads_as_the_reverse",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Test.runs_compose",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Test.the_square_roots_of_minus_one",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -51957,6 +52750,30 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFPaper5_K2_under_record_122_in_the_scope_of_16_November_19_24_the_knock_is_a_hold_that_turns_nothing_drawn_it_comes_back_in_four_and_three_knocks_undo_it",
+   "path": "Chain/Theorems/Thm_APFPaper5_K2_under_record_122_in_the_scope_of_16_November_19_24_the_knock_is_a_hold_that_turns_nothing_drawn_it_comes_back_in_four_and_three_knocks_undo_it.lean",
+   "sha256": "acc9943aea91e0a767ef5b666faa18429fd81c16b271b44e17dd6a44a9c81eed",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "Under record 122, in the scope of 16 November 19:24, the knock is a hold that turns nothing drawn; it comes back in four, and three knocks undo it",
+   "status": "PROVED, on the one named hypothesis.",
+   "theorems": [
+    {
+     "name": "APFPaper5.K2.UnderRecord122InScope.under_record_122_in_the_scope_of_19_24_the_knock_is_a_hold_that_turns_nothing_drawn",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFPaper5_K2_under_record_122_the_knock_is_a_hold_the_occupants_own_step_of_re_entry_it_comes_back_in_four_and_three_knocks_undo_it",
    "path": "Chain/Theorems/Thm_APFPaper5_K2_under_record_122_the_knock_is_a_hold_the_occupants_own_step_of_re_entry_it_comes_back_in_four_and_three_knocks_undo_it.lean",
    "sha256": "9014a3b891f08828f1b960dd5da3dbe55c8c94d27cdb2c46d45e9e3b520dc4e3",
@@ -51965,8 +52782,7 @@
     "Calls"
    ],
    "entry_of": [
-    "K1K2",
-    "Calls"
+    "K1K2"
    ],
    "title": "Under record 122 the knock is a hold, the occupant's own step of re-entry; it comes back in four, and three knocks undo it",
    "status": "PROVED. No definition is added. Said of the knock on a place's two outputs and runs of it.",
@@ -51985,7 +52801,8 @@
    "path": "Chain/Theorems/Thm_APFPaper5_K2_under_record_124_an_output_at_rest_keeps_a_record_exactly_when_it_is_drawn_and_knocked_on_keeps_none_so_call_16s_clause_on_records_follows_each_way_of_the_ruling_needed.lean",
    "sha256": "1d1845b3eec3bcc87ff73fe28e656efca3e857c9ba89b01543ca9fd92f6e2bff",
    "boards": [
-    "K1K2"
+    "K1K2",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -81989,7 +82806,8 @@
    "path": "Chain/Theorems/Thm_APFSib_which_marks_of_Spencer_Browns_ring_take_every_pair_of_sides_at_rest_the_two_outputs_or_the_input_up_to_turning_over_at_rest_is_settled_in_any_order_and_a_knocked_output_re_enters.lean",
    "sha256": "6027dfd8882e78b5ed0f7217c2534680bce06ddfd9f9a391e8cbdf64c0c7b46e",
    "boards": [
-    "K1K2"
+    "K1K2",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Which marks of Spencer-Brown's ring take every pair of sides at rest: the two outputs or the input, up to turning over; and of the three a knock rearranges only the two outputs. At rest is settled, in any order. A knocked output re-enters and does not stay drawn",
