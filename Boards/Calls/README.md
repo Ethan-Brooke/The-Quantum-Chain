@@ -1,6 +1,6 @@
 # The calls: the rulings, readings and inputs behind the chain
 
-The chain's seven ends: the grid from records, K2's end under record 122, the family on the ring (the end at a place and the field's end), K3's end at a place with the sign as call 3 reads it, the circle on the chain, and the end at a place with call 3 read of either way (row 505). Their import closure is the set of files whose notes the count behind the chain is taken from: 36 rulings, readings and inputs at BASIS version 30 (8 December 2026).
+The chain's seven ends: the grid from records, K2's end under record 122, the family on the ring (the end at a place and the field's end), K3's end at a place with the sign as call 3 reads it, the circle on the chain, and the end at a place with call 3 read of either way (row 505). Their import closure is the set of files whose notes the count behind the chain is taken from: 33 rulings, readings and inputs at BASIS version 31 (8 December 2026).
 
 **Build this board alone:** `lake build Boards.Calls.Board`. That builds its 6 entry modules and the 190 tree modules they import, and nothing else of the tree.
 

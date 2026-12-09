@@ -1,12 +1,140 @@
-# K4: two systems together (clauses 25 to 28)
+# K4 · Two systems together (clauses 25 to 28)
 
-K4's typed forms for two systems, and clause 27 with the tube form (W-04): row 492's carrying through any links, least flux, K with closure and every place alike giving the tube array, the hand of three tables reversed through links turned over, the checkerboard ruled out by clause 27, the four loop tables, the occupant's knock as a quarter turn at its place, and A2's price with holds and knocks priced (rows 490 to 505).
+K4 asks that two systems join into one, each keeping its own complex unit. Its clause 27 says more: both embeddings must send $i$ to **the same** quarter turn. In the one world of record, this becomes a question about the lattice gauge field the world's steps run through. Which arrangement of plaquette fluxes lets every place see a complex unit, at the least cost, with the same $i$ everywhere? The answer typed here is the **tube form**: a quarter flux quantum through one plaquette of every $2\times2$ cell, the same at every height.
 
-**Build this board alone:** `lake build Boards.K4.Board`. That builds its 24 entry modules and the 377 tree modules they import, and nothing else of the tree.
+> **Status.** Every theorem below is proved in Lean on the standard axioms. The route to the tube form rests on the author's records 134 to 136 and 138 and on calls 49 to 53. They concern the carrying of a way, the target at a place, every place alike, A2's price of one record per loop, and that capacity saturation is A1. On those rulings the tube form (W-04) is derived rather than supplied. Nothing here is derived from the six inputs. For an arbitrary fragment, K4 and the gluing theorem are not typed.
 
-- `Board.lean`: imports the entry modules.
-- `FILES.txt`: every module of the closure, with its path and sha256. Entry modules are marked.
-- `Audit.lean` and `Audit.out`: the axioms of every theorem in the closure, by `#auditModules` (`Boards/Audit`).
+## The chain on this page
+
+```mermaid
+flowchart TD
+    R492["<b>Row 492 · the walk through any links</b><br/>a discrete-time quantum walk on ℤ³<br/>in a ℤ₄ lattice gauge field"]
+    R493["<b>Row 493 · least flux</b><br/>on period-two patterns, every mixed<br/>pattern costs at least one odd plaquette"]
+    R495["<b>Rows 495–496 · K in the plane and in space</b><br/>A2's cheapest flux with the unit everywhere"]
+    R500["<b>Row 500 · the tube array</b><br/>K, closure, homogeneity and one odd plaquette:<br/>straight flux tubes, one chirality or the checkerboard"]
+    R497["<b>Row 497 · the hand</b><br/>h = Im tr(ABC), a Bargmann invariant,<br/>reverses when every link is conjugated"]
+    R499["<b>Row 499 · clause 27</b><br/>the checkerboard sends i to −i one cell over:<br/>ruled out"]
+    R501["<b>Row 501 · four loop tables</b><br/>a place sees the unit exactly where<br/>the plaquette flux beside it is odd"]
+    R503["<b>Row 503 · the occupant's knock</b><br/>a local gauge rotation by i at one site"]
+    R504["<b>Row 504 · the least price</b><br/>¼ record per site, met exactly by<br/>K with no hold and no knock"]
+    TF["<b>The tube form (W-04)</b><br/>derived on records 134–138"]
+    CK["<b>Clock words</b> (Sib 273, not yet in this repository)<br/>the axes taken in turn see the same unit"]
+
+    R492 --> R493 --> R495 --> R500
+    R492 --> R497 --> R499
+    R492 --> R501
+    R492 --> R503
+    R501 --> R504
+    R503 --> R504
+    R500 --> R504 --> TF
+    R499 --> TF
+    R501 -.-> CK
+
+    classDef typed fill:#e3f4e1,stroke:#3c8a3a,color:#123;
+    classDef result fill:#dcecff,stroke:#2f5f9e,color:#123;
+    classDef pending fill:#f4f4f4,stroke:#999,color:#333,stroke-dasharray: 4 3;
+    class R492,R493,R495,R500,R497,R499,R501,R503,R504 typed;
+    class TF result;
+    class CK pending;
+```
+
+## The setting
+
+> **The walk through any links** (row 492, written with the standard names)
+>
+> ```math
+> \psi_{t+1}(p) \;=\; \begin{pmatrix} U_k(p-\hat e_k)\,\big(a+ib\big)(p-\hat e_k) \\[2pt] U_k(p)^{-1}\,\big(a-ib\big)(p+\hat e_k) \end{pmatrix},
+> \qquad U_k(p) = i^{\,L_k(p)}
+> ```
+>
+> where
+> - $p\in\mathbb Z^3$ is a site, and $\hat e_k$ is the unit step along axis $k\in\{0,1,2\}$;
+> - $\psi(p)=\big(a(p),\,b(p)\big)\in\mathbb C^2$ is the field at $p$, with $a$ the part moving *with* the axis and $b$ the part moving *against* it;
+> - $L_k(p)\in\mathbb Z_4$ is the link from $p$ to $p+\hat e_k$, and $U_k(p)=i^{L_k(p)}$ is its parallel transport, a $\mathbb Z_4$ lattice gauge field;
+> - one **tick** along $k$ applies the coin $\big(a,b\big)\mapsto\big(a+ib,\;a-ib\big)$, then shifts $a$ forward and $b$ back through the links.
+>
+> **Physically,** this is a coined discrete-time quantum walk in a background gauge field. The coin is $\sqrt2$ times a unitary. The **plaquette flux**, the lattice curl of the links,
+>
+> ```math
+> \varphi_{xy}(c) \;=\; L_0(c) + L_1(c+\hat e_0) - L_0(c+\hat e_1) - L_1(c) \pmod 4,
+> ```
+>
+> is the Wilson loop $i^{\varphi}$ round the square with lower corner $c$. It is the one thing a closed walk can feel. Turning every link by a site-dependent rotation, a gauge transformation, changes no closed loop.
+
+## Theorem cards
+
+### 1 · The hand is a Bargmann invariant, and conjugating the links reverses it
+
+> ```math
+> h(A,B,C) \;=\; \operatorname{Im}\,\operatorname{tr}(ABC),
+> \qquad
+> h_{-L}\big(T_1,T_2,T_3\big) \;=\; -\,h_{L}\big(T_1,T_2,T_3\big)
+> ```
+>
+> where
+> - $T=\overline{r}\,r^{\mathsf T}$ is a place's **table** for a word of ticks, read at a site $q$ on one side. Here $r=(r_1,r_2)\in\mathbb C^2$ are the reads from a unit input held in the $a$ slot and in the $b$ slot at $p$;
+> - each table has rank one, so $\operatorname{tr}(T_1T_2T_3)=\langle r_1,r_2\rangle\langle r_2,r_3\rangle\langle r_3,r_1\rangle$ up to normalisation and complex conjugation: the **Bargmann invariant** of three rays, whose phase is a geometric (Pancharatnam) phase;
+> - $-L$ is the link field with every link reversed, $U_k\mapsto\overline{U_k}$.
+
+**The physics.** Reversing every link is complex conjugation of the dynamics. It swaps $i$ and $-i$. A real number cannot tell the two apart, but the imaginary part of a three-point invariant can, and it flips sign. So the hand is the observable that says which complex structure a place is using. Clause 27 needs exactly this: two systems joined must agree on their $i$.
+
+**The math, step by step** (row 497, statements 1 to 3):
+1. A mirrored field ticks like the field through the conjugate links, a quarter turn back.
+2. So every read is a unit complex number times the conjugate of the read through $-L$, and every table is the conjugate of its partner.
+3. $\operatorname{tr}(\overline{A}\,\overline{B}\,\overline{C})=\overline{\operatorname{tr}(ABC)}$, so the imaginary part changes sign.
+
+**In Lean:** `APFOne.TheHandOfAPlace.through_the_links_turned_over_every_hand_of_three_tables_is_reversed`, and `a_unitary_table_on_both_sides_leaves_the_hand` (a unitary change of basis leaves $h$).
+
+### 2 · A place sees its complex unit exactly where the plaquette flux beside it is odd
+
+> ```math
+> h\big(T_{\varnothing},\,T_{\hat e_0},\,T^{E}_{\circlearrowleft}\big)(p) \;=\; -2\,\operatorname{Im}\, i^{\,\Phi_E(p)},
+> \qquad
+> \Phi_E(p) \;=\; \varphi_{xy}(p) + \varphi_{xy}(p-\hat e_1)
+> ```
+>
+> where
+> - $T_\varnothing$ is the table of the empty word at $p$, the reference $\mathrm{diag}(1,0)$;
+> - $T_{\hat e_0}$ is one tick along axis 0, read one step ahead;
+> - $T^{E}_{\circlearrowleft}$ is the **loop table**: the word $y,x,y,x$ run from $p$ and read back at $p$;
+> - $\Phi_E(p)$ is the total flux through the two plaquettes on the east side of $p$. The west, south and north loop tables read $\Phi_W,\Phi_S,\Phi_N$ in the same way.
+
+**The physics.** A loop word splits the walker into two paths that meet again at $p$. They enclose two plaquettes, and their interference carries the Aharonov–Bohm phase $i^{\Phi}$. If $\Phi$ is $0$ or $2$, a phase of $\pm1$, everything the place reads stays real and the hand vanishes: no complex structure is visible. Only an odd flux, a quarter flux quantum $\pm\pi/2$, makes the reads genuinely complex.
+
+**The math, step by step** (row 501):
+1. A tick sends a link phase $i^{L}$ along with the walker, and $i^{m}i^{n}=i^{m+n}$.
+2. At the origin, each loop table's two reads are sums of two unit phases: $i^{\varphi(c)}$ for one plaquette and $i^{-\varphi(c')}$ for its neighbour.
+3. Against $T_\varnothing$ and $T_{\hat e_0}$, a table's hand is the real part of its off-diagonal entry (row 497, statement 5). That entry is $\pm2\operatorname{Im} i^{\Phi}$.
+4. $\operatorname{Im} i^{\Phi}=0$ exactly when $\Phi\in\{0,2\}$. Moving the place (row 497, statement 6) gives the same result at every site.
+
+**In Lean:** `APFOne.TheHandOfAPlace.the_east_loop_table_reads_the_flux_east_of_the_place` and `a_place_sees_its_unit_through_its_four_loop_tables_just_where_the_flux_on_some_side_of_it_is_odd`.
+
+### 3 · The least price gives the tube form
+
+> ```math
+> \pi(p) \;\ge\; \tfrac14 \quad\text{for every site } p,
+> \qquad
+> \pi \equiv \tfrac14 \;\iff\; K \text{ holds, with no standing hold and no knock}
+> ```
+>
+> ```math
+> \text{tube form:}\qquad
+> L_1(x,y,z) = \Big\lfloor \tfrac{x+1}{2} \Big\rfloor \bmod 4 \;\;(y \text{ even}),\qquad L_1 = 0 \;\;(y \text{ odd}),\qquad L_0 = L_2 = 0
+> ```
+>
+> where
+> - $\pi(p)$ is A2's **price** at a site: each odd plaquette costs one record, shared by its four corners. A standing hold or a knock at $p$ costs at least as much (record 135, call 53 (a));
+> - $K$ is the flux pattern of rows 495 and 496: A2's cheapest, with the unit seen at every site;
+> - in the tube form, $\varphi_{xy}=1$ exactly on the plaquettes whose lower corner has $x$ and $y$ both even. That is one quarter flux quantum in every $2\times2$ cell, threading straight tubes along axis 2.
+
+**The physics.** Every site must see a complex unit (card 2), so every site needs an odd flux beside it. Flux costs records. The cheapest way to put an odd plaquette beside every site is one per $2\times2$ cell, and with homogeneity and closure in space the plaquettes line up into straight flux tubes. Homogeneity still allows two arrangements: one chirality for the whole world, or a checkerboard of opposite chiralities. Card 1 separates them. Under the checkerboard, a neighbouring cell reads $-i$ where this one reads $i$, so clause 27 fails. The tube form is left.
+
+**In Lean:**
+- `APFOne.TubesInSpace.in_space_every_place_alike_closure_the_unit_at_every_place_by_loops_holds_or_knocks_and_A2s_least_price_give_no_hold_no_knock_K_and_the_tube_array` (row 504);
+- `one_hand_for_the_world_or_the_checkerboard` (row 500);
+- row 499, `the_word_made_unit_is_three_times_the_hand_times_i…`, for clause 27 under the checkerboard.
+
+**What this card does not claim:** that the rulings it rests on follow from the six inputs, or that K4 holds for an arbitrary fragment.
 
 ## Axiom audit
 
