@@ -34,7 +34,8 @@ pre,.scroll{overflow-x:auto}
 .plate h1{font-weight:300;font-size:clamp(36px,5.6vw,60px);line-height:1.05;letter-spacing:-.02em;margin:0 0 10px;text-wrap:balance}
 .plate p.lede{max-width:66ch;color:#c9dcef;margin:0 0 18px}
 .plate a{color:#ffb3c9}
-.route{position:relative;height:330px;min-width:820px}
+.route{position:relative;height:330px}
+@media(max-width:820px){.route{height:600px}}
 .route svg{position:absolute;inset:0;width:100%;height:100%}
 .route .st{cursor:pointer}
 .route .st:focus{outline:none}
@@ -1263,20 +1264,30 @@ const A=[{t:'Six inputs',u:'the foundation',s:'v',h:'calls'},{t:'Not derived',u:
 const B=[{t:'W-04',u:'world of record',s:'b',h:'k4'},{t:'Tube-form world',u:'ℤ₄ flux tubes',s:'g',h:'k4'},{t:'The bridge',u:'rank two, every site',s:'g',h:'map'},{t:'Assembly',u:'every situation',s:'g',h:'map'},{t:'Far end',u:'met in this world',s:'g',h:'map'}];
 const svg=document.getElementById('routeSvg');
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
-const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;const m=70,ya=H*.36,yb=H*.76;
- const xa=i=>m+i*(W-2*m)/(A.length-1);const xb=i=>xa(3)+i*(xa(7)-xa(3))/(B.length-1);
- let s='';
- s+=`<text x="${m-40}" y="20" fill="#8fd3ff" font-size="14">Paper 5's chain, for any fragment of the world</text>`;
- s+=`<text x="${m-40}" y="${yb+5}" fill="#8fd3ff" font-size="14">In the tube-form world</text>`;
- for(let i=0;i<A.length-1;i++){const d=A[i].gap||A[i+1].gap;s+=`<line x1="${xa(i)}" y1="${ya}" x2="${xa(i+1)}" y2="${ya}" stroke="${d?'#ff8a80':'#cfe6ff'}" stroke-width="${d?3:6}" ${d?'stroke-dasharray="6 6"':''} stroke-linecap="round"/>`}
- for(let i=0;i<B.length-1;i++){s+=`<line x1="${xb(i)}" y1="${yb}" x2="${xb(i+1)}" y2="${yb}" stroke="${i==0?'#8fb8ff':'#cfe6ff'}" stroke-width="${i==0?3:6}" ${i==0?'stroke-dasharray="6 6"':''} stroke-linecap="round"/>`}
- const xk=xa(4),xs=xb(3),ym=(ya+yb)/2;
- s+=`<path d="M${xk} ${ya+14} C ${xk} ${ym}, ${xs} ${ym}, ${xs} ${yb-14}" fill="none" stroke="#8fb8ff" stroke-width="2.5" stroke-dasharray="6 6"/>`;
- s+=`<text x="${(xk+xs)/2+10}" y="${ym-4}" fill="#8fb8ff" font-size="13">the K3 chain meets at the complex unit</text>`;
- const st=(x,y,n,above)=>{const ty=above?y-44:y+34,fs=W<900?13:15;return `<g class="st" tabindex="0" role="link" data-h="${n.h}" aria-label="${esc(n.t+', '+n.u)}"><circle cx="${x}" cy="${y}" r="13" fill="${C[n.s]}" stroke="#0a2540" stroke-width="3"/><text x="${x}" y="${ty}" text-anchor="middle" fill="#ffffff" font-size="${fs}" font-weight="700">${esc(n.t)}</text><text x="${x}" y="${ty+17}" text-anchor="middle" fill="#a9c7e6" font-size="${fs-2}">${esc(n.u)}</text></g>`};
- A.forEach((n,i)=>s+=st(xa(i),ya,n,true));B.forEach((n,i)=>s+=st(xb(i),yb,n,false));
- svg.innerHTML=s;
- svg.querySelectorAll('.st').forEach(g=>{const go=()=>{location.hash=g.dataset.h};g.addEventListener('click',go);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+const bind=()=>svg.querySelectorAll('.st').forEach(g=>{const go=()=>{location.hash=g.dataset.h};g.addEventListener('click',go);g.addEventListener('keydown',e=>{if(e.key==='Enter'||e.key===' '){e.preventDefault();go()}})});
+const node=(x,y,n,lx,ly,anchor,fs)=>`<g class="st" tabindex="0" role="link" data-h="${n.h}" aria-label="${esc(n.t+', '+n.u)}"><circle cx="${x}" cy="${y}" r="12" fill="${C[n.s]}" stroke="#0a2540" stroke-width="3"/><text x="${lx}" y="${ly}" text-anchor="${anchor}" fill="#ffffff" font-size="${fs}" font-weight="700">${esc(n.t)}</text><text x="${lx}" y="${ly+16}" text-anchor="${anchor}" fill="#a9c7e6" font-size="${fs-2}">${esc(n.u)}</text></g>`;
+const seg=(x1,y1,x2,y2,dash,col)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}" stroke="${col||(dash?'#ff8a80':'#cfe6ff')}" stroke-width="${dash?3:6}" ${dash?'stroke-dasharray="6 6"':''} stroke-linecap="round"/>`;
+const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;let s='';
+ if(W>=780){const m=70,ya=H*.36,yb=H*.76;
+  const xa=i=>m+i*(W-2*m)/(A.length-1);const xb=i=>xa(3)+i*(xa(7)-xa(3))/(B.length-1);
+  s+=`<text x="${m-40}" y="20" fill="#8fd3ff" font-size="14">Paper 5's chain, for any fragment of the world</text>`;
+  s+=`<text x="${m-40}" y="${yb+5}" fill="#8fd3ff" font-size="14">In the tube-form world</text>`;
+  for(let i=0;i<A.length-1;i++)s+=seg(xa(i),ya,xa(i+1),ya,A[i].gap||A[i+1].gap);
+  for(let i=0;i<B.length-1;i++)s+=seg(xb(i),yb,xb(i+1),yb,i==0,i==0?'#8fb8ff':'');
+  const xk=xa(4),xs=xb(3),ym=(ya+yb)/2;
+  s+=`<path d="M${xk} ${ya+14} C ${xk} ${ym}, ${xs} ${ym}, ${xs} ${yb-14}" fill="none" stroke="#8fb8ff" stroke-width="2.5" stroke-dasharray="6 6"/>`;
+  s+=`<text x="${(xk+xs)/2+10}" y="${ym-4}" fill="#8fb8ff" font-size="13">the K3 chain meets at the complex unit</text>`;
+  const fs=W<900?13:15;
+  A.forEach((n,i)=>s+=node(xa(i),ya,n,xa(i),ya-44,'middle',fs));B.forEach((n,i)=>s+=node(xb(i),yb,n,xb(i),yb+34,'middle',fs));
+ }else{const t=34,ya=i=>t+i*(H-t-24)/(A.length-1),xA=22,xB=Math.max(W*.55,190);
+  const yb=i=>ya(3)+i*(ya(7)-ya(3))/(B.length-1);
+  s+=`<text x="0" y="14" fill="#8fd3ff" font-size="13">Any fragment</text><text x="${xB-14}" y="${ya(3)-26}" fill="#8fd3ff" font-size="13">Tube-form world</text>`;
+  for(let i=0;i<A.length-1;i++)s+=seg(xA,ya(i),xA,ya(i+1),A[i].gap||A[i+1].gap);
+  for(let i=0;i<B.length-1;i++)s+=seg(xB,yb(i),xB,yb(i+1),i==0,i==0?'#8fb8ff':'');
+  s+=`<path d="M${xA+14} ${ya(4)} C ${(xA+xB)/2} ${ya(4)}, ${(xA+xB)/2} ${yb(3)}, ${xB-14} ${yb(3)}" fill="none" stroke="#8fb8ff" stroke-width="2.5" stroke-dasharray="6 6"/>`;
+  A.forEach((n,i)=>s+=node(xA,ya(i),n,xA+22,ya(i)-2,'start',13));B.forEach((n,i)=>s+=node(xB,yb(i),n,xB+22,yb(i)-2,'start',13));
+ }
+ svg.innerHTML=s;bind();
 };
 const ro=new ResizeObserver(draw);ro.observe(svg);
 document.querySelectorAll('main table').forEach(t=>{const w=document.createElement('div');w.className='tablewrap';t.parentNode.insertBefore(w,t);w.appendChild(t)});
