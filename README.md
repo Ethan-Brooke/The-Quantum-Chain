@@ -1,5 +1,7 @@
 # The Quantum Chain
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25022021.svg)](https://doi.org/10.5281/zenodo.25022021)
+
 **Website: [ethan-brooke.github.io/The-Quantum-Chain](https://ethan-brooke.github.io/The-Quantum-Chain/)**, the chain as an explorable map, with every theorem opening into its physics, its math step by step, and its Lean proof.
 
 The Lean 4 formalization of the quantum chain of the Admissibility Physics Framework (APF). It goes from the score (Paper 5, K1) through the readout algebra (K2), the quarter turn (K3) and two systems together (K4 and K5) to the far end: effects, states and the trace rule.
@@ -126,3 +128,7 @@ To audit any set of modules, import `Boards.Audit.AuditModules` and run `#auditM
 ## Not included
 
 These are left out: the authors' scratch files, folders marked deprecated, one-off audit stubs, and build output.
+
+## Citing
+
+Cite the concept DOI, [10.5281/zenodo.25022021](https://doi.org/10.5281/zenodo.25022021), which always resolves to the latest release. Release v1.0 (BASIS 35, 9 December 2026) is [10.5281/zenodo.25022022](https://doi.org/10.5281/zenodo.25022022).
