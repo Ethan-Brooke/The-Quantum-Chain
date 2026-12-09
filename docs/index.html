@@ -1284,7 +1284,7 @@ const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;let s='';
   s+=`<text x="0" y="14" fill="#8fd3ff" font-size="13">Any fragment</text><text x="${xB-14}" y="${ya(3)-26}" fill="#8fd3ff" font-size="13">Tube-form world</text>`;
   for(let i=0;i<A.length-1;i++)s+=seg(xA,ya(i),xA,ya(i+1),A[i].gap||A[i+1].gap);
   for(let i=0;i<B.length-1;i++)s+=seg(xB,yb(i),xB,yb(i+1),i==0,i==0?'#8fb8ff':'');
-  s+=`<path d="M${xA+14} ${ya(4)} C ${(xA+xB)/2} ${ya(4)}, ${(xA+xB)/2} ${yb(3)}, ${xB-14} ${yb(3)}" fill="none" stroke="#8fb8ff" stroke-width="2.5" stroke-dasharray="6 6"/>`;
+  s+=`<path d="M${xA+6} ${ya(4)+12} C ${xA+12} ${ya(4)+70}, ${xB-70} ${yb(3)}, ${xB-14} ${yb(3)}" fill="none" stroke="#8fb8ff" stroke-width="2.5" stroke-dasharray="6 6"/>`;
   A.forEach((n,i)=>s+=node(xA,ya(i),n,xA+22,ya(i)-2,'start',13));B.forEach((n,i)=>s+=node(xB,yb(i),n,xB+22,yb(i)-2,'start',13));
  }
  svg.innerHTML=s;bind();
