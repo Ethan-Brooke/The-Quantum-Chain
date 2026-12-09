@@ -158,6 +158,108 @@ In the library's own world of a number at a site, the same holds with no hypothe
 
 This card is pure algebra. There is no number to check by simulation; the proof is the check.
 
+### 4 · The places are the grid: space from records
+
+> ```math
+> \phi:\mathbb Z^{d}\twoheadrightarrow \mathrm{Places},\qquad \phi(0)=x_0,\qquad \phi(a+\hat\mu)=\mathrm{hop}_\mu\big(\phi(a)\big),
+> \qquad
+> \phi(a)=\phi(b)\iff\phi(a-b)=x_0
+> ```
+>
+> ```math
+> \text{so}\qquad \mathrm{Places}\;\cong\;\mathbb Z^{d}/\Lambda,
+> \qquad
+> \Lambda = \{\,a : \phi(a) = x_0\,\},
+> \qquad
+> \Lambda=0 \;\Longrightarrow\; \mathrm{Places}\cong\mathbb Z^{d}
+> ```
+>
+> where
+> - a **place** is the family of contexts at a point (record 107), and a **hop** walks one link along axis $\mu$;
+> - a **run** is a list of hops, and its **oriented count** $a\in\mathbb Z^{d}$ is the number of hops along each axis, a hop back counting $-1$;
+> - $\Lambda$ is the lattice of **periods**: the counts of runs that come back to where they began;
+> - the hypotheses are named:
+>   - `hB01`: records that agree on two places make them one, B01 as read;
+>   - `hA`: what is at a place is the same at every place, ruling A;
+>   - `hkind`: a record bearing on places reads a run only through its oriented count, call 4;
+>   - `hconn`: every place is reached by some run, call 5 with record 107.
+
+**The physics.** Space is not assumed here. It is read off what records can tell apart. If no record distinguishes two places, they are one place: Leibniz's identity of indiscernibles, here B01. If the world is the same everywhere, and records see a run only through its net displacement, then hops along different axes commute, and the places form a lattice: $\mathbb Z^d$, or a torus $\mathbb Z^d/\Lambda$ if some run closes on itself. Which of the two holds, whether the world closes, is left open by ruling (record 108).
+
+**The math, step by step** (`APFPaper6.GridFromRecords`):
+1. **One count, one place** (`two_runs_of_one_oriented_count_reach_one_place`). Two runs with the same oriented count end at places that no record tells apart (`hkind`, `hA`), so by B01 they end at one place.
+2. **Hops commute** (`so_hops_commute_at_every_place`). The runs $\mu\nu$ and $\nu\mu$ have the same count, so $\mathrm{hop}_\mu\mathrm{hop}_\nu = \mathrm{hop}_\nu\mathrm{hop}_\mu$ at every place.
+3. **A hop and its way back return** (`so_a_hop_and_its_way_back_return`): the count of $\mu$ then $-\mu$ is $0$.
+4. **Every whole point is a count** (`every_whole_point_is_the_count_of_some_run`), so $\phi$ is defined on all of $\mathbb Z^d$, and it is onto by `hconn`.
+5. **The places are the grid less its periods** (`so_the_places_are_the_whole_points_less_the_periods`). Two points reach one place exactly when their difference is a period, so $\mathrm{Places}\cong\mathbb Z^d/\Lambda$.
+6. **With no periods, the grid itself** (`so_where_no_run_with_a_count_comes_back_the_places_are_the_grid`). If no run with a non-zero count comes back, $\phi$ is one-to-one.
+7. **The open condition is needed** (`control_a_closed_world_of_five_places_meets_every_premise_and_has_a_period`). Five places round a ring meet every other premise, and five hops forward come back: a period, $\Lambda = 5\mathbb Z$.
+
+**Checked:** step 7's control world is finite, and Lean checks it directly.
+
+### 5 · The circle: the turns that runs carry come near every point
+
+> ```math
+> u(w) \;=\; \frac{N(w)}{\overline{N(w)}}\in U(1),
+> \qquad
+> N(\ell_0) = 1+3i,
+> \qquad
+> u(\ell_0) = \frac{1+3i}{1-3i} = \frac{-4+3i}{5},
+> \qquad
+> \overline{\{\,u(w)\,\}} = U(1)
+> ```
+>
+> where
+> - $w$ is a run, and $N(w)\in\mathbb Z[i]$ its **number**, a Gaussian integer. Numbers compose along a run, $N(hw)=N(h)N(w)$ and $N(\varnothing)=1$ (call 22), and walking a link back carries the conjugate, $N(\bar\ell)=\overline{N(\ell)}$ (call 29);
+> - $\ell_0$ is a link that carries a **tally of three held ways**, whose number is $1+3i$ (calls 28 and 30);
+> - $u(w)$ is the run's **turn**: its number against its mirror (call 29);
+> - the claim is that the turns are **dense** in the circle $U(1)$.
+
+**The physics.** A phase that can only take finitely many values gives a discrete symmetry; a phase that comes arbitrarily close to every value gives the full $U(1)$ of quantum mechanics. Here the continuum is not assumed. It comes from one link whose turn is the 3-4-5 rotation, $(-4+3i)/5$, which is not a root of unity, so its powers never repeat and fill the circle. Each of the four rulings is needed: the file proves that leaving out any one of them breaks the result.
+
+**The math, step by step** (`APFPaper5.TheCircleOnTheChain`):
+1. **The link's number** (`a_tally_of_three_held_ways_has_the_number_one_and_three_off_the_eight_lines`). The tally of three held ways on $\ell_0$ has number $1+3i$.
+2. **$n$ hops along $\ell_0$ carry the $n$-th power.** Since numbers compose, $N(\ell_0^{\,n}) = (1+3i)^n$, and
+   ```math
+   u(\ell_0^{\,n}) = \Big(\frac{1+3i}{1-3i}\Big)^{n} = \Big(\frac{-4+3i}{5}\Big)^{n}.
+   ```
+3. **That turn is not a root of unity.** If $(1+3i)^n=(1-3i)^n$, unique factorization in $\mathbb Z[i]$ would match the primes of $1+3i=(1+i)(2+i)$ with those of $1-3i=(1-i)(2-i)$. But $2+i$ and $2-i$ are not associates.
+4. **So its powers are dense** (`where_a_link_carries_three_held_ways_the_turns_that_runs_carry_come_near_every_point_of_the_circle`). An irrational rotation of the circle has a dense orbit.
+5. **Dense means it misses no point** (`a_dense_range_in_the_circle_lies_in_no_closed_set_that_misses_a_point`).
+6. **Each ruling is needed.**
+   - Without call 28, links of number one give only the trivial turn.
+   - Without call 29's turn, every turn is one.
+   - Without call 30, one held way of number $1+i$ gives turns that come back in four.
+   - Without call 22, there are only three turns.
+
+   The four files `the_circles_end_with_call_…_left_out_does_not_hold` prove these, and `a_world_meets_every_hypothesis_of_the_circles_end_together` shows all four can hold at once.
+
+**Checked numerically.** The first 10,000 powers of $(-4+3i)/5$ leave no gap wider than $0.05^\circ$ on the circle ([`checks/check_circle.py`](checks/check_circle.py), sha256 `58ea912e…`).
+
+### 6 · The end at a place: two families of one number are one object
+
+> ```math
+> N(F) = N(F') \;\Longrightarrow\; F = F'
+> ```
+>
+> where
+> - $F$ is a **family** on Spencer-Brown's ring: held ways at a place, and $N(F)$ its **number**, the sum of its members' numbers;
+> - every record of an object reads its family through its **counts**, one and two ways at a time;
+> - the counts use a table that the **reverse** of either way turns over (call 3, read of either way of a count, record 139);
+> - $F=F'$ is meant as B01 reads it: two objects that no record tells apart are one.
+
+**The physics.** This is the end of the chain at a place: what an object at a place *is*, as far as any record can tell, is a single number. A way and its reverse cancel in every count, the way $+1$ and $-1$ cancel in a sum. So two families with the same total are indistinguishable, and by B01 they are the same object. That single number is what the walk carries from place to place.
+
+**The math, step by step** (`APFSib.EndAtAPlaceEitherWay`):
+1. **The reverse turns the table over, on either way** (call 3; row 505, statement 2). Reversing the first way, or the second, negates every count it enters.
+2. **So a way and its reverse cancel** in every count of one and two ways at a time.
+3. **So the counts see a family only through its number** (row 366, statement 3): equal numbers give equal counts.
+4. **Every record is a function of the counts**, so equal numbers give equal records.
+5. **By B01, equal records make one object** (`the_end_at_a_place_on_the_ring_with_the_reversal_on_both_ways_and_no_knock`).
+6. **K3's end at a place** follows in the same form (`k3s_end_at_a_place_with_call_3_of_either_way_and_no_knock`), with no hypothesis that the common knock keeps the table. That is why call 11 left the count (record 139).
+
+This card is pure algebra over the counts. The proof is the check.
+
 **What this page does not claim:** that the basement or the rulings follow from the six inputs, or that K3 holds for the algebra of several sites or for an arbitrary fragment.
 
 ## Axiom audit
