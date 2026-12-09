@@ -9,8 +9,8 @@ Author: Ethan Brooke ([ORCID 0009-0001-2261-4682](https://orcid.org/0009-0001-22
 ## Status, read before anything else
 
 - **Every theorem is proved as stated, with no sorry,** on Lean's standard axioms (propext, Classical.choice, Quot.sound) or fewer. Each board's audit (below) shows this for every theorem in its chain.
-- **The chain is proved in a supplied world,** on the author's rulings, readings and inputs. At the builder's BASIS version 31 (8 December 2026), 33 of them stand behind the chain's seven ends.
-- **Nothing here is derived from the six inputs** (FOUNDATION_INPUTS, revision 2026-11-28.1).
+- **The chain is proved in a supplied world,** on the author's rulings, readings and inputs. At the builder's BASIS version 35 (9 December 2026), 9 calls and readings and 3 inputs stand behind the chain's seven ends.
+- **Nothing here is derived from the six inputs** (FOUNDATION_INPUTS, revision 2026-12-09.1).
 - **What this repository does not claim:** that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. Nor that K1 to K5, or any of their clauses, is discharged.
 
 Each file's header carries its own `status`, `source` and `statement`. They say what was proved, on what, and what was not.
@@ -23,7 +23,7 @@ Paper 5 sets out what a quantum theory has to supply, in five stages and a targe
 
 ```mermaid
 flowchart TD
-    IN["<b>The six inputs</b><br/>FOUNDATION_INPUTS 2026-11-28.1<br/>with the Laws of Form basement"]
+    IN["<b>The six inputs</b><br/>FOUNDATION_INPUTS 2026-12-09.1<br/>with the Laws of Form basement"]
     K1["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K1 · the score</a></b><br/>a bilinear form on pairs of outcomes<br/><i>clauses 1–3</i>"]
     K2["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K2 · the readout algebra</a></b><br/>words modulo a congruence:<br/>the algebra of observables<br/><i>clauses 4–12</i>"]
     K3["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>K3 · the quarter turn</a></b><br/>a central J with J² = −1:<br/>the algebra is complex<br/><i>clauses 13–24</i>"]
@@ -36,7 +36,7 @@ flowchart TD
     K3C["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>The K3 chain</a></b><br/>from the re-entering mark<br/>to the complex unit"]
     ASM["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The assembly theorem</a></b><br/>in the tube-form world, from the mark<br/>to the far end as ruled, at every<br/>situation, no open condition"]
     FEW["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The far end, in the tube-form world</a></b><br/>effects, states and the trace rule<br/>p = tr(ρE): met"]
-    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>33 rulings, readings and inputs</a></b><br/>behind the chain's seven ends<br/>(BASIS 31)"]
+    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>9 calls and readings, 3 inputs</a></b><br/>behind the chain's seven ends<br/>(BASIS 35)"]
 
     GAP["<b>The derivation from the six inputs</b><br/>not done: nothing in the chain<br/>is derived from the inputs yet"]
     IN -.- GAP -.- K1
