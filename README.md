@@ -25,21 +25,23 @@ flowchart TD
     K3["<b>K3 · the quarter turn</b><br/>a central J with J² = −1:<br/>the algebra is complex<br/><i>clauses 13–24</i>"]
     K4["<b>K4 · two systems together</b><br/>the tensor product, both factors<br/>sharing one i<br/><i>clauses 25–28</i>"]
     K5["<b>K5 · the Choi corner</b><br/>complete positivity, through<br/>the Choi–Jamiołkowski map<br/><i>clauses 29–32</i>"]
-    FE["<b>The far end</b><br/>effects, states and the trace rule<br/>p = tr(ρE), as a target"]
+    FEG["<b>The far end, for any fragment</b><br/>effects, states and the trace rule<br/>p = tr(ρE): the route through<br/>K4 and K5 is not typed"]
 
-    W["<b>The one world of record</b><br/>a cubic lattice with ℤ₄ gauge links:<br/>the tube form, a quarter flux quantum<br/>through one plaquette in each 2×2 cell<br/>(derived on records 134–138)"]
+    WR["<b>The world of record (W-04)</b><br/>the tube form is the world,<br/>derived on records 134–138"]
+    W["<b>The tube-form world</b><br/>a cubic lattice with ℤ₄ gauge links,<br/>a quarter flux quantum through one<br/>plaquette in each 2×2 cell"]
     K3C["<b>The K3 chain</b><br/>from the re-entering mark<br/>to the complex unit"]
-    ASM["<b>The assembly theorem</b><br/>from the mark to the far end,<br/>at every situation, no open condition"]
+    ASM["<b>The assembly theorem</b><br/>in the tube-form world, from the mark<br/>to the far end as ruled, at every<br/>situation, no open condition"]
+    FEW["<b>The far end, in the tube-form world</b><br/>effects, states and the trace rule<br/>p = tr(ρE): met"]
     CALLS["<b>33 rulings, readings and inputs</b><br/>behind the chain's seven ends<br/>(BASIS 31)"]
 
     GAP["<b>The derivation from the six inputs</b><br/>not done: nothing in the chain<br/>is derived from the inputs yet"]
     IN -.- GAP -.- K1
-    K1 --> K2 --> K3 --> K4 --> K5 --> FE
-    K3C -. "at one place" .-> K3
-    W --> ASM
-    K3C --> ASM
-    ASM -. "in the one world only" .-> FE
-    CALLS --> W
+    K1 --> K2 --> K3 --> K4 --> K5 --> FEG
+    K3C -. "for one site's algebra only" .-> K3
+    W --> ASM --> FEW
+    K3C -. "meet at the complex unit" .-> ASM
+    WR -. "picks this world" .-> W
+    CALLS --> WR
     CALLS --> K3C
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
@@ -48,11 +50,10 @@ flowchart TD
     classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
     classDef target fill:#ffffff,stroke:#666,stroke-width:2px,stroke-dasharray:5 4,color:#222;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
-    class K1,K2,K3 proved;
-    class K3C,ASM,W onrulings;
+    class K1,K2,K3,W,ASM,FEW proved;
+    class K3C,WR onrulings;
     class CALLS rulings;
-    class K4,K5,GAP open;
-    class FE target;
+    class K4,K5,GAP,FEG open;
     class IN inputs;
     subgraph KEY["Key"]
         direction LR
@@ -60,7 +61,6 @@ flowchart TD
         k2["Proved on the author's rulings"]:::onrulings
         k3["Rulings, readings, inputs taken as given"]:::rulings
         k4["Not yet typed"]:::open
-        k5["Paper 5's target"]:::target
         k6["The six inputs"]:::inputs
     end
     KEY ~~~ IN
@@ -68,16 +68,15 @@ flowchart TD
 
 | | Colour | Meaning |
 |---|---|---|
-| 🟩 | green | **Proved in Lean**, as stated, for any fragment of the world. Any hypotheses it takes are named in the statement. |
-| 🟦 | blue | **Proved in Lean on the author's rulings**: holds in the supplied one world, or rests on rulings and readings the count behind the ends lists. |
+| 🟩 | green | **Proved in Lean**, as stated, with nothing left open. Each box says its scope: any fragment of the world, or the one tube-form world. Any hypotheses it takes are named in the statement. |
+| 🟦 | blue | **Proved in Lean, standing on the author's rulings**: the proof is complete, but what it shows holds because of rulings and readings the count behind the ends lists. |
 | 🟨 | yellow | **The author's rulings, readings and inputs**, taken as given. These are what the chain stands on. |
-| 🟥 | red | **Not yet typed** in Lean for an arbitrary fragment. |
-| ⬜ | white, dashed | **Paper 5's target**: the statement the chain aims at. |
+| 🟥 | red | **Not yet done**: not typed in Lean for an arbitrary fragment, or not derived. |
 | 🟪 | purple | **The six inputs** (FOUNDATION_INPUTS). Nothing in the chain is derived from them yet. |
 
 The same colours mean the same thing on every page.
 
-**Read it this way.** In the one world, a supplied lattice world, every stage is met and the assembly theorem reaches the far end with no open condition. For an arbitrary fragment of the world, K1 and K2 are typed with named hypotheses. K3 is reached at one place through the K3 chain. The routes through K4 and K5 to the far end are not typed. Each stage has a page under `Boards/`; [K4](Boards/K4) is the first written in full.
+**Read it this way.** On the left is Paper 5's chain for an arbitrary fragment of the world. K1, K2 and K3 are proved, K3 for one site's algebra. K4, K5 and the route to the far end are not typed. On the right is the tube-form world. There every stage is met, and the assembly theorem reaches the far end with no open condition; those are complete proofs about that one model. That this model is the world of record (W-04) stands on the author's records 134 to 138. Each stage has a page under `Boards/`; [K4](Boards/K4) is the first written in full.
 
 ## Layout
 
