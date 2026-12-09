@@ -1,5 +1,7 @@
 # The Quantum Chain
 
+**Website: [ethan-brooke.github.io/The-Quantum-Chain](https://ethan-brooke.github.io/The-Quantum-Chain/)**, the chain as an explorable map, with every theorem opening into its physics, its math step by step, and its Lean proof.
+
 The Lean 4 formalization of the quantum chain of the Admissibility Physics Framework (APF). It goes from the score (Paper 5, K1) through the readout algebra (K2), the quarter turn (K3) and two systems together (K4 and K5) to the far end: effects, states and the trace rule.
 
 Author: Ethan Brooke ([ORCID 0009-0001-2261-4682](https://orcid.org/0009-0001-2261-4682)). The files were written in the author's Prove2Me work, fall 2026, by the seats named in each file's header (the builder, Sib and the Seeker), on the author's rulings.
