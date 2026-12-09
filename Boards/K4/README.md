@@ -46,7 +46,6 @@ flowchart TD
         k2["Proved on the author's rulings"]:::onrulings
         k3["Rulings, readings, inputs taken as given"]:::rulings
         k4["Not yet typed"]:::open
-        k5["Paper 5's target"]:::target
         k6["The six inputs"]:::inputs
     end
     KEY ~~~ R492
@@ -54,11 +53,10 @@ flowchart TD
 
 | | Colour | Meaning |
 |---|---|---|
-| 🟩 | green | **Proved in Lean**, as stated, for any fragment of the world. Any hypotheses it takes are named in the statement. |
-| 🟦 | blue | **Proved in Lean on the author's rulings**: holds in the supplied one world, or rests on rulings and readings the count behind the ends lists. |
+| 🟩 | green | **Proved in Lean**, as stated, with nothing left open. Each box says its scope: any fragment of the world, or the one tube-form world. Any hypotheses it takes are named in the statement. |
+| 🟦 | blue | **Proved in Lean, standing on the author's rulings**: the proof is complete, but what it shows holds because of rulings and readings the count behind the ends lists. |
 | 🟨 | yellow | **The author's rulings, readings and inputs**, taken as given. These are what the chain stands on. |
-| 🟥 | red | **Not yet typed** in Lean for an arbitrary fragment. |
-| ⬜ | white, dashed | **Paper 5's target**: the statement the chain aims at. |
+| 🟥 | red | **Not yet done**: not typed in Lean for an arbitrary fragment, or not derived. |
 | 🟪 | purple | **The six inputs** (FOUNDATION_INPUTS). Nothing in the chain is derived from them yet. |
 
 The same colours mean the same thing on every page. A dashed green box is proved but not yet in this repository.
