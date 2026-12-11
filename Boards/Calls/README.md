@@ -2,25 +2,26 @@
 
 Every proof in this repository is complete, but the chain's **ends** rest on premises. Some are inputs. The rest are the author's rulings and readings, each recorded with its time and its words. This page lists the ones that stand behind the chain's seven ends now, grouped by what they are about, and records which have left. An item leaves when a theorem under the same end supplies it, when it is a repeat of another item, or when no file under the ends uses it.
 
-> **Status.** At the builder's BASIS version 38 (9 December 2026, record 143), **7** calls and readings and **3** inputs stand behind the seven ends, at two seats; by clauses, 15 in content. One condition is open: record 108, whether the world closes on itself, at the grid's end. None of the 7 is derived from the six inputs. Three ends (one tally, K3, the grid) are now also proved on the original occupant, with B01's premise proved and the record premise exactly D-OM (rows 538, 540).
+> **Status.** At the builder's BASIS version 44 (9 December 2026), **17 inputs and the calculus** stand behind the seven ends, read as one list (record 148). Five are sentences of FOUNDATION_INPUTS (revision 2026-12-09.1); the other 12 are the author's calls, readings and records. The calculus, Laws of Form, is shown and not counted. One condition is open: record 108, whether the world closes on itself, at the grid's end. None of the 12 is derived from the six inputs. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved and the record premise exactly D-OM (rows 538, 540).
 
 ## The chain on this page
 
 ```mermaid
 flowchart TD
-    G1["<b>Inputs</b> · 3<br/>B01, B06, the basement<br/>(FOUNDATION_INPUTS 2026-12-09.1)"]
-    G2["<b>A reading of an input</b> · 1<br/>call 7"]
-    G3["<b>The occupant</b> · 3<br/>16 Nov 19:24; call 8 (record 141);<br/>record 107"]
+    G1["<b>Inputs</b> · 5<br/>B01; B06; oriented multiplicity, said of records;<br/>a kept record is a mark that stays drawn; ruling A<br/>(FOUNDATION_INPUTS 2026-12-09.1)"]
+    G2["<b>Readings of an input</b> · 2<br/>call 7; 19 Nov 09:43 (a family's<br/>record-reading is its tally)"]
+    G3["<b>The occupant</b> · 6<br/>call 8 (record 141), with call 1 and call 28;<br/>record 107; call 24; record 145"]
     G4["<b>Sum</b> · 1<br/>call 30 as J3 (record 143): both sides<br/>survive, in unequal amounts"]
-    G5["<b>Space</b> · 2<br/>walking back is a map of the calculus<br/>that changes something; call 29 (the turn's name)"]
+    G5["<b>Space</b> · 3<br/>a crossing keeps side-by-side drawing and the knock;<br/>walking back is a map of the calculus that changes something;<br/>call 29 (the turn's name)"]
+    CALC["<b>The calculus</b><br/>Laws of Form: shown, not counted"]
     subgraph ENDS["The chain's seven ends"]
-        E1["one tally (row 528)"]
+        E1["one tally (row 562)"]
         E2["the number as the members' sum (row 528)"]
-        E3["K3's end at a place (row 528)"]
-        E4["the field (row 528)"]
+        E3["K3's end at a place (row 562)"]
+        E4["the field (row 561)"]
         E5["the circle, crossings as maps of the calculus (row 550)"]
         E6["the grid, on the places the runs reach (row 529)"]
-        E7["K2's end, in the scope of 16 Nov 19:24 (row 532)"]
+        E7["K2's end under record 145 (row 559)"]
     end
     OPEN108["<b>Record 108</b><br/>whether the world closes on itself:<br/>open, at the grid's end"]
     G1 --> ENDS
@@ -28,6 +29,7 @@ flowchart TD
     G3 --> ENDS
     G4 --> ENDS
     G5 --> ENDS
+    CALC --> ENDS
     OPEN108 -.- E6
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
@@ -37,7 +39,7 @@ flowchart TD
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
     class E1,E2,E3,E4,E5,E6,E7 onrulings;
     class G2,G3,G4,G5 rulings;
-    class G1 inputs;
+    class G1,CALC inputs;
     class OPEN108 open;
     subgraph KEY["Key"]
         direction LR
@@ -50,7 +52,9 @@ flowchart TD
     KEY ~~~ G1
 ```
 
-The ends of row 528 hold for contexts of **any number of held rings**. The grid's end says less than before: places no run reaches are not said to be on the grid. The circle's end (row 550) takes a run's number as its links' product and walking back as the mirror from two readings, not as rulings: a crossing keeps side-by-side drawing and the knock (ruling A said of links), and walking back is a map of the occupant's calculus that changes something. The basement carries, unchanged, Laws of Form, record 122 part 2, call 26, ruling A, oriented multiplicity said of records, and a kept record is a mark that stays drawn.
+The ends at one tally and at K3 (row 562) are asked only of families that keep no record of their members: the installed sentence's own condition (record 149). Statement 3 of row 562 shows nothing is lost: with every family in scope, they are the earlier ends of row 528. The field's end (row 561) uses call 8 and record 107 in place of call 26. K2's end (row 559) is under record 145: a hold is the knock's moments superposed, which the knock leaves as it is, and every hold keeps no record. The grid's end says less than before: places no run reaches are not said to be on the grid. The circle's end (row 550) takes a run's number as its links' product and walking back as the mirror from two readings: a crossing keeps side-by-side drawing and the knock, and walking back is a map of the occupant's calculus that changes something.
+
+**Parked:** in FOUNDATION_INPUTS and used by no end: B02, B04, B07a, B07b, record 122 part 2, and call 26.
 
 | | Colour | Meaning |
 |---|---|---|
@@ -64,7 +68,7 @@ The same colours mean the same thing on every page.
 
 ## How the count has moved
 
-From BASIS 32 the count is made by the builder's count tool, by clauses, and inputs are counted apart from calls.
+From BASIS 32 the count is made by the builder's count tool, by clauses, and inputs are counted apart from calls. From BASIS 40 the basement is unbundled: each of its sentences is counted, and the calculus is shown and not counted. From BASIS 41 calls and inputs are one list (record 148), and a reading removes an item only by theorem (record 147).
 
 | Date | Version | Behind the ends | What left |
 |---|---|---|---|
@@ -78,35 +82,56 @@ From BASIS 32 the count is made by the builder's count tool, by clauses, and inp
 | 9 Dec | BASIS 35 | 9 calls, 3 inputs | record 140, rows 525 to 530: call 1 (a held ring's four held states are told apart by exactly two marks, so under call 8 as restated it is a theorem); call 5 (the grid's end said of the places reached); record 106 (call 30 read as some link carrying three held ways; no end uses "room") |
 | 9 Dec | BASIS 36 | 8 calls, 3 inputs | record 141: call 28; call 8's reading said of links |
 | 9 Dec | BASIS 37 | 8 calls, 3 inputs | record 142: K2's end in the scope of 16 Nov 19:24 (row 532); the circle's working mix named (row 533) |
-| 9 Dec | BASIS 38 | **7 calls, 3 inputs** | record 143: call 22 (a run's number is its links' product, from "a crossing keeps the knock") and call 19 ("held", read of realized records: a ring whose outputs keep their records at rest settles held, and the clock keeps none) leave; "walking back is a map of the calculus that changes something" comes in; J3 restated: some link carries ways both of whose sides survive, in unequal amounts |
+| 9 Dec | BASIS 38 | 7 calls, 3 inputs | record 143: call 22 (a run's number is its links' product, from "a crossing keeps the knock") and call 19 ("held", read of realized records: a ring whose outputs keep their records at rest settles held, and the clock keeps none) leave; "walking back is a map of the calculus that changes something" comes in; J3 restated: some link carries ways both of whose sides survive, in unequal amounts |
+| 9 Dec | BASIS 39 | 6 calls, 3 inputs | record 145: a hold is the occupant's moments of re-entry superposed, so 16 Nov 19:24 leaves; K2's end is row 559 |
+| 9 Dec | BASIS 40 | 12 calls, 6 inputs and the calculus | records 146 and 147: the basement unbundled, each sentence counted. Record 122 part 2 is used by no end and is parked |
+| 9 Dec | BASIS 41 | 17 inputs and the calculus | record 148: one list. 19 Nov 09:43 leaves by row 560 |
+| 9 Dec | BASIS 42 | 16 inputs and the calculus | row 561: call 26 follows from call 8 and record 107. It stays in FOUNDATION_INPUTS, parked |
+| 9 Dec | BASIS 43 | 16 inputs and the calculus | record 149: the ends at one tally and K3 in the installed sentence's own scope (row 562). Nothing leaves |
+| 9 Dec | BASIS 44 | **17 inputs and the calculus** | 19 Nov 09:43 comes back: the Auditor did not second row 560's use in the count (Auditor 029). Row 560 stands as a theorem |
 
 An item that leaves is not withdrawn. It stays of record as the author's ruling; it is only no longer *behind the ends*.
 
 ## Worlds and need (row 530)
 
-Every end with hypotheses has a world meeting them all: the ends at one tally and at a place, the grid on the places reached, the field, and the circle. At the ends at one tally and at a place, both premises are needed, the sentence and B01. At the grid, the sentence at runs is needed: without it, a world whose places also carry a run's length counted in threes meets every other premise, and its places reached are not the grid. Not yet typed in their any-rings forms: the need of B01 and ruling A at the grid, of the held premise at the field, and of the circle's premises.
+Shown for the ends as they stood at BASIS 35. Every end with hypotheses has a world meeting them all: the ends at one tally and at a place, the grid on the places reached, the field, and the circle. At the ends at one tally and at a place, both premises are needed, the sentence and B01. At the grid, the sentence at runs is needed: without it, a world whose places also carry a run's length counted in threes meets every other premise, and its places reached are not the grid. Not yet typed in their any-rings forms: the need of B01 and ruling A at the grid, of the held premise at the field, and of the circle's premises.
 
 ## The rule for counting
 
-A ruling named in a note of a file under the ends is counted when it gives the meaning of a definition the ends use, or when it grounds a premise an end leaves open. It is not counted when the premise it grounded is supplied by a theorem under the same end (record 125). `FILES.txt` in this folder lists the 228 files under the ends. That list is the set searched.
+A ruling named in a note of a file under the ends is counted when it gives the meaning of a definition the ends use, or when it grounds a premise an end leaves open. It is not counted when the premise it grounded is supplied by a theorem under the same end (record 125). `FILES.txt` in this folder lists the 232 files under the ends. That list is the set searched.
 
 ## The ends
 
-All seven are imported by this board's `Board.lean`: row 528 (one tally, the members' sum, K3 and the field, for any number of held rings), row 529 (the grid on the places reached), row 532 (K2) and row 550 (the circle). With them: rows 538 and 540, three ends on the original occupant; row 541, the circle on loops and a change of frame; row 542, a family is its members superposed. The earlier forms of the ends stay on [the K3 chain](../K3Chain).
+At BASIS 44 the seven ends of record are:
+- row 562, statements 1 and 2: one tally and K3's end at a place;
+- row 528, statement 2: the members' sum;
+- row 561, statement 2: the field;
+- row 529: the grid on the places reached;
+- row 559, statement 7: K2;
+- row 550: the circle.
 
-**What this page does not claim:** that any of the 7 follows from the six inputs, or that the count cannot change. Call 7 stays explicit; on the original occupant, the open item is D-OM on the family map. Whether naming the circle's quantity a "turn" counts (call 29) is the author's to rule; if not, the count is 6.
+All are imported by this board's `Board.lean`. With them are:
+- the earlier forms in row 528 and row 532;
+- row 530, worlds and need;
+- rows 538 and 540, three ends on the original occupant;
+- row 541, the circle on loops and a change of frame;
+- row 542, a family is its members superposed.
+
+Older forms of the ends stay on [the K3 chain](../K3Chain).
+
+**What this page does not claim:** that any of the 12 calls, readings and records follows from the six inputs, or that the count cannot change. Call 7 stays. On the original occupant the record premise is exactly D-OM on the family map (rows 538, 540); where it has been tested since is in the builder's ledger. Whether naming the circle's quantity a "turn" counts (call 29) is the author's to rule; if not, the count is 16 inputs and the calculus.
 
 ## Axiom audit
 
 ```
-modules: 228; theorems audited: 1726
+modules: 232; theorems audited: 1745
 7 on [Classical.choice, Quot.sound]
-1059 on [Classical.choice, Quot.sound, propext]
-22 on [Quot.sound]
-148 on [Quot.sound, propext]
-190 on [propext]
+1068 on [Classical.choice, Quot.sound, propext]
+24 on [Quot.sound]
+149 on [Quot.sound, propext]
+193 on [propext]
 16 on [Classical.choice]
-284 on []
+288 on []
 outside the standard three: 0 []
 ```
 
@@ -123,6 +148,9 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 - `Theorems.Thm_APFOccupant_K3s_end_at_a_place_and_the_grids_end_on_the_original_occupant_their_B01_premise_proved_their_record_premise_D_OM_on_families_and_on_runs`
 - `Theorems.Thm_APFOccupant_a_family_is_its_members_superposed_one_number_per_ring_what_its_number_fixes_agrees_on_one_tally_and_the_two_families_superposed_are_one_state_mixed_two`
 - `Theorems.Thm_APFOccupant_against_gauge_and_quantum_form_a_loops_number_is_unchanged_by_a_change_of_frame_the_circle_holds_on_loops_and_tallies_read_ring_by_ring_miss_what_rings_share`
+- `Theorems.Thm_APFOccupant_the_ends_at_one_tally_and_at_K3_in_the_installed_sentences_own_scope_families_that_keep_no_record_of_their_members`
+- `Theorems.Thm_APFOccupant_every_ring_at_a_place_is_held_follows_from_a_context_is_held_rings_and_a_place_is_the_family_of_contexts_at_a_point_the_fields_end_without_call_26`
+- `Theorems.Thm_APFPaper5_K2_under_record_145_a_hold_is_the_knocks_moments_superposed_left_as_it_is_by_its_step_each_mark_beside_its_reverse_so_it_keeps_no_record_and_19_24_follows`
 
 ## What this board does not claim
 

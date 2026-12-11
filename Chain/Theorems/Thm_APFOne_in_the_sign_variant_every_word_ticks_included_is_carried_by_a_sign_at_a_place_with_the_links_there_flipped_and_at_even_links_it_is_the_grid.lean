@@ -145,10 +145,10 @@ theorem the_first_ways_signed_tick_carries_its_sign (k : Fin 3) (p : V3) (L : Li
   funext a q
   have e1 : (fun p' => (APFPaper6.TwoWaysGrid.swapJ (signField true p Ψ p' q)).1) =
       sgnAt p (fun p' => (APFPaper6.TwoWaysGrid.swapJ (Ψ p' q)).1) := by
-    funext p'; by_cases h : p' = p <;> simp [signField, sgnAt, h] <;> rfl
+    funext p'; by_cases h : p' = p <;> simp [signField, sgnAt, h]; rfl
   have e2 : (fun p' => (APFPaper6.TwoWaysGrid.swapJ (signField true p Ψ p' q)).2) =
       sgnAt p (fun p' => (APFPaper6.TwoWaysGrid.swapJ (Ψ p' q)).2) := by
-    funext p'; by_cases h : p' = p <;> simp [signField, sgnAt, h] <;> rfl
+    funext p'; by_cases h : p' = p <;> simp [signField, sgnAt, h]; rfl
   simp only [tickFirstS, flipAround]
   rw [e1, e2, the_signed_rule_after_a_sign_at_a_place, the_signed_rule_after_a_sign_at_a_place]
   by_cases ha : a = p

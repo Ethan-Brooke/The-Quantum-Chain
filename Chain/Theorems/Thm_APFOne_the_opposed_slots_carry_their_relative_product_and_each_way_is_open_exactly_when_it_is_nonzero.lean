@@ -1,4 +1,25 @@
 /-
+APF Foundation Ledger — theorem node DRAFT (session EthanBrooke-01WrrBvu, the builder, 2026-12-08; not gated, not reviewed)
+name: APFOne_the_opposed_slots_carry_their_relative_product_and_each_way_is_open_exactly_when_it_is_nonzero
+title: The opposed slots carry their relative product, and each way is open exactly when it is nonzero
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: CONSULTED FIRST. The Seeker's native tree port, carried whole: MSG_seeker_074B (2026-12-08 17:14 Pacific),
+ package seeker_074B_native_tree_ports_2026-12-08.zip (sha256
+ 455a9f723af9819a1be16281c1e29edab3826372c44e147ec19ce766c2a4fc82), this file's code sha256
+ f990d4f2e2bc4d4f447e97a5915572d2402f22c74c6484d33bca840d1d0d741d; matched at Sib's seat: her tree carries the same
+ bytes, published at commit 7f6ce120 (Sib 271). The Seeker asks this seat to take the clean candidates into the
+ assembly with row numbers. The author to this seat, 2026-12-08 19:16 Pacific: "proceed". Row 509.
+status: CARRIED. Every declaration and proof below this header is the Seeker's own, byte for byte; only this header
+ is added. Proved as stated, about the supplied one world. Nothing is derived from the inputs.
+statement: in words. (positions, bothSlots) The opposed slots at the tie read the relative product.
+ (openIffRelative) Each way is open exactly when the relative product is not nought. (tickUnits, tickAdds, twoAxes,
+ againAt, recurrence, secondValues) The six cyclic ticks 1 2 0 1 2 0 on the second way add, and take the opposed
+ projection to ((-2 - 2i) u, -4i v), with the second values by recurrence.
+note: Beside the chain: no end imports it. No lane. No claim that the transfer is forced, that the carrier gap is
+ closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+-/
+/-
 Seeker · Native proof on the opposed joint. No Seeker imports or service hypotheses.
 -/
 import Definitions.Def_APFOne_TheRelativeProductOfTwoOpposedSlotsAndTheNextSixCyclicTicks

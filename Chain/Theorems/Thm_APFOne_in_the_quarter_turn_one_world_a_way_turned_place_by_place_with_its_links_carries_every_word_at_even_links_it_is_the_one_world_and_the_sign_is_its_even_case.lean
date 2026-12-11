@@ -393,13 +393,13 @@ theorem the_flipped_links_are_the_links_turned_by_two_at_the_place (p : V3) (L :
   by_cases hq : q = p
   · subst hq
     have h1 : ¬ APFPaper6.MarkGrid.ahead k q = q := APFSib.Links.ahead_ne k q
-    simp only [eq_self_iff_true, true_or, if_true, h1, if_false]
+    simp only [true_or, if_true, h1, if_false]
     generalize L k q = b
     cases b <;> decide
   · by_cases hb : q = APFPaper6.MarkGrid.behind k p
     · subst hb
       have h1 : APFPaper6.MarkGrid.ahead k (APFPaper6.MarkGrid.behind k p) = p := APFSib.Links.ahead_behind k p
-      simp only [hq, eq_self_iff_true, or_true, if_true, h1, if_false]
+      simp only [hq, or_true, if_true, h1, if_false]
       generalize L k (APFPaper6.MarkGrid.behind k p) = b
       cases b <;> decide
     · have h1 : ¬ APFPaper6.MarkGrid.ahead k q = p := fun h =>

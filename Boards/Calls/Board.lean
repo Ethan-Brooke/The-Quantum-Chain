@@ -1,10 +1,12 @@
 /-
 Board Calls: imports the end modules of this whiteboard. `lake build Boards.Calls.Board` builds exactly its chain.
-The seven ends of record at the builder's BASIS version 38 (9 December 2026, record 143): row 528 (one tally, the
-members' sum, K3's end at a place and the field, for contexts of any number of held rings), row 529 (the grid on the
-places the runs reach), row 532 (K2's end in the scope of 16 November 19:24) and row 550 (the circle under record 143:
-crossings as maps of the calculus and J3 as ruled). With them: row 530 (worlds and need); rows 538 and 540 (one tally,
-K3 and the grid on the original occupant); row 541 (gauge: loops and frames); row 542 (a family is a superposition).
+The seven ends of record at the builder's BASIS version 44 (9 December 2026): row 562 (one tally and K3's end at a
+place, in the installed sentence's own scope: families that keep no record of their members), row 528 (the members'
+sum), row 561 (the field, without call 26), row 529 (the grid on the places the runs reach), row 559 (K2's end under
+record 145) and row 550 (the circle under record 143: crossings as maps of the calculus and J3 as ruled). With them:
+the earlier forms in row 528 and row 532 (K2 in the scope of 16 November 19:24); row 530 (worlds and need); rows 538
+and 540 (one tally, K3 and the grid on the original occupant); row 541 (gauge: loops and frames); row 542 (a family is
+a superposition).
 See README.md in this folder for the files and their sha256.
 -/
 import Theorems.Thm_APFOccupant_the_ends_at_a_place_and_at_the_field_hold_for_contexts_of_any_number_of_held_rings_so_no_end_needs_two
@@ -16,3 +18,6 @@ import Theorems.Thm_APFOccupant_the_end_at_one_tally_on_the_original_occupant_it
 import Theorems.Thm_APFOccupant_K3s_end_at_a_place_and_the_grids_end_on_the_original_occupant_their_B01_premise_proved_their_record_premise_D_OM_on_families_and_on_runs
 import Theorems.Thm_APFOccupant_a_family_is_its_members_superposed_one_number_per_ring_what_its_number_fixes_agrees_on_one_tally_and_the_two_families_superposed_are_one_state_mixed_two
 import Theorems.Thm_APFOccupant_against_gauge_and_quantum_form_a_loops_number_is_unchanged_by_a_change_of_frame_the_circle_holds_on_loops_and_tallies_read_ring_by_ring_miss_what_rings_share
+import Theorems.Thm_APFPaper5_K2_under_record_145_a_hold_is_the_knocks_moments_superposed_left_as_it_is_by_its_step_each_mark_beside_its_reverse_so_it_keeps_no_record_and_19_24_follows
+import Theorems.Thm_APFOccupant_every_ring_at_a_place_is_held_follows_from_a_context_is_held_rings_and_a_place_is_the_family_of_contexts_at_a_point_the_fields_end_without_call_26
+import Theorems.Thm_APFOccupant_the_ends_at_one_tally_and_at_K3_in_the_installed_sentences_own_scope_families_that_keep_no_record_of_their_members

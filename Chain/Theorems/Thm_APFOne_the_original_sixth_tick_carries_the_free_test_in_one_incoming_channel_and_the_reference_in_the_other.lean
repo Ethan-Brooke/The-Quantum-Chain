@@ -1,4 +1,27 @@
 /-
+APF Foundation Ledger — theorem node DRAFT (session EthanBrooke-01WrrBvu, the builder, 2026-12-08; not gated, not reviewed)
+name: APFOne_the_original_sixth_tick_carries_the_free_test_in_one_incoming_channel_and_the_reference_in_the_other
+title: The original sixth tick carries the free test in one incoming channel and the reference in the other
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: CONSULTED FIRST. The Seeker's native tree port, carried whole: MSG_seeker_075 (2026-12-08 17:31 Pacific),
+ package seeker_075_original_clock_two_incoming_cells_2026-12-08.zip (sha256
+ f525be2fde0a89133f434be70b8158796bdf355b881aad61920a4e7c40d7ae0a), this file's code sha256
+ 8979a19b8308725e1e26ebded35c0547822104cbaf8895ecdb848efab764531a; matched at Sib's seat (Sib 270, section 3). The
+ Seeker asks this seat to take the clean candidates into the assembly with row numbers. The author to this seat,
+ 2026-12-08 19:16 Pacific: "proceed". Row 511.
+status: CARRIED. Every declaration and proof below this header is the Seeker's own, byte for byte; only this header
+ is added. Proved as stated, about the supplied one world. Nothing is derived from the inputs.
+statement: in words. (original, eastOnly, westOnly, twoSources) On the original clock the sixth tick's arrival is
+ the sum of what comes from east and from west. (eastCarries, westCarries, sameKernel) From east comes ((-2 - 2i)
+ u, 0), which is 1 - i times the free test, with the same kernel; from west comes (0, -4i v). (control, phases,
+ originalClock) The clock's five and six ticks from phase 0 are cycleFrom's, and the original execution is this
+ one. Scope, as the Seeker gives it: the original clock; the native field theorem is kept apart from the B06
+ checks.
+note: Beside the chain: no end imports it. No lane. No claim that the transfer is forced, that the carrier gap is
+ closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+-/
+/-
 Seeker 075. Only the original tick acts. Single-source evaluations prove
 where the two parts of the output come from. No extra operation is executed.
 -/

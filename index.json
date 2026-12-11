@@ -4,9 +4,9 @@
  "lean": "v4.33.1",
  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
  "counts": {
-  "modules": 871,
-  "theorems": 8743,
-  "definitions": 2850,
+  "modules": 875,
+  "theorems": 8756,
+  "definitions": 2857,
   "theorems_outside_the_standard_three": 0
  },
  "modules": [
@@ -3577,6 +3577,27 @@
    "definitions": [
     "APFPaper5.K2.KeptRecordOnAStretch.KeepsRecordOn",
     "APFPaper5.K2.KeptRecordOnAStretch.StaysDrawnOn"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFPaper5_K2_UnderRecord145AHoldIsTheKnocksMomentsSuperposedOnAPlacesTwoOutputsTheClocksTwoMomentsTheirCarryAndNumber",
+   "path": "Chain/Definitions/Def_APFPaper5_K2_UnderRecord145AHoldIsTheKnocksMomentsSuperposedOnAPlacesTwoOutputsTheClocksTwoMomentsTheirCarryAndNumber.lean",
+   "sha256": "9ec6e8c80119019bbc5b4d0a15a42df53efcd787742caa5290a29baf47b601dc",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Under record 145, a hold is the knock's moments superposed on a place's two outputs; the clock's two moments, added and opposed; a drawing carried by a step; and a drawing's number",
+   "status": "A RULING TYPED. Record 145, read as above.",
+   "theorems": [],
+   "definitions": [
+    "APFPaper5.K2.Record145.IsHold",
+    "APFPaper5.K2.Record145.carry",
+    "APFPaper5.K2.Record145.moments",
+    "APFPaper5.K2.Record145.numOf",
+    "APFPaper5.K2.Record145.opposedRest",
+    "APFPaper5.K2.Record145.restMoments",
+    "APFPaper5.K2.Record145.rev"
    ]
   },
   {
@@ -19614,6 +19635,36 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFOccupant_every_ring_at_a_place_is_held_follows_from_a_context_is_held_rings_and_a_place_is_the_family_of_contexts_at_a_point_the_fields_end_without_call_26",
+   "path": "Chain/Theorems/Thm_APFOccupant_every_ring_at_a_place_is_held_follows_from_a_context_is_held_rings_and_a_place_is_the_family_of_contexts_at_a_point_the_fields_end_without_call_26.lean",
+   "sha256": "728745b8ddfd0af3793188f35a1051b985920c45684a8ad03f44667fa67d1823",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "Every ring at a place is held follows from \"a context is held rings\" and \"a place is the family of contexts at a point\"; the field's end without call 26",
+   "status": "PROVED.",
+   "theorems": [
+    {
+     "name": "APFOccupant.AnyRings.every_ring_at_a_place_is_held_from_call_8_and_record_107",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.AnyRings.the_fields_end_under_call_8_and_record_107",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFOccupant_every_tally_on_one_ring_has_one_reduced_tally_with_no_way_beside_its_reverse_and_the_same_number_and_a_held_family_that_holds_it",
    "path": "Chain/Theorems/Thm_APFOccupant_every_tally_on_one_ring_has_one_reduced_tally_with_no_way_beside_its_reverse_and_the_same_number_and_a_held_family_that_holds_it.lean",
    "sha256": "4b39555e8731729c51a476a1d0e6d16563ee7ef77710b7ae07533e366f3fda20",
@@ -20056,6 +20107,44 @@
     },
     {
      "name": "APFOccupant.AnyRings.with_two_rings_it_is_the_chains_number",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_the_ends_at_one_tally_and_at_K3_in_the_installed_sentences_own_scope_families_that_keep_no_record_of_their_members",
+   "path": "Chain/Theorems/Thm_APFOccupant_the_ends_at_one_tally_and_at_K3_in_the_installed_sentences_own_scope_families_that_keep_no_record_of_their_members.lean",
+   "sha256": "9e6152bc91060ce8988acc4509ac6de2fbce37c66a7c3ca04ed378655e586372",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The ends at one tally and at K3, in the installed sentence's own scope: families that keep no record of their members",
+   "status": "PROVED, on the named hypotheses of each statement.",
+   "theorems": [
+    {
+     "name": "APFOccupant.AnyRings.families_of_one_tally_are_one_in_the_sentences_scope",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.AnyRings.k3s_end_at_a_place_in_the_sentences_scope",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.AnyRings.with_every_family_in_scope_these_are_the_ends_as_before",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -29187,7 +29276,7 @@
   {
    "module": "Theorems.Thm_APFOne_in_the_quarter_turn_one_world_a_way_turned_place_by_place_with_its_links_carries_every_word_at_even_links_it_is_the_one_world_and_the_sign_is_its_even_case",
    "path": "Chain/Theorems/Thm_APFOne_in_the_quarter_turn_one_world_a_way_turned_place_by_place_with_its_links_carries_every_word_at_even_links_it_is_the_one_world_and_the_sign_is_its_even_case.lean",
-   "sha256": "daf14c55395a3d76b95b9f31314e25c0bf284ecf6eedaa9e34d978e04b0bd153",
+   "sha256": "fc993aa241b7cc495d4c876c582cbf37dd708e92176056ab8b181d0fe11c20b2",
    "boards": [
     "K1K2",
     "K3Chain",
@@ -29942,7 +30031,7 @@
   {
    "module": "Theorems.Thm_APFOne_in_the_sign_variant_every_word_ticks_included_is_carried_by_a_sign_at_a_place_with_the_links_there_flipped_and_at_even_links_it_is_the_grid",
    "path": "Chain/Theorems/Thm_APFOne_in_the_sign_variant_every_word_ticks_included_is_carried_by_a_sign_at_a_place_with_the_links_there_flipped_and_at_even_links_it_is_the_grid.lean",
-   "sha256": "68664a3c1133223274f7b910105ba8ae9d8ff8b9878e333581c20e9880a61ab7",
+   "sha256": "c81e536b18ede229f22e0f056ae5c0b63476b6aa5dfb9620cc8476be5b6aa4ea",
    "boards": [
     "K1K2",
     "K3Chain",
@@ -52863,6 +52952,79 @@
     {
      "name": "APFPaper5.K2.UnderRecord124.record_124_as_typed_reads_both_ways",
      "axioms": []
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFPaper5_K2_under_record_145_a_hold_is_the_knocks_moments_superposed_left_as_it_is_by_its_step_each_mark_beside_its_reverse_so_it_keeps_no_record_and_19_24_follows",
+   "path": "Chain/Theorems/Thm_APFPaper5_K2_under_record_145_a_hold_is_the_knocks_moments_superposed_left_as_it_is_by_its_step_each_mark_beside_its_reverse_so_it_keeps_no_record_and_19_24_follows.lean",
+   "sha256": "6d84838eb583900c21b0e63f9505eaa2241006e425adeb8f874216a56b4d543c",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "Under record 145, a hold is the knock's moments superposed: it is left as it is by its step, each of its marks stands beside its reverse, it reads nothing, and so it keeps no record (16 November 19:24 follows); the K2 end under record 145",
+   "status": "PROVED, on the named hypotheses of each statement.",
+   "theorems": [
+    {
+     "name": "APFOriented.once.congr_simp",
+     "axioms": [
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "APFPaper5.K2.Record145.a_hold_is_left_as_it_is_by_its_step",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFPaper5.K2.Record145.a_hold_keeps_no_record",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFPaper5.K2.Record145.a_hold_reads_nothing",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFPaper5.K2.Record145.every_mark_of_a_hold_stands_beside_its_reverse",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFPaper5.K2.Record145.the_k2_end_under_record_145",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFPaper5.K2.Record145.the_knock_comes_back_in_four_and_three_undo_one",
+     "axioms": [
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "APFPaper5.K2.Record145.the_opposed_moments_tick",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
     }
    ],
    "definitions": []
