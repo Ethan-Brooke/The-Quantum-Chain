@@ -1,0 +1,33 @@
+# APF Foundation Ledger: the master tree
+
+This folder is the master tree of record of the APF Foundation Ledger. Nothing else lives here.
+
+| Path | What |
+|---|---|
+| `Definitions/`, `Theorems/` | the tree: one file per module, as `Def_APF<Prefix>_<Title>.lean` and `Thm_APF<Prefix>_<sentence>.lean` |
+| `Index/`, `Reference/` | the sort of the tree into its standings, and one reference countermodel |
+| `Old/`, `*/Old/` | the pre-edit copies kept before any overwrite (Lean only) |
+| `INVENTORY.tsv` | every module: source sha256, whether the build copy matches, and the object sha256 |
+| `ROWS.tsv` | the row index: row, module, hashes, standing, who carried it, the author's word, the Auditor's check, and the receipt |
+
+**Pins.** Lean 4.33.1. Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The header `inputs_revision` is `2026-11-28.1`, the gate policy's pinned revision. The commit id of this repository is the pin for new work.
+
+## The landing rule
+Adopted by the author on 2026-12-10 at 15:59: "yes".
+
+A row enters this tree only when all of these hold, in order:
+1. `intake_check.py` is OK, and `intake_build.sh` builds every file with an empty log.
+2. The full gate hygiene script passes on the exact files.
+3. The content is checked:
+   - for carried work, statements and proof terms are compared with the source;
+   - for new work, the axiom prints.
+4. The Auditor has checked the exact bytes, or the author has waived that, and the waiver is recorded in the row.
+5. The author's word names the rows.
+6. One carry script does the write, then one commit, then the push.
+7. No file is written in the same pass that stages it.
+
+**Row numbers are given at landing.** Deprecate, never delete. Copy to `Old/` before any overwrite.
+
+**Where everything else went.** The pages, audits, intakes and working folders that used to sit in this folder are in `../ARCHIVE/`, unchanged, with a manifest. Rows 1 to 576 are being re-checked one by one into `ROWS.tsv`. Until then, the ledger pages hold them.
+
+No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.

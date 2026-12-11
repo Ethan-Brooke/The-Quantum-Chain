@@ -1,0 +1,174 @@
+/-
+APF Foundation Ledger — theorem node DRAFT (session EthanBrooke-01WrrBvu, 2026-11-20; not gated, not reviewed)
+name: APFB07_on_what_is_kept_what_a_protocol_that_draws_exactly_a_family_keeps_is_the_one_cheapest_configuration
+title: With a configuration what is kept: if every record kept is the record of something drawn, then a protocol that draws exactly a family keeps nothing that any protocol serving the family does not keep; so what it keeps is the one cheapest admissible configuration for that family, at any positive price per record
+inputs_revision: 2026-11-18.3
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: CONSULTED FIRST. The author's word of 2026-11-20 10:42 HST, "Yes", to this seat's question "Is
+ a configuration what is kept?" (this seat's record
+ RULING_a_configuration_is_what_is_kept_2026-11-20). The pull-back seat's
+ Def_APFB07a_ProtocolBinding (Serves, protocolBill, protocolAdmissible), in this tree with its bytes
+ unchanged, imported; its Lean re-read in this pass. Def_APFPaper1_DrawingIsKeeping
+ (EveryRecordIsDrawn), Def_APFPaper1_DrawsExactly (DrawsExactly), Def_APFPaper5_K1_SourcePartyScore
+ (SourceServes, sourceNeeds), Def_APF_B07a_DeclaredInput and Def_APF_B07b_DeclaredInput: the Lean of
+ each, and the notes in the last two, re-read in this pass. This seat's Thm_APFB07_the_cheapest_way_to_hold_a_family_is_unique_as_records_and_not_as_a_protocol
+ (pass 101), whose four named conditions this file replaces by two.
+status: PROVED, general, from two NAMED CONDITIONS on supplied data and one at the interface: every
+ record a protocol keeps is the record of something it draws (the typing of the reduced B06's sixth
+ sentence); the price per record is positive; and at the interface some protocol whose bill
+ the capacity allows draws exactly the family. No declared input is consumed. That each distinction has one
+ record (the typing of the fifth sentence) is not used.
+consumes_inputs: none in a declared form.
+statement:
+ - (a_protocol_that_draws_exactly_a_family_keeps_nothing_a_server_of_it_does_not)
+ - (two_protocols_that_draw_exactly_the_same_family_keep_the_same_records)
+ - (on_what_is_kept_what_a_protocol_that_draws_exactly_a_family_keeps_is_the_one_minimum) at one
+   interface.
+ - (on_what_is_kept_the_minimum_is_unique_where_each_family_is_drawn_exactly_at_a_bill_the_capacity_allows)
+   B07b's declared form, with no guard.
+ - (on_what_is_kept_what_is_kept_to_draw_exactly_each_family_is_selected) B07a's declared form.
+ The cost of a configuration is the price for each record in it.
+not claimed: that this binding is the source's beyond the author's word above; that the rivals in
+ the source's minimum are the ways of meeting one task (Paper 0's account, not ruled); that the two
+ conditions hold of the source. No lane. No claim that the transfer is forced, that the carrier gap
+ is closed or narrowed, or that Born is derived.
+axioms: none outside propext, Classical.choice, Quot.sound.
+-/
+import Definitions.Def_APFB07a_ProtocolBinding
+import Definitions.Def_APFPaper1_DrawsExactly
+import Mathlib.Data.Finset.Card
+import Mathlib.Data.NNReal.Basic
+
+set_option autoImplicit false
+open APFPaper5.K1 APFPaper1.Source
+
+namespace APFB07a
+
+section
+
+variable {P D R Record ι : Type*}
+variable (wholeResource : P → R) (calibration : R → NNReal)
+variable (sufficient : P → Set Record → D → Prop) (usesToRealize : P → D → Set Record → Prop)
+variable (tested : D → Prop) (keptP : P → Finset Record) (eps : ℝ) (C : ℝ) (famOf : ι → Finset D)
+
+/-- If every record kept is the record of something drawn, a protocol that draws exactly a family
+keeps nothing that a protocol serving the family does not keep. -/
+theorem a_protocol_that_draws_exactly_a_family_keeps_nothing_a_server_of_it_does_not
+    (hdrawn : EveryRecordIsDrawn (fun p : P => (↑(keptP p) : Set Record)) sufficient
+      usesToRealize tested)
+    (q : P) (S : Finset D)
+    (hq : DrawsExactly (fun p : P => (↑(keptP p) : Set Record)) sufficient usesToRealize tested
+      q S)
+    (p : P)
+    (hp : Serves (fun p : P => (↑(keptP p) : Set Record)) sufficient usesToRealize S p) :
+    keptP q ⊆ keptP p := by
+  intro r hr
+  obtain ⟨T, _, hTt, hqT, hrT⟩ := hdrawn q r (Finset.mem_coe.mpr hr)
+  have hpT : SourceServes (fun p : P => (↑(keptP p) : Set Record)) sufficient usesToRealize p T :=
+    fun d hd => hp d (hq.2 d (hTt d hd) (hqT d hd))
+  exact Finset.mem_coe.mp (hrT p hpT)
+
+/-- So two protocols that draw exactly the same family keep the same records. -/
+theorem two_protocols_that_draw_exactly_the_same_family_keep_the_same_records
+    (hdrawn : EveryRecordIsDrawn (fun p : P => (↑(keptP p) : Set Record)) sufficient
+      usesToRealize tested)
+    (q q' : P) (S : Finset D)
+    (hq : DrawsExactly (fun p : P => (↑(keptP p) : Set Record)) sufficient usesToRealize tested
+      q S)
+    (hq' : DrawsExactly (fun p : P => (↑(keptP p) : Set Record)) sufficient usesToRealize tested
+      q' S) :
+    keptP q = keptP q' :=
+  Finset.Subset.antisymm
+    (a_protocol_that_draws_exactly_a_family_keeps_nothing_a_server_of_it_does_not sufficient
+      usesToRealize tested keptP hdrawn q S hq q' hq'.1)
+    (a_protocol_that_draws_exactly_a_family_keeps_nothing_a_server_of_it_does_not sufficient
+      usesToRealize tested keptP hdrawn q' S hq' q hq.1)
+
+/-- At one interface, with a configuration what is kept: what a protocol keeps that draws exactly
+the family, at a bill the capacity allows, is a minimum, and it is the only one. -/
+theorem on_what_is_kept_what_a_protocol_that_draws_exactly_a_family_keeps_is_the_one_minimum
+    (heps : 0 < eps)
+    (hdrawn : EveryRecordIsDrawn (fun p : P => (↑(keptP p) : Set Record)) sufficient
+      usesToRealize tested)
+    (S : Finset D) (q : P)
+    (hq : DrawsExactly (fun p : P => (↑(keptP p) : Set Record)) sufficient usesToRealize tested
+      q S)
+    (hqC : protocolBill wholeResource calibration q ≤ C) :
+    APFB07b.IsMinimum
+        (fun K : Finset Record => ∃ p : P, keptP p = K ∧
+          protocolAdmissible wholeResource calibration (fun p : P => (↑(keptP p) : Set Record))
+            sufficient usesToRealize C S p)
+        (fun K : Finset Record => eps * ((K.card : ℕ) : ℝ)) (keptP q) ∧
+      ∀ H : Finset Record,
+        APFB07b.IsMinimum
+          (fun K : Finset Record => ∃ p : P, keptP p = K ∧
+            protocolAdmissible wholeResource calibration (fun p : P => (↑(keptP p) : Set Record))
+              sufficient usesToRealize C S p)
+          (fun K : Finset Record => eps * ((K.card : ℕ) : ℝ)) H → H = keptP q := by
+  have hadm : ∃ p : P, keptP p = keptP q ∧
+      protocolAdmissible wholeResource calibration (fun p : P => (↑(keptP p) : Set Record))
+        sufficient usesToRealize C S p := ⟨q, rfl, hq.1, hqC⟩
+  refine ⟨⟨hadm, ?_⟩, ?_⟩
+  · rintro H ⟨p, rfl, hp, _⟩
+    have hsub := a_protocol_that_draws_exactly_a_family_keeps_nothing_a_server_of_it_does_not
+      sufficient usesToRealize tested keptP hdrawn q S hq p hp
+    exact mul_le_mul_of_nonneg_left (Nat.cast_le.mpr (Finset.card_le_card hsub)) heps.le
+  · rintro H ⟨⟨p, rfl, hp, _⟩, hmin⟩
+    have hsub := a_protocol_that_draws_exactly_a_family_keeps_nothing_a_server_of_it_does_not
+      sufficient usesToRealize tested keptP hdrawn q S hq p hp
+    have hle : eps * (((keptP p).card : ℕ) : ℝ) ≤ eps * (((keptP q).card : ℕ) : ℝ) :=
+      hmin (keptP q) hadm
+    have hcard : (keptP p).card ≤ (keptP q).card :=
+      Nat.cast_le.mp (le_of_mul_le_mul_left hle heps)
+    exact (Finset.eq_of_subset_of_card_le hsub hcard).symm
+
+/-- B07b's declared form, with no guard, with a configuration what is kept, where each family is
+drawn exactly by some protocol whose bill the capacity allows. -/
+theorem on_what_is_kept_the_minimum_is_unique_where_each_family_is_drawn_exactly_at_a_bill_the_capacity_allows
+    (heps : 0 < eps)
+    (hdrawn : EveryRecordIsDrawn (fun p : P => (↑(keptP p) : Set Record)) sufficient
+      usesToRealize tested)
+    (havail : ∀ i : ι, ∃ q : P,
+      DrawsExactly (fun p : P => (↑(keptP p) : Set Record)) sufficient usesToRealize tested q
+        (famOf i) ∧ protocolBill wholeResource calibration q ≤ C) :
+    APFB07b.BWUniqueMinimum (Interface := ι) (Configuration := fun _ => Finset Record)
+      (fun i K => ∃ p : P, keptP p = K ∧
+        protocolAdmissible wholeResource calibration (fun p : P => (↑(keptP p) : Set Record))
+          sufficient usesToRealize C (famOf i) p)
+      (fun _ K => eps * ((K.card : ℕ) : ℝ)) := by
+  intro i
+  obtain ⟨q, hq, hqC⟩ := havail i
+  exact ⟨keptP q,
+    on_what_is_kept_what_a_protocol_that_draws_exactly_a_family_keeps_is_the_one_minimum
+      wholeResource calibration sufficient usesToRealize tested keptP eps C heps hdrawn (famOf i)
+      q hq hqC⟩
+
+/-- B07a's declared form at the same binding: at each interface, what is kept to draw exactly the
+family is selected. -/
+theorem on_what_is_kept_what_is_kept_to_draw_exactly_each_family_is_selected
+    (heps : 0 < eps)
+    (hdrawn : EveryRecordIsDrawn (fun p : P => (↑(keptP p) : Set Record)) sufficient
+      usesToRealize tested)
+    (havail : ∀ i : ι, ∃ q : P,
+      DrawsExactly (fun p : P => (↑(keptP p) : Set Record)) sufficient usesToRealize tested q
+        (famOf i) ∧ protocolBill wholeResource calibration q ≤ C) :
+    ∃ realized : ι → Finset Record,
+      (∀ i : ι, ∃ q : P,
+        DrawsExactly (fun p : P => (↑(keptP p) : Set Record)) sufficient usesToRealize tested q
+          (famOf i) ∧ keptP q = realized i) ∧
+      A2Selection (Interface := ι) (Configuration := fun _ => Finset Record)
+        (fun i K => ∃ p : P, keptP p = K ∧
+          protocolAdmissible wholeResource calibration (fun p : P => (↑(keptP p) : Set Record))
+            sufficient usesToRealize C (famOf i) p)
+        (fun _ K => eps * ((K.card : ℕ) : ℝ)) realized := by
+  refine ⟨fun i => keptP (Classical.choose (havail i)),
+    fun i => ⟨Classical.choose (havail i), (Classical.choose_spec (havail i)).1, rfl⟩,
+    fun i => ?_⟩
+  exact (on_what_is_kept_what_a_protocol_that_draws_exactly_a_family_keeps_is_the_one_minimum
+    wholeResource calibration sufficient usesToRealize tested keptP eps C heps hdrawn (famOf i)
+    (Classical.choose (havail i)) (Classical.choose_spec (havail i)).1
+    (Classical.choose_spec (havail i)).2).1
+
+end
+
+end APFB07a
