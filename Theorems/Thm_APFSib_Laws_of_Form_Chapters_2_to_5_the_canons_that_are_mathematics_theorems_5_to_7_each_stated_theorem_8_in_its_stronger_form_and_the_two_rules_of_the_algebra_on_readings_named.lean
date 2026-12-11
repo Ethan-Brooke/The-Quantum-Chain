@@ -53,8 +53,10 @@ note: What is not typed, and why. The first canon (a sign is used only as allowe
  reference and awareness. The namings of Chapter 2 and the initials of Chapters 3 and 5 are the archive's
  definitions and their constructors, and are not statements. Rule 2 is typed for a variable of literal form,
  as the text uses it; the wider licence the rule's wording grants, a variable expression not of literal
- form, is not typed. The sentence after the fourth canon, that every arrangement will simplify and that
- every way of simplifying it ends in one simple expression, is statement 2.
+ form, is not typed. Statement 2 is existence and uniqueness of a reachable simple expression: every form simplifies to the
+ mark or the void, and to exactly one of them. It is not the sentence after the fourth canon read as
+ termination: that every way of simplifying an arrangement ends, and ends there, is not typed (Auditor 063;
+ header narrowed 2026-12-11, proofs unchanged).
  No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
  derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
