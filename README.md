@@ -138,4 +138,4 @@ These are left out: the authors' scratch files, folders marked deprecated, one-o
 
 ## Citing
 
-Cite the concept DOI, [10.5281/zenodo.25022021](https://doi.org/10.5281/zenodo.25022021), which always resolves to the latest release. Release v1.0 (BASIS 35, 9 December 2026) is [10.5281/zenodo.25022022](https://doi.org/10.5281/zenodo.25022022). Release V1.1 (BASIS 38, 9 December 2026) is [10.5281/zenodo.25027938](https://doi.org/10.5281/zenodo.25027938).
+Cite the concept DOI, [10.5281/zenodo.25022021](https://doi.org/10.5281/zenodo.25022021), which always resolves to the latest release. Release v1.0 (BASIS 35, 9 December 2026) is [10.5281/zenodo.25022022](https://doi.org/10.5281/zenodo.25022022). Release V1.1 (BASIS 38, 9 December 2026) is [10.5281/zenodo.25027938](https://doi.org/10.5281/zenodo.25027938). Release V1.2 (BASIS 44, 10 December 2026) is [10.5281/zenodo.25077561](https://doi.org/10.5281/zenodo.25077561).

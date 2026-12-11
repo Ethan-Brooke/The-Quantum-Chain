@@ -2,7 +2,7 @@
 
 Every proof in this repository is complete, but the chain's **ends** rest on premises. Some are inputs. The rest are the author's rulings and readings, each recorded with its time and its words. This page lists the ones that stand behind the chain's seven ends now, grouped by what they are about, and records which have left. An item leaves when a theorem under the same end supplies it, when it is a repeat of another item, or when no file under the ends uses it.
 
-> **Status.** At the builder's BASIS version 44 (9 December 2026), **17 inputs and the calculus** stand behind the seven ends, read as one list (record 148). Five are sentences of FOUNDATION_INPUTS (revision 2026-12-09.1); the other 12 are the author's calls, readings and records. The calculus, Laws of Form, is shown and not counted. One condition is open: record 108, whether the world closes on itself, at the grid's end. None of the 12 is derived from the six inputs. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved and the record premise exactly D-OM (rows 538, 540).
+> **Status.** At the builder's BASIS version 44 (9 December 2026), **17 inputs and the calculus** stand behind the seven ends, read as one list (record 148). Five are sentences of FOUNDATION_INPUTS (revision 2026-12-09.1); the other 12 are the author's calls, readings and records. The calculus, Laws of Form, is shown and not counted. One condition is open: record 108, whether the world closes on itself, at the grid's end. None of the 12 is derived from the six inputs, which are FOUNDATION_INPUTS' six commitments: B01, B02, B04, B06, B07a and B07b. Two of the six, B01 and B06, are on the list; the other three sentences on it are the basement's. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved and the record premise exactly D-OM (rows 538, 540).
 
 ## The chain on this page
 
@@ -43,11 +43,11 @@ flowchart TD
     class OPEN108 open;
     subgraph KEY["Key"]
         direction LR
-        k1["Proved in Lean"]:::proved
+        k1["Proved in Lean<br/>(none on this page)"]:::proved
         k2["Proved on the author's rulings"]:::onrulings
         k3["Rulings, readings, inputs taken as given"]:::rulings
         k4["Not yet typed"]:::open
-        k6["The six inputs"]:::inputs
+        k6["The inputs: FOUNDATION_INPUTS"]:::inputs
     end
     KEY ~~~ G1
 ```
@@ -58,11 +58,11 @@ The ends at one tally and at K3 (row 562) are asked only of families that keep n
 
 | | Colour | Meaning |
 |---|---|---|
-| 🟩 | green | **Proved in Lean**, as stated, with nothing left open. Each box says its scope: any fragment of the world, or the one tube-form world. Any hypotheses it takes are named in the statement. |
+| 🟩 | green | **Proved in Lean**, as stated, with nothing left open. Each box says its scope: any fragment of the world, or the one tube-form world. Any hypotheses it takes are named in the statement. No box on this page is green. |
 | 🟦 | blue | **Proved in Lean, standing on the author's rulings**: the proof is complete, but what it shows holds because of rulings and readings the count behind the ends lists. |
 | 🟨 | yellow | **The author's rulings, readings and inputs**, taken as given. These are what the chain stands on. |
 | 🟥 | red | **Not yet done**: not typed in Lean for an arbitrary fragment, or not derived. |
-| 🟪 | purple | **The six inputs** (FOUNDATION_INPUTS). Nothing in the chain is derived from them yet. |
+| 🟪 | purple | **The inputs** (FOUNDATION_INPUTS): its six commitments, B01, B02, B04, B06, B07a and B07b, and its basement. Nothing in the chain is derived from the six yet. |
 
 The same colours mean the same thing on every page.
 
@@ -118,6 +118,8 @@ All are imported by this board's `Board.lean`. With them are:
 - row 542, a family is its members superposed.
 
 Older forms of the ends stay on [the K3 chain](../K3Chain).
+
+Records 159 and 161 give further forms of the family ends. Record 159 makes the two family ends conditional on 097's chosen domain. Record 161 enters a room-level end, scoped to the fixed memory sector of trial 091. Neither is on the tree yet, and neither changes the count: BASIS 44 stands.
 
 **What this page does not claim:** that any of the 12 calls, readings and records follows from the six inputs, or that the count cannot change. Call 7 stays. On the original occupant the record premise is exactly D-OM on the family map (rows 538, 540); where it has been tested since is in the builder's ledger. Whether naming the circle's quantity a "turn" counts (call 29) is the author's to rule; if not, the count is 16 inputs and the calculus.
 
