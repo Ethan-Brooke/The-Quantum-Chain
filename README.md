@@ -6,7 +6,7 @@ This folder is the master tree of record of the APF Foundation Ledger. Nothing e
 |---|---|
 | `Definitions/`, `Theorems/` | the tree: one file per module, as `Def_APF<Prefix>_<Title>.lean` and `Thm_APF<Prefix>_<sentence>.lean` |
 | `Index/`, `Reference/` | the sort of the tree into its standings, and one reference countermodel |
-| `Old/`, `*/Old/` | the pre-edit copies kept before any overwrite (Lean only) |
+| `Old/` | the pre-edit copies kept before any overwrite (Lean only). They are outside the build |
 | `INVENTORY.tsv` | every module: source sha256, whether the build copy matches, and the object sha256 |
 | `ROWS.tsv` | the row index: row, module, hashes, standing, who carried it, the author's word, the Auditor's check, and the receipt |
 | `MODULES.tsv` | every module: its family, its rows, and where the 2 December index sort placed it |
@@ -14,7 +14,7 @@ This folder is the master tree of record of the APF Foundation Ledger. Nothing e
 
 **Pins.** Lean 4.33.1. Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The header `inputs_revision` is `2026-11-28.1`, the gate policy's pinned revision. The commit id of this repository is the pin for new work.
 
-**Build.** `lake exe cache get` (Mathlib's prebuilt files), then `lake build`, or `lake build <Module>` for one module and what it imports. Toolchain in `lean-toolchain`; Mathlib pinned in `lakefile.toml` and `lake-manifest.json`. The object hashes in `INVENTORY.tsv` are from plain `lean -o` builds on the builder's box; objects built by Lake differ in bytes (Lake passes its own options), not in content.
+**Build.** `lake exe cache get` (Mathlib's prebuilt files), then `lake build`, or `lake build <Module>` for one module and what it imports. A full `lake build` of this branch completes with no error (4,331 jobs, 10 December 2026). Toolchain in `lean-toolchain`; Mathlib pinned in `lakefile.toml` and `lake-manifest.json`. The object hashes in `INVENTORY.tsv` are from plain `lean -o` builds on the builder's box; objects built by Lake differ in bytes (Lake passes its own options), not in content.
 
 ## The landing rule
 Adopted by the author on 2026-12-10 at 15:59: "yes".

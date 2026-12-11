@@ -13,8 +13,11 @@ Definitions.Def_APFB06_HeldRelation	APFB06	-	InputSideNotJoined
 Definitions.Def_APFB06_JointByTheTie	APFB06	-	InputSideNotJoined
 Definitions.Def_APFB06_JointByTheTieWorldsOfTwoPlacesAndOfThree	APFB06	-	InputSideNotJoined
 Definitions.Def_APFB06_LocalTurnsOnARingAndASquareOfReadingsOfAPair	APFB06	-	OnTheChain
+Definitions.Def_APFB06_OccupantScoreClauses	APFB06	-	(not in the 2 December sort)
 Definitions.Def_APFB06_PhysicalDomain	APFB06	-	OnTheChain
 Definitions.Def_APFB06_ProposedFormsOfB06sRecordSentencesAndTheBasementsLastSentenceAtRevision20261128AndAControlContextWhoseStepsCarryANumber	APFB06	330	(not in the 2 December sort)
+Definitions.Def_APFB06_RecordBill	APFB06	-	(not in the 2 December sort)
+Definitions.Def_APFB06_RecordServiceAndBill	APFB06	-	(not in the 2 December sort)
 Definitions.Def_APFB06_SentenceElevenReadNarrowOffTheHistory	APFB06	122	InputSideNotJoined
 Definitions.Def_APFB07Target_A2OverFamiliesThatSettleExactlyTheTargetAndBWAsTheCountermodelsNegationWithRegimeRsSelection	APFB07Target	121	InputSideNotJoined
 Definitions.Def_APFB07Target_PaperZerosToyInterfaceTwoBitsAndTheirParity	APFB07Target	121	ACheckOrALimit
