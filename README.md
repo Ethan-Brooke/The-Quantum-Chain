@@ -9,6 +9,8 @@ This folder is the master tree of record of the APF Foundation Ledger. Nothing e
 | `Old/`, `*/Old/` | the pre-edit copies kept before any overwrite (Lean only) |
 | `INVENTORY.tsv` | every module: source sha256, whether the build copy matches, and the object sha256 |
 | `ROWS.tsv` | the row index: row, module, hashes, standing, who carried it, the author's word, the Auditor's check, and the receipt |
+| `MODULES.tsv` | every module: its family, its rows, and where the 2 December index sort placed it |
+| `RECORDS.tsv` | the author's ruling records, in two numbering series: **N**, the November index (1 to 137, 2026-11-20), and **R**, the ruling-record pages from 2 December on (96 to 162). The two series reuse 96 to 137 for different rulings, so cite a record with its series (for example R 161). |
 
 **Pins.** Lean 4.33.1. Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The header `inputs_revision` is `2026-11-28.1`, the gate policy's pinned revision. The commit id of this repository is the pin for new work.
 
@@ -30,6 +32,6 @@ A row enters this tree only when all of these hold, in order:
 
 **Row numbers are given at landing.** Deprecate, never delete. Copy to `Old/` before any overwrite.
 
-**Where everything else went.** The pages, audits, intakes and working folders that used to sit in this folder are in `../ARCHIVE/`, unchanged, with a manifest. Rows 1 to 576 are being re-checked one by one into `ROWS.tsv`. Until then, the ledger pages hold them.
+**Where everything else went.** The pages, audits, intakes and working folders that used to sit in this folder are in `../ARCHIVE/`, unchanged, with a manifest. In `ROWS.tsv`, rows 1 to 576 come from a strict match of the ledgers' own row tables (429 rows); 147 are marked NOT YET MATCHED and 14 rows that name more than two modules are flagged. The ledger pages govern where they differ.
 
 No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
