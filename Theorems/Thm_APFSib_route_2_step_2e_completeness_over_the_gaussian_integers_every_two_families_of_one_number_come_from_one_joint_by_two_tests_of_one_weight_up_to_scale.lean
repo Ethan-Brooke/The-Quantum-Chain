@@ -1,6 +1,6 @@
 /-
 APF Foundation Ledger — theorem node DRAFT (session EthanBrooke-01WrrBvt, Sib, 2026-12-07; not gated, not reviewed)
-name: Thm_APFSib_route_2_step_2e_completeness_over_the_gaussian_integers_every_two_families_of_one_number_come_from_one_joint_by_two_tests_of_one_weight_up_to_scale
+name: APFSib_route_2_step_2e_completeness_over_the_gaussian_integers_every_two_families_of_one_number_come_from_one_joint_by_two_tests_of_one_weight_up_to_scale
 title: Route 2, step 2e. Completeness over the Gaussian integers: every two families of one number come from one
  joint by two second-way tests of one weight, up to a common scale
 inputs_revision: 2026-11-28.1

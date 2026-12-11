@@ -7,6 +7,8 @@ mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
 source: Row 473 (pass 442): `Joint2`, `opOn`, `actSecond`, `memberOn`, `numFirst`. For step 2e of the builder's
  PLAN of 2026-12-07 13:12. A direction; not a ruling.
 status: SUPPLIED. Readings only: rows are the first way's headings, columns the second way's parts.
+statement: in words. A joint read as a 2x2 Gaussian-integer matrix; a second-way operation read as the matrix of
+ its two rows; a row and a matrix read back as numbers and a joint.
 -/
 import Definitions.Def_APFPaper5_K3_SteeringAtAPlaceTheFirstWaysNumberOfAJointAndTheFamilyASecondWaySideTestLeavesOnTheFirstWay
 import Mathlib.NumberTheory.Zsqrtd.GaussianInt
