@@ -16,8 +16,9 @@ note: The shape matched. On general knowledge, a double cover of a cycle with mo
  spinor its period of two full turns. Nothing here is topology or a spinor; the matching is said, not proved. Item 3
  is the hold's form of pass 7 item 2, and a sibling of row APFB06's odd loop that leaves no section, which is about
  a supplied ring and is not imported. Which output is raw: neither alone. Under pass 7 item 4 the agreement is the
- most phase-blind records can
- see (pass 4, an upper bound; acquisition not claimed) and the second output is the part no record reads.
+ most that a reading of the displayed pair invariant under crossing both outputs (two knocks) can see, at most a
+ function of the agreement (pass 4, an upper bound; acquisition not claimed) and the second output is the part no
+ record reads.
  No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
  derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/

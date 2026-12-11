@@ -12,7 +12,8 @@ statement: (1) Along any run of knocks the agreement of the two outputs is a clo
  agreement. (3) Conversely, a clock with a bit of its own is, from its third step, a run of knocks on the pair (the
  bit's next value, the bit now). (4) Reading a pair as (agreement, second output) is its own inverse.
 note: What it does to MSG 343. Premise (a), a held value is a clock reading with one bit of its own, is a theorem
- of record 122: the agreement is all that phase-blind records can read (counting pass 4: an upper bound, from record 153's own
+ of record 122: the agreement is all that a reading of the displayed pair invariant under crossing both outputs (two
+ knocks) can read, at most a function of the agreement (counting pass 4: an upper bound, from record 153's own
  text; that a record is acquired is not claimed, Auditor 066, 068) and the second output is the bit. Premise
  (b), the bit is not a function of the clock, is a theorem too, item 2. So the occupant counts by halves, and its
  quarter turn is forced up to sense, on record 122 alone, with no new input. What stays: that a hold has two
