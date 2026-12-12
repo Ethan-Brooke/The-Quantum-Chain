@@ -22,6 +22,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.25077561
     description: "Version V1.2 (BASIS 44, 10 December 2026)"
+  - type: doi
+    value: 10.5281/zenodo.25113821
+    description: "Version V1.3 (BASIS 54, 11 December 2026)"
 repository-code: "https://github.com/Ethan-Brooke/The-Quantum-Chain"
 url: "https://ethan-brooke.github.io/The-Quantum-Chain/"
 license: Apache-2.0

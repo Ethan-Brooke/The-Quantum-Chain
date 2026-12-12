@@ -55,6 +55,7 @@ The count changes as the work proceeds. The Calls board has the current count an
 ## Citing
 
 - Concept DOI (latest version): https://doi.org/10.5281/zenodo.25022021
+- V1.3 (BASIS 54): https://doi.org/10.5281/zenodo.25113821
 - V1.2 (BASIS 44): https://doi.org/10.5281/zenodo.25077561
 - V1.1 (BASIS 38): https://doi.org/10.5281/zenodo.25027938
 - v1.0 (BASIS 35): https://doi.org/10.5281/zenodo.25022022
