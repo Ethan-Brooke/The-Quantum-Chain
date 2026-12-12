@@ -8,6 +8,8 @@ The Lean 4 formalization of the quantum chain of the Admissibility Physics Frame
 
 Author: Ethan Brooke ([ORCID 0009-0001-2261-4682](https://orcid.org/0009-0001-2261-4682)). The files were written in the author's Prove2Me work, fall 2026, by the seats named in each file's header (the builder, Sib and the Seeker), on the author's rulings.
 
+**On the APF website:** [The Quantum Chain status boards](https://admissibilityphysics.com/quantum-chain/) · [Paper 5 and its published edition](https://admissibilityphysics.com/papers/paper-5/) · [Reading Room](https://admissibilityphysics.com/reading-room.html).
+
 ## Status, read before anything else
 
 - **Every theorem is proved as stated, with no sorry,** on Lean's standard axioms (propext, Classical.choice, Quot.sound) or fewer. Each board's audit (below) shows this for every theorem in its chain.
