@@ -1,25 +1,20 @@
 /-
-APFSib.PairTautThm. Draft, not gated, not reviewed. Sib, session EthanBrooke-01WrrBvt, 2026-12-02.
-
-On whose word: the author, 19:45 Pacific, "yes, lets check this out carefully in lean", to this seat's line
-"is there a word that turns the pair's side at a held state?"
-
-What is here, on the tied grid of Paper 6:
-1. THE HELD PAIR. The tied pair is wholly at its place on the side opposed of the mark of the pair, and there
-   neither way is on a side: each way can gain either side of its own mark.
-2. THE STRIKE. From the tied pair, a record of the rule for the first way and then one for the second, along one
-   axis, run. Neither keeps a record. After them no side of the mark of the pair is open at any place. The last
-   clause is Paper 6's a_tied_pair_carried_apart_along_one_axis, set here as a word of the tied grid.
-3. A MAKING BY A WAY DOES NOT STRAIN THE PAIR. After a making by either way at the place, on either side, the
-   pair is still wholly at the place on the side opposed.
-4. THE PAIR'S RECORD IS ITS OWN. A making of the mark of the pair keeps the pair's record and no way's record.
-
-What is not here: that what keeps the pair on its side against the strike keeps the pair's record. That is the
-hinge said of the pair, and it is not typed. Nothing here is said of any declared form of the inputs. The tied
-grid is a supplied world.
-
-No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
-derived. No claim that K1 to K5, or any of their clauses, is discharged.
+APF Foundation Ledger — theorem node (Sib, 2026-12-02; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_on_the_tied_grid_the_tied_pair_holds_the_pairs_side_with_neither_way_on_a_side_the_rule_for_each_way_keeps_no_record_and_leaves_no_side_of_the_pair_open_and_a_ways_making_keeps_it
+title: On the tied grid, the tied pair holds the pair's side with neither way on a side; the rule for each way keeps no record and leaves no side of the pair open; and a way's making keeps it
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: the author to Sib, 2026-12-02 19:45 Pacific ("yes, lets check this out carefully in lean").
+status: PROVED (standard axioms). On the tied grid of Paper 6, a supplied world.
+statement: (1) The tied pair is wholly at its place on the side opposed of the mark of the pair, and there neither
+ way is on a side. (2) From the tied pair, a record of the rule for the first way and then the second, along one
+ axis, run; neither keeps a record; after them no side of the mark of the pair is open anywhere. (3) After a
+ making by either way at the place, on either side, the pair is still wholly there on the side opposed. (4) A
+ making of the mark of the pair keeps the pair's record and no way's.
+note: Not here: that what keeps the pair on its side against the strike keeps the pair's record (the hinge
+ said of the pair).
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Definitions.Def_APFSib_OnTheTiedGridThePairWhollyAtAPlaceOnASideOfItsMarkAndNeitherWayOnASideThere
 import Definitions.Def_APFPaper6_TheTieAsAWord

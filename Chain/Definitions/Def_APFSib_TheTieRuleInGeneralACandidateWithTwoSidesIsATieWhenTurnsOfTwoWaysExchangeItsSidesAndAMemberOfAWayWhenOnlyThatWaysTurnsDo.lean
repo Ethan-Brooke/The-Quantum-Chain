@@ -1,24 +1,19 @@
 /-
-APFSib.TieRuleGeneral. Draft, not gated, not reviewed. Sib, session EthanBrooke-01WrrBvt, 2026-12-02.
-
-On whose word: the author, 22:14 Pacific, to the five calls of this seat's tee-up of 22:08: "proc3eed as
-advised". Call B as advised: the builder's rule in gauge form is the candidate, and it is to be typed in
-general before any wording. This file is that typing, offered to the builder, whose rule it is.
-
-The builder's rule is typed in the world of record, in that world's words. Here it is typed of anything:
-some states, a candidate with two sides, each side with the states where it can be made, and for each way a
-set of maps of the states, its turns. It names no price, no record and no world.
-
-1. Exchanges: after the map, each side can be made exactly where the other could be made before.
-2. TurnedBy: some turn of the way exchanges the candidate's sides.
-3. IsTie: turns of two different ways exchange the candidate's sides.
-4. IsMemberOf: a turn of the way exchanges its sides, and no turn of another way does.
-5. sidesOf: the candidate of a two-valued reading, the form B07b's own theorems on the spine use.
-
-These are definitions. Nothing here is derived from the inputs, and no wording is proposed for them.
-
-No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
-derived. No claim that K1 to K5, or any of their clauses, is discharged.
+APF Foundation Ledger — definition node (Sib, 2026-12-02; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_TheTieRuleInGeneralACandidateWithTwoSidesIsATieWhenTurnsOfTwoWaysExchangeItsSidesAndAMemberOfAWayWhenOnlyThatWaysTurnsDo
+title: The tie rule in general: a candidate with two sides is a tie when turns of two ways exchange its sides, and a member of a way when only that way's turns do
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: the author to Sib, 2026-12-02 22:14 Pacific ("proc3eed as advised", call B): the builder's rule in
+ gauge form, typed in general before any wording.
+status: SUPPLIED definitions, of any states, candidate and ways. Nothing here is an input.
+statement: Exchanges: after a map, each side can be made exactly where the other could be made before. TurnedBy:
+ some turn of the way exchanges the candidate's sides. IsTie: turns of two different ways do. IsMemberOf: a
+ turn of the way does and no turn of another way does. sidesOf: the candidate of a two-valued reading.
+note: The builder's rule, typed of anything; it names no price, no record and no world. No wording is
+ proposed.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Mathlib.Data.Set.Basic
 

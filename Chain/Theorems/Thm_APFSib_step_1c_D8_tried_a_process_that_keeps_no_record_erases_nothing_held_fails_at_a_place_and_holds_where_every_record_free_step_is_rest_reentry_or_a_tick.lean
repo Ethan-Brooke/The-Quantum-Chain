@@ -1,5 +1,5 @@
 /-
-APF Foundation Ledger — theorem node DRAFT (session EthanBrooke-01WrrBvt, Sib, 2026-12-07; not gated, not reviewed)
+APF Foundation Ledger — theorem node (Sib, 2026-12-07; master header 2026-12-10; not gated, not reviewed)
 name: APFSib_step_1c_D8_tried_a_process_that_keeps_no_record_erases_nothing_held_fails_at_a_place_and_holds_where_every_record_free_step_is_rest_reentry_or_a_tick
 title: Step 1c. D8 tried: "a process that keeps no record erases nothing held" fails at a place, and holds where
  every record-free step is a rest, a re-entry or a tick
@@ -25,9 +25,9 @@ note: What it shows. D8 is not a consequence of keeping no record. It holds in a
  committed record breaks it. That is Landauer's point in this world's terms: erasure is not record-free; its
  difference goes somewhere. For D8 to hold of a world, either erasing steps are excluded (way (a), or the
  grid's fragment list), or erasing is booked as keeping a record. WHAT IT DOES NOT SHOW. Which of those the
- author would choose. Anything of the ring's families. No lane. No claim that the transfer is forced, that the
- carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses,
- is discharged.
+ author would choose. Anything of the ring's families.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Theorems.Thm_APFClosedWorld_under_calls_44_and_45_as_named_hypotheses_if_each_occupant_step_rests_or_reenters_its_marks_closure_holds_at_a_place_the_second_clause_follows_and_rest_is_needed
 import Theorems.Thm_APFPaper6_two_ways_on_the_grid_makings_across_places_and_record_free_words_one_to_one

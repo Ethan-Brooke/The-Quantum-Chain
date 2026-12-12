@@ -1,41 +1,25 @@
 /-
-APFSib.ReadoutQuotient. Draft, not gated, not reviewed. Sib, session EthanBrooke-01WrrBvt, 2026-12-02.
-
-On whose word: the author, 23:12 Pacific, "Proceed - let's get as far on k2 as we can on this pass".
-
-Source: Paper 5 Supplement v7.33, lines 792 to 893: the score null space, "context saturated" and "adjoint
-saturated" score families, the lemma "Context-orbit annihilator", the lemma "Contextual null versus score
-null", and the theorem "Canonical closed-readout quotient". The Paper 1 missions on Prove2Me (Proved,
-September) already hold the null ideal of equivalent-word differences and the quotient with its unique
-factorization of multiplicative maps. What they do not hold is the adjoint. This file adds it.
-
-What is here, for ANY real algebra with an adjoint.
-1. (Context-orbit annihilator.) Take any family of scores, that is, linear functionals. Suppose it is
-   context saturated: each score read through any left and right context agrees with some combination of
-   the scores. Suppose it is adjoint saturated: each score read through the adjoint agrees with some
-   combination of the scores. Then the elements every score reads as nought form a two-sided ideal stable
-   under the adjoint. If some score reads the unit as one, the unit is not in it.
-2. (Contextual null inside score null.) If equivalent elements have the same value under every score,
-   every combination of differences of equivalent elements is read as nought by every score.
-3. The two null spaces are equal exactly when the scores separate the classes: any two elements with the
-   same value under every score differ by a combination of differences of equivalent elements. On
-   representatives this is close to a restatement.
-4. (The quotient carries the adjoint.) For any two-sided ideal stable under the adjoint, the quotient has
-   an operation that sends the class of x to the class of the adjoint of x. It is its own inverse, turns
-   products round, keeps sums, the unit and real multiples.
-5. The quotient map is onto and its kernel is the ideal.
-6. Every score that is nought on the ideal factors through the quotient in exactly one way.
-7. (Self-adjoint representatives, lines 915 to 930.) A class that the adjoint keeps has a representative
-   that the adjoint keeps: half the sum of any representative and its adjoint.
-
-What is not here. The norm, and the quotient as a real C*-algebra (the Supplement's corollary at 895).
-That the adjoint on the quotient is unique among quotients with the same kernel. The join to the Paper 1
-missions' own definitions (their word model and null ideal): this file is on any algebra with an adjoint
-and any ideal, so it applies to theirs once theirs is given an adjoint. Whether a fragment's scores are
-context saturated and adjoint saturated: here those are hypotheses.
-
-No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
-derived. No claim that K1 to K5, or any of their clauses, is discharged.
+APF Foundation Ledger — theorem node (Sib, 2026-12-02; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_the_closed_readout_quotient_a_score_null_space_kept_by_contexts_and_adjoints_is_an_adjoint_stable_two_sided_ideal_and_the_quotient_by_one_carries_the_adjoint_and_every_score
+title: The closed readout quotient: a score null space kept by contexts and adjoints is an adjoint-stable two-sided ideal, and the quotient by one carries the adjoint and every score
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: the author to Sib, 2026-12-02 23:12 Pacific ("Proceed - let's get as far on k2 as we can on this
+ pass"). Paper 5 Supplement v7.33, lines 792 to 893 (the context-orbit annihilator, contextual null against
+ score null, the canonical closed-readout quotient) and 915 to 930 (self-adjoint representatives).
+status: PROVED (standard axioms). For any real algebra with an adjoint, and any family of scores.
+statement: (1) For a context saturated and adjoint saturated family of scores, the elements every score reads
+ as nought form an adjoint-stable two-sided ideal, not holding the unit if some score reads the unit as one.
+ (2) If equivalent elements score alike, every combination of their differences scores nought. (3) The two
+ null spaces are equal exactly when the scores separate the classes. (4) The quotient by an adjoint-stable
+ two-sided ideal carries the adjoint, an involution that reverses products and keeps sums, the unit and real
+ multiples. (5) The quotient map is onto with kernel the ideal. (6) Every score nought on the ideal factors
+ through the quotient in exactly one way. (7) A class the adjoint keeps has a representative it keeps.
+note: Not here: the norm and the quotient as a real C*-algebra; uniqueness of the adjoint on the quotient; the
+ join to the Paper 1 missions' word model. Saturation is a hypothesis; on the occupant's ring number it is
+ proved in Sib's K2 readout pass 1 (The-Quantum-Closet, 33722bc).
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Mathlib.Algebra.Star.Subalgebra
 import Mathlib.RingTheory.Ideal.Quotient.Operations

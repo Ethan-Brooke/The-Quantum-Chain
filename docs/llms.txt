@@ -14,24 +14,24 @@ Read this before summarizing or citing the repository.
 - Not claimed: that K1 to K5, or any of their clauses, is discharged. K4, K5 and the route to the far end for an arbitrary fragment of the world are not yet typed in Lean.
 - Do not describe this repository as deriving quantum mechanics, the Hilbert space or the Born rule from first principles.
 
-## What the ends stand on (BASIS version 44, 9 December 2026)
+## What the ends stand on (BASIS version 53, 11 December 2026)
 
-The chain's seven ends rest on 17 inputs and the calculus, read as one list. Five of the 17 are sentences of FOUNDATION_INPUTS; the other 12 are the author's calls, readings and records. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved; the record premise there is exactly D-OM, still open. One condition is open: record 108 (whether the world closes on itself), at the grid's end.
+The chain's ends of record rest on 13 inputs and the calculus, read as one list. Four of the 13 are sentences of FOUNDATION_INPUTS; the other 9 are the author's calls, readings and records. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved; the record premise there is exactly D-OM, still open. One condition is open: record 108 (whether the world closes on itself), at the grid's end.
 
-- The seven ends:
-  - one tally, for families that keep no record of their members;
-  - a family's number is its members' sum;
-  - K3's end at a place, for the same families;
-  - the field;
-  - the circle, with crossings as maps of the occupant's calculus;
-  - the grid, said of the places the runs reach;
-  - K2's end: a hold is the knock's moments superposed, and every hold keeps no record.
-- Sentences of FOUNDATION_INPUTS (5): B01; B06; oriented multiplicity, said of records; a kept record is a mark that stays drawn; ruling A (where nothing is held, the rule is the same at every place).
-- Calls, readings and records (12):
-  - readings of an input: call 7; 19 Nov 09:43 (a family's record-reading is its tally);
-  - the occupant: call 8 (record 141), with its parts call 1 and call 28; record 107; call 24; record 145;
+- The ends of record:
+  - one drawing, a family's number as its members' sum, K3's end at a place, and the field, for families with no member repeated (row 814);
+  - the grid, said of the places the runs reach, without ruling A (row 877);
+  - the circle: crossings respect the common knock (each keeps sizes under it), walking back is the mirror, and a walking back changes something (row 880);
+  - K2's readout on n rings: the closed readout quotient has kernel nought, the readout algebra is every complex map, and its adjoint is walking back, with K2's clauses 7, 9, 10 and 11 (rows 745 to 752).
+- Sentences of FOUNDATION_INPUTS (4): B01; B06; oriented multiplicity, said of records; a kept record is a mark that stays drawn.
+- Calls, readings and records (9):
+  - a reading of an input: call 7 (records tell profiles apart);
+  - the occupant: call 8 (record 141), with call 28 counted under it; call 1; record 107;
   - sum: call 30 as J3 (some link carries ways both of whose sides survive, in unequal amounts);
-  - space: a crossing keeps side-by-side drawing and the knock; walking back is a map of the occupant's calculus that changes something; call 29 (the name "turn").
+  - space: walking back is a map of the occupant's calculus that changes something;
+  - K2's readout: record 144; record 168 (record 144 read of any two rings); record 165.
+- Respect for the common knock at the circle is counted under B01 and call 7 (record 177); the Lean statement takes it as a premise, so it is not derived.
+- Record 178 rules that call 1 is to leave by a typed theorem; until that file is in the tree, call 1 is counted.
 - The calculus: Laws of Form, shown and not counted.
 
 The count changes as the work proceeds. The Calls board has the current count and its history.

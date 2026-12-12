@@ -1,12 +1,12 @@
 {
  "about": "Index of the Lean modules under the five boards of The Quantum Chain: each module with its path, sha256, the boards whose import closure contains it, its header title and status, its theorems with the axioms each depends on, and its definitions. Auto-generated declarations (equation lemmas, matchers, recursors, instances) are omitted. Generated from the build; do not edit by hand.",
- "release": "v1.1 (BASIS 38)",
+ "release": "V1.3 (BASIS 53)",
  "lean": "v4.33.1",
  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
  "counts": {
-  "modules": 875,
-  "theorems": 8756,
-  "definitions": 2857,
+  "modules": 902,
+  "theorems": 8921,
+  "definitions": 2901,
   "theorems_outside_the_standard_three": 0
  },
  "modules": [
@@ -917,6 +917,45 @@
    ]
   },
   {
+   "module": "Definitions.Def_APFOccupant_OnTheChainsContextsOfNHeldRingsKnockingOneRingExchangingRingsTheNumberReadInTheComplexNumbersTheirMatricesAndTheRealAlgebraTheyGenerate",
+   "path": "Chain/Definitions/Def_APFOccupant_OnTheChainsContextsOfNHeldRingsKnockingOneRingExchangingRingsTheNumberReadInTheComplexNumbersTheirMatricesAndTheRealAlgebraTheyGenerate.lean",
+   "sha256": "afd33fb730badfb20997aac0395e55e15e335af2822e8be19424f57a78edeba1",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "On the chain's contexts of n held rings: knocking one ring, exchanging rings, the number read in the complex numbers, their matrices, and the real algebra they generate",
+   "status": "SUPPLIED definition. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFOccupant.RingWords.D",
+    "APFOccupant.RingWords.Gen",
+    "APFOccupant.RingWords.P",
+    "APFOccupant.RingWords.knockAtCtx",
+    "APFOccupant.RingWords.knockedAt",
+    "APFOccupant.RingWords.permCtx",
+    "APFOccupant.RingWords.toCN"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFOccupant_RunsOfRingKnocksAndRingExchangesOnNRingsTheirMatrixAndOneRingPerColumn",
+   "path": "Chain/Definitions/Def_APFOccupant_RunsOfRingKnocksAndRingExchangesOnNRingsTheirMatrixAndOneRingPerColumn.lean",
+   "sha256": "372274c92c2d6cd02dd23a1a130875d9478d99efb27fb4127cc3247f95e112ec",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Runs of ring knocks and ring exchanges on n rings, their matrix, and \"one ring per column\"",
+   "status": "SUPPLIED definition. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFOccupant.RingWordsSpread.OneRingPerColumn",
+    "APFOccupant.RingWordsSpread.RMove",
+    "APFOccupant.RingWordsSpread.ract",
+    "APFOccupant.RingWordsSpread.rmat"
+   ]
+  },
+  {
    "module": "Definitions.Def_APFOccupant_TheFourHeldStatesOfASideAndRingAndTwoBooleanTestsForTheFiniteCheckThatFindsThem",
    "path": "Chain/Definitions/Def_APFOccupant_TheFourHeldStatesOfASideAndRingAndTwoBooleanTestsForTheFiniteCheckThatFindsThem.lean",
    "sha256": "5f492173d0d9a3c02ba03d9a28f7746cdac0f9d18bca605ac6301a8f93ca0c96",
@@ -1012,6 +1051,32 @@
    "theorems": [],
    "definitions": [
     "APFOccupant.Test.unitWaysOnAHeading"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFOccupant_UnderPaper5sRouteTheNumberAsAGaussianModuleTheRingMovesAsLinearMapsARunsActionWalkingBackAPhaseBlindRecordAndReadoutEquivalenceByRecords",
+   "path": "Chain/Definitions/Def_APFOccupant_UnderPaper5sRouteTheNumberAsAGaussianModuleTheRingMovesAsLinearMapsARunsActionWalkingBackAPhaseBlindRecordAndReadoutEquivalenceByRecords.lean",
+   "sha256": "cc328bdce6f64a2b04c194f48da0179368bc6aa4406de53b70a3a8b8b0cf8b6a",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Under Paper 5's route: the place's number as a Gaussian module, the ring moves as linear maps, a run's action, walking back, a phase-blind record, and readout equivalence by records",
+   "status": "SUPPLIED definition. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFOccupant.Records.Move",
+    "APFOccupant.Records.PhaseRecord",
+    "APFOccupant.Records.ReadoutEqR",
+    "APFOccupant.Records.Word",
+    "APFOccupant.Records.X",
+    "APFOccupant.Records.act",
+    "APFOccupant.Records.iG",
+    "APFOccupant.Records.knockL",
+    "APFOccupant.Records.moveL",
+    "APFOccupant.Records.permL",
+    "APFOccupant.Records.undo",
+    "APFOccupant.Records.walkBack"
    ]
   },
   {
@@ -5425,6 +5490,23 @@
    ]
   },
   {
+   "module": "Definitions.Def_APFSib_AFamilyOfContextsAtAPointWithNoMemberRepeatedItsDrawingAndItsDrawingWithEveryMemberKnocked",
+   "path": "Chain/Definitions/Def_APFSib_AFamilyOfContextsAtAPointWithNoMemberRepeatedItsDrawingAndItsDrawingWithEveryMemberKnocked.lean",
+   "sha256": "a65379803204443920c27c5ce16eb19a425f824f9caea85d84dfb7ef1c26698d",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A family of contexts at a point with no member repeated, its drawing, and its drawing with every member knocked",
+   "status": "SUPPLIED definitions. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.NoRepeats.SetFamily",
+    "APFSib.NoRepeats.setDrawing",
+    "APFSib.NoRepeats.setDrawingKnocked"
+   ]
+  },
+  {
    "module": "Definitions.Def_APFSib_AHeldStateIsAMarkThatReEnters",
    "path": "Chain/Definitions/Def_APFSib_AHeldStateIsAMarkThatReEnters.lean",
    "sha256": "6d5a95b15a1bdd981a0ba3f947365e38ba5d621473e5606b341c318ae2450c89",
@@ -5853,6 +5935,27 @@
    ]
   },
   {
+   "module": "Definitions.Def_APFSib_CountingByHalvesTheClockOfTheCrossingFedBackACounterByHalvesTheQuarterTurnOnNowAndNextAndPairsReadAsSigns",
+   "path": "Chain/Definitions/Def_APFSib_CountingByHalvesTheClockOfTheCrossingFedBackACounterByHalvesTheQuarterTurnOnNowAndNextAndPairsReadAsSigns.lean",
+   "sha256": "1143d3faef4d593ef3a1a5972d6ed19901e17f93131ba0e14ba6fd04ebf75ab0",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Counting by halves: the clock of the crossing fed back, a counter by halves, the quarter turn on now and next, and pairs read as signs",
+   "status": "SUPPLIED definitions. Nothing here is an input or a world; no circuit is assumed.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.Counting.Clock",
+    "APFSib.Counting.HalvesTheClock",
+    "APFSib.Counting.asNumber",
+    "APFSib.Counting.crossBoth",
+    "APFSib.Counting.quarter",
+    "APFSib.Counting.quarter'",
+    "APFSib.Counting.sign"
+   ]
+  },
+  {
    "module": "Definitions.Def_APFSib_E4OfLawsOfFormAsWrittenOnPage66CrossByCrossItsRenamingToTheDrawingOfPage67AndOneMoveInAnyOrder",
    "path": "Chain/Definitions/Def_APFSib_E4OfLawsOfFormAsWrittenOnPage66CrossByCrossItsRenamingToTheDrawingOfPage67AndOneMoveInAnyOrder.lean",
    "sha256": "ded3f27d438e4fdd0ea91269edb18ea3ab300922ba3bac38ece7d940ac4febf9",
@@ -5918,6 +6021,25 @@
     "APFSib.HelperProg.hbind",
     "APFSib.HelperProg.hmeet",
     "APFSib.HelperProg.hret"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFSib_K2ReadoutTwoEndedScoresOnTheRingWordsAWalkBackOfARunAndAStateAtANumber",
+   "path": "Chain/Definitions/Def_APFSib_K2ReadoutTwoEndedScoresOnTheRingWordsAWalkBackOfARunAndAStateAtANumber.lean",
+   "sha256": "d4412549a0b0fbecf1150b3a8caceb3292a8a05071374f5edc5acbcae003428c",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "For the K2 readout end: a run's walk back on n rings, the two-ended score of a matrix between two numbers, the scores, and the state at a number",
+   "status": "SUPPLIED definition. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.K2Readout.rundo",
+    "APFSib.K2Readout.rwalkBack",
+    "APFSib.K2Readout.scores",
+    "APFSib.K2Readout.state",
+    "APFSib.K2Readout.twoEnded"
    ]
   },
   {
@@ -6163,6 +6285,22 @@
    ]
   },
   {
+   "module": "Definitions.Def_APFSib_TheHeadingTurnOfTwoRingsOfAContextAndTheRealAlgebraTheRingKnocksAndHeadingTurnsGenerate",
+   "path": "Chain/Definitions/Def_APFSib_TheHeadingTurnOfTwoRingsOfAContextAndTheRealAlgebraTheRingKnocksAndHeadingTurnsGenerate.lean",
+   "sha256": "bda2a2f71482c17cfd3632b5916c5359f92e47a5aefe1320518e536a62517fb2",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The heading turn of two rings of a context, and the real algebra the ring knocks and heading turns generate",
+   "status": "SUPPLIED definition. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.HeadingTurn.HGen",
+    "APFSib.HeadingTurn.headTurn"
+   ]
+  },
+  {
    "module": "Definitions.Def_APFSib_TheHelperBroughtWithAGoodEndToldTheHelpersMapSinceBeforeTheReadingWithItsPathsAndAPathWithItsTagChanged",
    "path": "Chain/Definitions/Def_APFSib_TheHelperBroughtWithAGoodEndToldTheHelpersMapSinceBeforeTheReadingWithItsPathsAndAPathWithItsTagChanged.lean",
    "sha256": "177433a82296083c58a968372ba8ce95bcbb56f157976d1ebe2ddfb119ca0fe1",
@@ -6318,11 +6456,13 @@
   {
    "module": "Definitions.Def_APFSib_TheMatrixOfALinearFunctionalOnMatricesReadOffItsValuesOnTheMatrixUnits",
    "path": "Chain/Definitions/Def_APFSib_TheMatrixOfALinearFunctionalOnMatricesReadOffItsValuesOnTheMatrixUnits.lean",
-   "sha256": "77ab2b85dfaf52c9a7713f0f9bcf7ccb5968bb67341deff3d5a1ff63f78f7353",
+   "sha256": "b1141ecbf01eb12ecff93465aac32580f68dd33ca4281ef75c07a08f9dcd984b",
    "boards": [
     "Map"
    ],
    "entry_of": [],
+   "title": "The matrix of a linear functional on the matrices of rank n, read off its values on the matrix units",
+   "status": "SUPPLIED definition. Nothing here is an input or a world.",
    "theorems": [],
    "definitions": [
     "APFSib.TraceDuality.dualOf"
@@ -7236,6 +7376,24 @@
    "definitions": [
     "APFSib.TellRepeat.listTurnU",
     "APFSib.TellRepeat.listTurnV"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFSib_TheWaysOfAFamilyListedSideBySideEachMembersOneWayOnEachRingAndTheDrawingOfAListHowOftenEachMarkIsDrawnInIt",
+   "path": "Chain/Definitions/Def_APFSib_TheWaysOfAFamilyListedSideBySideEachMembersOneWayOnEachRingAndTheDrawingOfAListHowOftenEachMarkIsDrawnInIt.lean",
+   "sha256": "48fd075ee2c986eb782d8714319d26c23a2e573fd5abbaf9fb3f0e7e33dff13f",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The ways of a family listed side by side, each member's one way on each ring, and the drawing of a list: how often each mark is drawn in it",
+   "status": "SUPPLIED definitions. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.FamilyDrawing.familyDrawing",
+    "APFSib.FamilyDrawing.familyWays",
+    "APFSib.FamilyDrawing.listDrawing",
+    "APFSib.FamilyDrawing.waysList"
    ]
   },
   {
@@ -19266,6 +19424,62 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFOccupant_a_familys_tally_is_the_one_reading_of_its_ways_under_which_a_member_reads_as_its_own_ways_and_families_drawn_side_by_side_add_so_19_November_09_43_follows",
+   "path": "Chain/Theorems/Thm_APFOccupant_a_familys_tally_is_the_one_reading_of_its_ways_under_which_a_member_reads_as_its_own_ways_and_families_drawn_side_by_side_add_so_19_November_09_43_follows.lean",
+   "sha256": "d08902a96279f069c12d8f1e87482f3a3be76d6a837a8244de4b5f039972812f",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A family's tally is the one reading of its ways under which a member reads as its own ways and families drawn side by side add; so it counts repeats and ignores order, and 19 November 09:43 follows from the installed sentence",
+   "status": "PROVED.",
+   "theorems": [
+    {
+     "name": "APFOccupant.AnyRings.a_count_counts_repeats",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.AnyRings.a_members_tally_is_its_ways",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.AnyRings.families_drawn_side_by_side_add",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.AnyRings.nothing_drawn_tallies_nought",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.AnyRings.order_does_not_matter",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.AnyRings.the_tally_is_the_one_side_by_side_reading_of_the_ways",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFOccupant_a_held_rings_own_distinctions_are_two_its_four_held_states_are_told_apart_by_marks_3_and_7_and_by_no_one_mark",
    "path": "Chain/Theorems/Thm_APFOccupant_a_held_rings_own_distinctions_are_two_its_four_held_states_are_told_apart_by_marks_3_and_7_and_by_no_one_mark.lean",
    "sha256": "2f409cc9284794424a370ac870d242cf1cec2e6d92582de01564c82a5be99dbf",
@@ -19722,6 +19936,194 @@
     },
     {
      "name": "APFOccupant.Reduced.the_reduced_tally_has_no_way_beside_its_reverse",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_on_the_chains_own_contexts_of_n_held_rings_knocking_one_ring_and_exchanging_rings_act_on_the_places_number_as_matrices_that_generate_every_complex_map",
+   "path": "Chain/Theorems/Thm_APFOccupant_on_the_chains_own_contexts_of_n_held_rings_knocking_one_ring_and_exchanging_rings_act_on_the_places_number_as_matrices_that_generate_every_complex_map.lean",
+   "sha256": "11f1fc4f802a5db36ddfb768673651efdcba2e1692858ef3217a0ede7dc705e8",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "On the chain's own contexts of n held rings, knocking one ring and exchanging rings act on the place's number as matrices that generate every complex map",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFOccupant.RingWords.D_acts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.D_mem",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.D_mul_E",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.E_eq",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.E_mem",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.I_single_mem",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.P_acts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.P_mem",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.P_swap_mul_E",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.exchanging_rings_is_P",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.iG_coe",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.knocking_a_ring_is_D",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.numN_knockedAt",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.numN_perm",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.single_c_mem",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.single_mem",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.tallyN_knockAt",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.tallyN_perm",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.the_heading_turn_is_exchange_then_ring_0_knocked_twice",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.the_ring_words_generate_every_complex_map",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.waysN_knockAt",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.RingWords.waysN_perm",
      "axioms": [
       "Quot.sound",
       "propext"
@@ -20213,6 +20615,119 @@
     },
     {
      "name": "APFOccupant.Test.the_square_roots_of_minus_one",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_under_the_Paper_5_route_readout_equivalence_by_records_is_equality_up_to_a_common_phase_every_word_commutes_with_the_quarter_turn",
+   "path": "Chain/Theorems/Thm_APFOccupant_under_the_Paper_5_route_readout_equivalence_by_records_is_equality_up_to_a_common_phase_every_word_commutes_with_the_quarter_turn.lean",
+   "sha256": "c3e402c2541572641eec776df142b4f4d3095b9f67d1d8e6ae11964abd71c4b6",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Under Paper 5's route, readout equivalence by records is equality up to a common phase, and every word commutes with the quarter turn",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFOccupant.Records.act_append",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.act_commutes_with_the_quarter_turn",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.iG_pow_four",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.on_the_chain_knock",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.on_the_chain_perm",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.readoutEqR_congr",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.readoutEqR_iff",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.records_agree_iff",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.the_common_knock_is_no_move_by_records",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.the_common_knock_is_times_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.undo_comp",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.uniform_phase",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.Records.walkBack_undoes",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -63683,6 +64198,134 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFSib_K2_clause_10_derived_on_the_occupant_the_readout_algebra_is_spanned_by_runs_of_its_own_moves_and_every_reading_of_every_effect_is_a_record",
+   "path": "Chain/Theorems/Thm_APFSib_K2_clause_10_derived_on_the_occupant_the_readout_algebra_is_spanned_by_runs_of_its_own_moves_and_every_reading_of_every_effect_is_a_record.lean",
+   "sha256": "86633713663b8a430b35d8774b03a589897b894c17782630e0d03044c9493a52",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K2's clause 10 derived on the occupant, formally: the readout algebra is spanned by runs of its own moves, and every reading of every effect satisfies the supplied phase-record predicate",
+   "status": "PROVED (standard axioms). On the place's number on n held rings.",
+   "theorems": [
+    {
+     "name": "APFSib.HeadingTurn.clause_10_on_the_occupant",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.HeadingTurn.every_matrix_is_a_real_combination_of_runs_of_the_occupants_own_moves",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_K2_clause_10_under_record_153_every_states_reading_of_every_effect_is_a_record_of_the_number_and_numbers_records_read_alike_give_every_reading_alike",
+   "path": "Chain/Theorems/Thm_APFSib_K2_clause_10_under_record_153_every_states_reading_of_every_effect_is_a_record_of_the_number_and_numbers_records_read_alike_give_every_reading_alike.lean",
+   "sha256": "dd4cb826039cb980f77b0014f7ca141bb8fec8e26863e331a4eee0f99ac29654",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K2's clause 10, formally: every state's reading of every effect satisfies the supplied phase-record predicate, and numbers that all such predicates read alike give every reading alike",
+   "status": "PROVED (standard axioms). On the place's number on n held rings, read in the complex numbers.",
+   "theorems": [
+    {
+     "name": "APFSib.K2Readout.every_states_reading_of_every_effect_is_a_record",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.numbers_records_read_alike_give_every_reading_alike",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.toCN_iG_smul",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_K2_clause_11_on_n_rings_states_determine_the_order_an_effect_every_state_reads_between_nought_and_its_size_lies_between_nought_and_the_unit_and_measurements_are_sound",
+   "path": "Chain/Theorems/Thm_APFSib_K2_clause_11_on_n_rings_states_determine_the_order_an_effect_every_state_reads_between_nought_and_its_size_lies_between_nought_and_the_unit_and_measurements_are_sound.lean",
+   "sha256": "80719bb76d44a450688f94dc00a923c9fd3f761e83f85166fcfd1682a563d634",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K2's clause 11 on n rings: states determine the order; an effect every state reads between nought and its size lies between nought and the unit; and measurements are sound",
+   "status": "PROVED (standard axioms). On the place's number on n held rings, with the positive matrices in Mathlib's sense (PosSemidef) as the order.",
+   "theorems": [
+    {
+     "name": "APFSib.K2Readout.effect_soundness",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.every_state_reads_the_unit_as_at_least_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.measurement_soundness",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.states_determine_the_order",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_form_of_a_self_adjoint_matrix_is_real",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFSib_K2_clause_7_a_at_a_place_the_record_shares_of_sixteen_completed_contexts_tell_held_joints_apart_exactly_up_to_a_complex_multiple",
    "path": "Chain/Theorems/Thm_APFSib_K2_clause_7_a_at_a_place_the_record_shares_of_sixteen_completed_contexts_tell_held_joints_apart_exactly_up_to_a_complex_multiple.lean",
    "sha256": "c68fb17a4f4c028d4a5c12c6699b3ea8e23ae50f1127a8e55eec72347c6df15c",
@@ -63976,6 +64619,118 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFSib_K2_clause_7_on_n_rings_two_runs_are_told_apart_by_a_completed_context_exactly_when_they_differ_by_more_than_a_common_phase_and_states_alone_do_not_separate",
+   "path": "Chain/Theorems/Thm_APFSib_K2_clause_7_on_n_rings_two_runs_are_told_apart_by_a_completed_context_exactly_when_they_differ_by_more_than_a_common_phase_and_states_alone_do_not_separate.lean",
+   "sha256": "9aaa533d285cb03c10b1e35a5bc11b6bd0841d801e706fabc1ef34064c6f4ff5",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K2's clause 7 on n rings: two runs are told apart by a completed context exactly when they differ by more than a common phase; states alone do not separate the readout algebra",
+   "status": "PROVED (standard axioms). On the place's number on n held rings, n at least one where stated.",
+   "theorems": [
+    {
+     "name": "APFSib.K2Readout.every_state_reads_the_quarter_turn_of_the_unit_as_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.mulVec_single_one'",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.proj_eq",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.ract_unitary",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.rmat_unitary",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.single_mulVec'",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.state_single",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.state_smul_unit",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.states_agree_iff",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_quarter_turn_of_the_unit_is_not_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.two_runs_are_told_apart_by_a_completed_context_iff_they_differ_by_more_than_a_common_phase",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.uniform_scalar",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFSib_K2_clause_7b_under_the_tube_form_at_every_place_and_every_two_places_a_combination_of_the_worlds_own_words_is_record_null_exactly_when_its_matrix_is_nought",
    "path": "Chain/Theorems/Thm_APFSib_K2_clause_7b_under_the_tube_form_at_every_place_and_every_two_places_a_combination_of_the_worlds_own_words_is_record_null_exactly_when_its_matrix_is_nought.lean",
    "sha256": "848f29b1cb94b8efca6fd3962003570c0d81609ae88aaaddbd10b320aa06e3d2",
@@ -64211,6 +64966,238 @@
     },
     {
      "name": "APFSib.Place.with_k1_on_pairs_each_ways_two_makings_add_to_the_whole_and_each_is_order_sound",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_K2_clause_9_on_n_rings_the_unit_is_the_certain_effect_every_state_at_a_number_of_size_one_reads_it_as_one_and_it_is_the_only_self_adjoint_effect_read_as_every_states_size",
+   "path": "Chain/Theorems/Thm_APFSib_K2_clause_9_on_n_rings_the_unit_is_the_certain_effect_every_state_at_a_number_of_size_one_reads_it_as_one_and_it_is_the_only_self_adjoint_effect_read_as_every_states_size.lean",
+   "sha256": "b1e74d7408d989e732cecc4d9788c91ed3da8b5b08999914359542e1cc0fb3bf",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K2's clause 9 on n rings: the unit is the certain effect; every state at a number of size one reads it as one; and it is the only self-adjoint effect read as every state's size",
+   "status": "PROVED (standard axioms). On the place's number on n held rings.",
+   "theorems": [
+    {
+     "name": "APFSib.K2Readout.a_measurement_is_read_as_weights_summing_to_one",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.a_self_adjoint_matrix_every_state_reads_as_nought_is_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.every_state_of_size_one_reads_the_unit_as_one",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.state_add",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_certain_effect_is_the_unit",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_unit_is_self_adjoint",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_unit_plus_its_quarter_turn_is_not_the_unit",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_unit_plus_its_quarter_turn_is_read_as_the_unit",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_K2_readout_end_on_n_rings_the_closed_readout_quotient_has_kernel_nought_the_readout_algebra_is_every_complex_map_and_its_adjoint_is_walking_back",
+   "path": "Chain/Theorems/Thm_APFSib_K2_readout_end_on_n_rings_the_closed_readout_quotient_has_kernel_nought_the_readout_algebra_is_every_complex_map_and_its_adjoint_is_walking_back.lean",
+   "sha256": "a550e1ef5cd8b5591963dd2d6768b5dd9b4ba85a66b2b66d8a2487faa712e9fa",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K2's readout end on n rings: the closed readout quotient has kernel nought, the readout algebra is every complex map, and its adjoint is walking back",
+   "status": "PROVED (standard axioms). On the place's number on n held rings, n at least one.",
+   "theorems": [
+    {
+     "name": "APFSib.K2Readout.the_K2_readout_end_on_n_rings",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_K2_readout_on_n_rings_the_adjoint_of_a_runs_matrix_is_its_walk_back_the_two_ended_scores_are_phase_blind_context_and_adjoint_saturated_and_separate_so_the_null_space_is_nought",
+   "path": "Chain/Theorems/Thm_APFSib_K2_readout_on_n_rings_the_adjoint_of_a_runs_matrix_is_its_walk_back_the_two_ended_scores_are_phase_blind_context_and_adjoint_saturated_and_separate_so_the_null_space_is_nought.lean",
+   "sha256": "dcf2826db7055d5beb22a806437c8f11825ef67e27a15a47f9c2bfc4d8730665",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K2's readout on n rings: the adjoint of a run's matrix is its walk back; the two-ended scores are blind to the common knock, context and adjoint saturated, and separate, so the readout null space is nought",
+   "status": "candidate, K2 readout pass 1. Imports the master, this packet's definition and single Mathlib modules.",
+   "theorems": [
+    {
+     "name": "APFSib.K2Readout.a_state_is_phase_blind",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.a_state_is_positive",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.ract_append",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.ract_rundo",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_adjoint_of_a_runs_matrix_is_its_walk_back",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_readout_algebra_is_every_complex_map",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_score_null_space_is_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_scores_are_adjoint_saturated",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_scores_are_context_saturated",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.the_state_at_the_first_ring_reads_the_unit_as_one",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.twoEnded_adjoint",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.twoEnded_context",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.twoEnded_phase_blind",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2Readout.twoEnded_single",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -65346,6 +66333,68 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFSib_a_crossing_that_keeps_side_by_side_drawing_and_respects_the_common_knock_keeps_it_or_reverses_it_so_hk_is_respect_for_the_common_knock_and_a_kept_sense",
+   "path": "Chain/Theorems/Thm_APFSib_a_crossing_that_keeps_side_by_side_drawing_and_respects_the_common_knock_keeps_it_or_reverses_it_so_hk_is_respect_for_the_common_knock_and_a_kept_sense.lean",
+   "sha256": "d94d80624fff5dd03da15793f913fafb3a619faa87034e9db5ed5fbf5ab44e1f",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A crossing that keeps side-by-side drawing and respects the common knock keeps it or reverses it, so hk is respect for the common knock and a kept sense",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.CrossingKeepsTheKnock.a_crossing_that_respects_the_common_knock_keeps_it_or_reverses_it",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.CrossingKeepsTheKnock.additive_decomp",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.CrossingKeepsTheKnock.iG_mul",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.CrossingKeepsTheKnock.iG_pow_cases",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.CrossingKeepsTheKnock.so_a_crossing_that_respects_the_common_knock_and_keeps_its_sense_keeps_the_knock",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.CrossingKeepsTheKnock.the_circles_end_with_hk_in_its_two_parts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.CrossingKeepsTheKnock.the_mirror_respects_the_common_knock_and_reverses_it",
+     "axioms": [
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFSib_a_family_of_positive_maps_on_the_carriers_that_sums_to_one_steps_down_by_one_member_through_a_unitary_and_angles_with_the_first_member_shrunk_so_that_no_sine_is_nought",
    "path": "Chain/Theorems/Thm_APFSib_a_family_of_positive_maps_on_the_carriers_that_sums_to_one_steps_down_by_one_member_through_a_unitary_and_angles_with_the_first_member_shrunk_so_that_no_sine_is_nought.lean",
    "sha256": "ed0103d87c9eaff3a139c278c588d6cce55d3f73268d152d65fe2bd77ff9b59d",
@@ -65399,6 +66448,133 @@
     },
     {
      "name": "APFSib.StepDownThm.rdiag_mul",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_a_familys_tally_is_the_drawing_of_its_ways_listed_side_by_side_so_19_November_09_43_is_the_installed_sentence_typed_as_its_runs_half_is_and_the_ends_need_no_tally",
+   "path": "Chain/Theorems/Thm_APFSib_a_familys_tally_is_the_drawing_of_its_ways_listed_side_by_side_so_19_November_09_43_is_the_installed_sentence_typed_as_its_runs_half_is_and_the_ends_need_no_tally.lean",
+   "sha256": "9fe3f4375025802adb1954d6dc6f4cd5d319378df479c2763fb969b9ff2fa3eb",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A family's tally is the drawing of its ways listed side by side; so 19 November 09:43 is the installed sentence typed as its runs half is, and the ends at one tally and at K3 need no tally",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.FamilyDrawing.a_family_of_held_rings_knocked_has_its_drawing_knocked",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.a_familys_number_is_its_members_sum_on_the_drawing",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.drawings_of_lists_side_by_side_add",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.families_drawn_side_by_side_add",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.families_whose_ways_have_one_drawing_are_one_in_the_sentences_scope",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.familyDrawing_cons",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.k3s_end_at_a_place_on_the_drawing_in_the_sentences_scope",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.listDrawing.congr_simp",
+     "axioms": [
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.nothing_drawn_draws_nothing",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.row_560s_premises_hold_of_the_drawing",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.the_drawing_of_a_contexts_listed_ways_is_its_ways",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.the_drawing_of_a_familys_ways_is_its_tally",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.the_drawing_of_a_run_is_the_drawing_of_its_list",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.the_fields_end_under_call_8_and_record_107_on_the_drawing",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.FamilyDrawing.these_are_row_562s_ends",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -68228,6 +69404,76 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFSib_call_29_by_theorem_every_turn_is_a_rotation_and_the_two_senses_of_the_counters_forced_quarter_turn_are_the_turns_of_one_plus_and_one_minus_i",
+   "path": "Chain/Theorems/Thm_APFSib_call_29_by_theorem_every_turn_is_a_rotation_and_the_two_senses_of_the_counters_forced_quarter_turn_are_the_turns_of_one_plus_and_one_minus_i.lean",
+   "sha256": "5c94a96832c074b37c35fd32a14e70a160216078713949ccce0c58c6ff4ebd4c",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Call 29 by theorem: every turn is a rotation, and the two senses of the counter's forced quarter turn are the turns of one plus i and one minus i",
+   "status": "PROVED (standard axioms). Of any Gaussian number and any pair of readings.",
+   "theorems": [
+    {
+     "name": "APFSib.TurnFromCounting.a_quarter_turn_of_a_number_is_a_half_turn_of_its_turn",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TurnFromCounting.every_turn_keeps_size",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TurnFromCounting.the_counters_quarter_turn_is_the_turn_of_one_minus_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TurnFromCounting.the_other_sense_is_the_turn_of_one_plus_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TurnFromCounting.the_turn_of_one_minus_i_is_minus_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TurnFromCounting.the_turn_of_one_plus_i_is_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TurnFromCounting.turnOf_eq",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFSib_clause_13_by_math_under_the_tube_form_no_record_weight_after_any_completion_carries_the_turn_of_a_places_loop_word_only_its_size_so_for_one_way_its_circle_is_a_common_phase",
    "path": "Chain/Theorems/Thm_APFSib_clause_13_by_math_under_the_tube_form_no_record_weight_after_any_completion_carries_the_turn_of_a_places_loop_word_only_its_size_so_for_one_way_its_circle_is_a_common_phase.lean",
    "sha256": "2e2d4b8df07a1f0a6919cf109e0ed28fd6b799b4ff421e7f242ff291ae708fac",
@@ -69509,6 +70755,96 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFSib_counting_by_halves_needs_memory_and_turns_now_and_next_by_a_quarter_and_the_square_roots_of_crossing_both_are_exactly_the_two_quarter_turns",
+   "path": "Chain/Theorems/Thm_APFSib_counting_by_halves_needs_memory_and_turns_now_and_next_by_a_quarter_and_the_square_roots_of_crossing_both_are_exactly_the_two_quarter_turns.lean",
+   "sha256": "c694c75345afd2228a4fa36bcf77e86dcc576459b9e645218fa4a3eb9f35a718",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Counting by halves needs memory and turns now and next by a quarter, and the square roots of crossing both are exactly the two quarter turns",
+   "status": "PROVED (standard axioms). Of any readings; no circuit is assumed.",
+   "theorems": [
+    {
+     "name": "APFSib.Counting.a_counter_by_halves_is_no_function_of_the_clock",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.Counting.a_counter_by_halves_turns_now_and_next_by_a_quarter",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.Counting.read_as_signs_crossing_both_multiplies_by_minus_one",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.Counting.read_as_signs_the_quarter_turn_multiplies_by_minus_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.Counting.stepping_by_the_quarter_turn_is_counting_by_halves",
+     "axioms": []
+    },
+    {
+     "name": "APFSib.Counting.the_clock_comes_back_in_two",
+     "axioms": []
+    },
+    {
+     "name": "APFSib.Counting.the_quarter_turn_comes_back_in_four",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.Counting.the_quarter_turn_holds_no_pair_still",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.Counting.the_quarter_turn_squared_crosses_both",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.Counting.the_square_roots_of_crossing_both_are_the_two_quarter_turns",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.Counting.two_quarter_turns_hold_no_pair_still",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFSib_every_branch_map_of_the_quarter_word_is_a_scalar_times_a_unitary_so_a_walks_monomial_frame_has_entries_of_one_size_and_keeps_the_resource_flat_with_unit_phases",
    "path": "Chain/Theorems/Thm_APFSib_every_branch_map_of_the_quarter_word_is_a_scalar_times_a_unitary_so_a_walks_monomial_frame_has_entries_of_one_size_and_keeps_the_resource_flat_with_unit_phases.lean",
    "sha256": "ca4c4637606a830769762880f0bb1464f3464d24b4fb8d4eaec323da47a557e1",
@@ -70201,13 +71537,15 @@
   {
    "module": "Theorems.Thm_APFSib_for_any_fragment_a_matrix_representation_of_its_effects_with_a_positive_unital_functional_for_each_state_gives_the_far_ends_sound_form_by_trace_duality",
    "path": "Chain/Theorems/Thm_APFSib_for_any_fragment_a_matrix_representation_of_its_effects_with_a_positive_unital_functional_for_each_state_gives_the_far_ends_sound_form_by_trace_duality.lean",
-   "sha256": "65bca684f4bb5d073200eecee3ac9d71c8f06f3295564e9cc8ce665bb5143ed0",
+   "sha256": "d18a4d9865a250c9cfbd0863bd0078ef3feac66d8eb1f45433228bd60306801f",
    "boards": [
     "Map"
    ],
    "entry_of": [
     "Map"
    ],
+   "title": "For any fragment, a matrix representation of its effects with a positive unital functional for each state gives the far end's sound form by trace duality",
+   "status": "PROVED (standard axioms). For any fragment, on one carrier of rank n. The last step of that theorem, not the theorem.",
    "theorems": [
     {
      "name": "APFSib.TraceDualityThm.a_functional_on_matrices_is_the_trace_against_its_matrix",
@@ -70255,13 +71593,15 @@
   {
    "module": "Theorems.Thm_APFSib_for_any_fragment_states_positive_and_unital_on_the_operator_system_extend_to_all_matrices_so_K2s_clauses_11_and_12_on_one_complex_block_give_the_far_ends_sound_form",
    "path": "Chain/Theorems/Thm_APFSib_for_any_fragment_states_positive_and_unital_on_the_operator_system_extend_to_all_matrices_so_K2s_clauses_11_and_12_on_one_complex_block_give_the_far_ends_sound_form.lean",
-   "sha256": "3e3c9c7536fc4c346ce2172eee2ff5450f182e4f0687cfb376f2338c38dfef4d",
+   "sha256": "f90d451f1c1b785e7175f847f4ccca2cbda215ccc7224107af92a478d8cf7080",
    "boards": [
     "Map"
    ],
    "entry_of": [
     "Map"
    ],
+   "title": "For any fragment, states positive and unital on the operator system extend to all matrices, so K2's clauses 11 and 12 on one complex block give the far end's sound form",
+   "status": "PROVED (standard axioms). Part A for any real vector space with a cone; parts B to D on complex matrices of rank n, one block.",
    "theorems": [
     {
      "name": "APFSib.StateExtension.a_positive_functional_on_a_subspace_holding_an_order_unit_extends_to_a_positive_functional",
@@ -73127,6 +74467,128 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFSib_the_circles_end_needs_only_respect_for_the_common_knock_when_walking_back_is_the_mirror_and_the_sense_or_a_walking_back_that_changes_something_must_stay",
+   "path": "Chain/Theorems/Thm_APFSib_the_circles_end_needs_only_respect_for_the_common_knock_when_walking_back_is_the_mirror_and_the_sense_or_a_walking_back_that_changes_something_must_stay.lean",
+   "sha256": "e93a958b19b3ea5d0a3065a21c3fa38c250e2576045a59be34bd0796b6cc9622",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The circle's end needs only respect for the common knock when walking back is the mirror; the sense, or a walking back that changes something, must stay",
+   "status": "PROVED (standard axioms). Proposed for landing; statement 4 is proposed as the circle's end of record.",
+   "theorems": [
+    {
+     "name": "APFSib.TheKnockRespected.a_crossing_keeping_sizes_under_the_knock_keeps_it_or_reverses_it",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.keeping_is_multiplication",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.not_dense_of_finite_range",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.reversing_is_multiplication_of_the_mirror",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.the_J3_example_meets_J3",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.the_J3_example_number",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.the_circle_is_infinite",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.the_circles_end_under_record_143_follows",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.the_circles_end_with_the_knock_respected_and_walking_back_the_mirror",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.the_real_part_link_does_not_respect_the_common_knock",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.the_turns_of_the_powers_are_dense",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.turnOf_intCast_mul",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.turnOf_pow",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKnockRespected.without_walking_back_that_changes_something_respect_for_the_knock_is_not_enough",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFSib_the_clean_gadget_every_branch_on_either_side_of_the_mark_through_any_links_a_unit_times_a_turn_about_the_third_axis_and_one_that_never_comes_back_from_a_free_coin",
    "path": "Chain/Theorems/Thm_APFSib_the_clean_gadget_every_branch_on_either_side_of_the_mark_through_any_links_a_unit_times_a_turn_about_the_third_axis_and_one_that_never_comes_back_from_a_free_coin.lean",
    "sha256": "1a534d7c268d1de3cf54b88bc6657d713225fda60d19db68af9bd0717315646a",
@@ -73252,6 +74714,84 @@
     },
     {
      "name": "APFSib.CleanGadget.the_four_rows_sum",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_the_closed_readout_quotient_a_score_null_space_kept_by_contexts_and_adjoints_is_an_adjoint_stable_two_sided_ideal_and_the_quotient_by_one_carries_the_adjoint_and_every_score",
+   "path": "Chain/Theorems/Thm_APFSib_the_closed_readout_quotient_a_score_null_space_kept_by_contexts_and_adjoints_is_an_adjoint_stable_two_sided_ideal_and_the_quotient_by_one_carries_the_adjoint_and_every_score.lean",
+   "sha256": "6b042faa91413d1366e3f79f43195299ce2dd568f809469a0fb75eabcd25f607",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The closed readout quotient: a score null space kept by contexts and adjoints is an adjoint-stable two-sided ideal, and the quotient by one carries the adjoint and every score",
+   "status": "PROVED (standard axioms). For any real algebra with an adjoint, and any family of scores.",
+   "theorems": [
+    {
+     "name": "APFSib.ReadoutQuotient.a_combination_of_scores_is_nought_where_every_score_is",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ReadoutQuotient.every_class_the_adjoint_keeps_has_a_representative_the_adjoint_keeps",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ReadoutQuotient.every_combination_of_differences_of_equivalent_elements_is_score_null",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ReadoutQuotient.every_score_that_is_nought_on_the_ideal_factors_through_the_quotient_in_one_way",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ReadoutQuotient.the_quotient_by_an_adjoint_stable_two_sided_ideal_carries_the_adjoint",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ReadoutQuotient.the_quotient_map_is_onto_and_its_kernel_is_the_ideal",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ReadoutQuotient.the_score_null_space_of_a_context_and_adjoint_saturated_family_is_an_adjoint_stable_two_sided_ideal",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ReadoutQuotient.the_two_null_spaces_are_equal_exactly_when_the_scores_separate_the_classes",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -73727,7 +75267,7 @@
   {
    "module": "Theorems.Thm_APFSib_the_far_ends_sound_form_asks_for_no_complex_theory_for_any_fragment_a_representation_by_real_symmetric_matrices_gives_items_i_to_iv",
    "path": "Chain/Theorems/Thm_APFSib_the_far_ends_sound_form_asks_for_no_complex_theory_for_any_fragment_a_representation_by_real_symmetric_matrices_gives_items_i_to_iv.lean",
-   "sha256": "25fd8cf5ea03b669e04cb66fac76a0a5ed1139bfd4f25de92759c64290a6cf89",
+   "sha256": "899ac6d5f3e0c87f5bfe9897925c5c0ff69b90cdd6f1f0d7493e235305b99cae",
    "boards": [
     "Map"
    ],
@@ -73735,7 +75275,7 @@
     "Map"
    ],
    "title": "For any fragment, a representation by real symmetric matrices gives the far end's sound form, items (i) to (iv)",
-   "status": "SUPPLIED hypotheses, for any fragment. Nothing here is a world. A check on what the sound form asks.",
+   "status": "PROVED (standard axioms). Supplied hypotheses, for any fragment; nothing here is a world.",
    "theorems": [
     {
      "name": "APFSib.RealMeetsSound.a_real_symmetric_matrix_of_form_at_least_nought_read_as_complex_is_positive",
@@ -73747,6 +75287,69 @@
     },
     {
      "name": "APFSib.RealMeetsSound.for_any_fragment_a_representation_by_real_symmetric_matrices_gives_the_far_ends_sound_form",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_the_four_ends_on_families_with_no_member_repeated_the_number_sum_one_drawing_K3_at_a_place_and_the_fields_end_so_call_24_is_not_reached",
+   "path": "Chain/Theorems/Thm_APFSib_the_four_ends_on_families_with_no_member_repeated_the_number_sum_one_drawing_K3_at_a_place_and_the_fields_end_so_call_24_is_not_reached.lean",
+   "sha256": "7957d4519cc5a3043aec7ece7d23223fe5d0f14e2eb2c407227b52faed450efc",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The four ends on families with no member repeated: the number sum, one drawing, K3 at a place and the field's end; so call 24 is not reached",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.NoRepeats.a_familys_number_is_its_members_sum",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.NoRepeats.every_member_knocked_knocks_the_drawing",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.NoRepeats.families_with_one_drawing_are_one_in_the_sentences_scope",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.NoRepeats.k3s_end_at_a_place_in_the_sentences_scope",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.NoRepeats.the_drawing_is_row_809s_drawing_of_its_list",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.NoRepeats.the_fields_end_under_call_8_and_record_107",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -73849,6 +75452,38 @@
     },
     {
      "name": "APFSib.Fragment.fragment_meets_the_step_laws_whose_misses_turn_by_any_unitary",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_the_grids_end_holds_without_ruling_A_the_rule_at_each_place_is_named_by_no_other_premise_and_not_in_the_conclusion_so_its_premise_does_no_work",
+   "path": "Chain/Theorems/Thm_APFSib_the_grids_end_holds_without_ruling_A_the_rule_at_each_place_is_named_by_no_other_premise_and_not_in_the_conclusion_so_its_premise_does_no_work.lean",
+   "sha256": "2f0b02951c0fec9c6fd7c0990839fd3c0d764e5fb87578aa04065b356d43181f",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The grid's end holds without ruling A: the rule at each place is named by no other premise and is not in the conclusion, so its premise does no work",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.GridWithoutRulingA.the_grids_end_with_ruling_A_follows",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.GridWithoutRulingA.the_places_the_runs_reach_are_the_grid_without_ruling_A",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -81213,6 +82848,94 @@
     },
     {
      "name": "APFSib.JointBridge.vec_ix",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_under_record_144_the_exchange_of_two_rings_is_their_heading_turn_then_the_first_knocked_twice_so_the_ring_knocks_and_heading_turns_generate_every_complex_map",
+   "path": "Chain/Theorems/Thm_APFSib_under_record_144_the_exchange_of_two_rings_is_their_heading_turn_then_the_first_knocked_twice_so_the_ring_knocks_and_heading_turns_generate_every_complex_map.lean",
+   "sha256": "710041bbd024e8b90642cd74befb799971afabe05b3a689a2740597e8c022306",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "Under record 144, the exchange of two rings is their heading turn then the first ring knocked twice, so the ring knocks and heading turns generate every complex map",
+   "status": "PROVED (standard axioms). On the place's number on n held rings.",
+   "theorems": [
+    {
+     "name": "APFSib.HeadingTurn.D_memH",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.HeadingTurn.H_memH",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.HeadingTurn.P_mul",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.HeadingTurn.P_one",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.HeadingTurn.every_exchange_of_rings_is_in_the_algebra_of_knocks_and_heading_turns",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.HeadingTurn.swap_memH",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.HeadingTurn.the_exchange_of_two_rings_is_their_heading_turn_then_the_first_knocked_twice",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.HeadingTurn.the_heading_turn_of_rings_0_and_1_is_the_turn_of_headings",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.HeadingTurn.the_knocks_and_heading_turns_generate_every_complex_map",
      "axioms": [
       "Classical.choice",
       "Quot.sound",

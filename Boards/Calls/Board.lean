@@ -1,12 +1,14 @@
 /-
 Board Calls: imports the end modules of this whiteboard. `lake build Boards.Calls.Board` builds exactly its chain.
-The seven ends of record at the builder's BASIS version 44 (9 December 2026): row 562 (one tally and K3's end at a
-place, in the installed sentence's own scope: families that keep no record of their members), row 528 (the members'
-sum), row 561 (the field, without call 26), row 529 (the grid on the places the runs reach), row 559 (K2's end under
-record 145) and row 550 (the circle under record 143: crossings as maps of the calculus and J3 as ruled). With them:
-the earlier forms in row 528 and row 532 (K2 in the scope of 16 November 19:24); row 530 (worlds and need); rows 538
-and 540 (one tally, K3 and the grid on the original occupant); row 541 (gauge: loops and frames); row 542 (a family is
-a superposition).
+The ends of record at the builder's BASIS version 53 (11 December 2026): row 814 (four ends on families with no member
+repeated: the members' sum, one drawing, K3's end at a place, and the field), row 877 (the grid's end without ruling
+A), row 880 (the circle's end with the knock respected and walking back the mirror, R 177), and rows 745 to 752 (K2's
+readout on n rings, K2's end of record in row 559's place by R 166: its clauses 7, 9, 10 and 11, the closed readout
+quotient, and the heading turn under record 144). With them, the forms they stand beside: row 562 (one tally and K3's
+end in the installed sentence's own scope), row 528 (the members' sum), row 561 (the field without call 26), row 529
+(the grid on the places the runs reach), row 550 (the circle under record 143), row 559 (K2 under record 145) and row
+532 (K2 in the scope of 16 November 19:24); row 530 (worlds and need); rows 538 and 540 (one tally, K3 and the grid on
+the original occupant); row 541 (gauge: loops and frames); row 542 (a family is a superposition).
 See README.md in this folder for the files and their sha256.
 -/
 import Theorems.Thm_APFOccupant_the_ends_at_a_place_and_at_the_field_hold_for_contexts_of_any_number_of_held_rings_so_no_end_needs_two
@@ -21,3 +23,14 @@ import Theorems.Thm_APFOccupant_against_gauge_and_quantum_form_a_loops_number_is
 import Theorems.Thm_APFPaper5_K2_under_record_145_a_hold_is_the_knocks_moments_superposed_left_as_it_is_by_its_step_each_mark_beside_its_reverse_so_it_keeps_no_record_and_19_24_follows
 import Theorems.Thm_APFOccupant_every_ring_at_a_place_is_held_follows_from_a_context_is_held_rings_and_a_place_is_the_family_of_contexts_at_a_point_the_fields_end_without_call_26
 import Theorems.Thm_APFOccupant_the_ends_at_one_tally_and_at_K3_in_the_installed_sentences_own_scope_families_that_keep_no_record_of_their_members
+import Theorems.Thm_APFSib_the_four_ends_on_families_with_no_member_repeated_the_number_sum_one_drawing_K3_at_a_place_and_the_fields_end_so_call_24_is_not_reached
+import Theorems.Thm_APFSib_the_grids_end_holds_without_ruling_A_the_rule_at_each_place_is_named_by_no_other_premise_and_not_in_the_conclusion_so_its_premise_does_no_work
+import Theorems.Thm_APFSib_the_circles_end_needs_only_respect_for_the_common_knock_when_walking_back_is_the_mirror_and_the_sense_or_a_walking_back_that_changes_something_must_stay
+import Theorems.Thm_APFSib_K2_clause_10_derived_on_the_occupant_the_readout_algebra_is_spanned_by_runs_of_its_own_moves_and_every_reading_of_every_effect_is_a_record
+import Theorems.Thm_APFSib_K2_clause_10_under_record_153_every_states_reading_of_every_effect_is_a_record_of_the_number_and_numbers_records_read_alike_give_every_reading_alike
+import Theorems.Thm_APFSib_K2_clause_11_on_n_rings_states_determine_the_order_an_effect_every_state_reads_between_nought_and_its_size_lies_between_nought_and_the_unit_and_measurements_are_sound
+import Theorems.Thm_APFSib_K2_clause_7_on_n_rings_two_runs_are_told_apart_by_a_completed_context_exactly_when_they_differ_by_more_than_a_common_phase_and_states_alone_do_not_separate
+import Theorems.Thm_APFSib_K2_clause_9_on_n_rings_the_unit_is_the_certain_effect_every_state_at_a_number_of_size_one_reads_it_as_one_and_it_is_the_only_self_adjoint_effect_read_as_every_states_size
+import Theorems.Thm_APFSib_K2_readout_end_on_n_rings_the_closed_readout_quotient_has_kernel_nought_the_readout_algebra_is_every_complex_map_and_its_adjoint_is_walking_back
+import Theorems.Thm_APFSib_K2_readout_on_n_rings_the_adjoint_of_a_runs_matrix_is_its_walk_back_the_two_ended_scores_are_phase_blind_context_and_adjoint_saturated_and_separate_so_the_null_space_is_nought
+import Theorems.Thm_APFSib_under_record_144_the_exchange_of_two_rings_is_their_heading_turn_then_the_first_knocked_twice_so_the_ring_knocks_and_heading_turns_generate_every_complex_map

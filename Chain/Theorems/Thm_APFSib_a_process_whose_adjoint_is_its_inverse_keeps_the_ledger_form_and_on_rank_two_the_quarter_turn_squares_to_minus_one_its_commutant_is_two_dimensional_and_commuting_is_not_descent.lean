@@ -1,35 +1,22 @@
 /-
-APFSib.RankTwoCarrier. Draft, not gated, not reviewed. Sib, session EthanBrooke-01WrrBvt, 2026-12-03.
-
-On whose word: the author, 05:53 Pacific, "Proceed", to this seat's line: "the descent (piece 7 on the map,
-short algebra), and read K3 the way I read K2."
-
-Source: Paper 5 Supplement v7.33.
-- Lines 1660 to 1671, "Reversible ledger isometry": a represented coherent loop whose ledger adjoint is its
-  inverse keeps the ledger form.
-- Lines 1686 to 1705, "Effective local Held-circle holonomy": the quarter-turn squares to minus the
-  identity and its ledger adjoint is its negative.
-- Lines 1798 to 1806: "the full real commutant" of the quarter-turn.
-- Lines 2033 to 2039, "Commutation is not descent": the real scalars commute with the quarter-turn on the
-  plane but do not contain it.
-
-What is here, with the dot product as the ledger form.
-1. In any rank: a real matrix whose transpose is its inverse keeps the dot product.
-2. On the plane: the quarter-turn squares to minus one, and its transpose is its negative.
-3. On the plane: a matrix commutes with the quarter-turn exactly when it is a real multiple of the unit
-   plus a real multiple of the quarter-turn.
-4. On the plane: a matrix whose transpose is its inverse and whose determinant is one is such a
-   combination, with the two squares summing to one. So it commutes with the quarter-turn.
-5. On the plane: every real scalar commutes with the quarter-turn, and no real scalar is the quarter-turn.
-   So the descent cannot do without the J-module closure.
-
-What is not here. The circle theorem itself: that the image of the coherent loops is the whole rotation
-group. The Supplement gets that from connectedness, faithfulness and a Lie condition, with a named import.
-4 says only what each rotation is, not that every rotation occurs. That a fragment's carrier is the plane:
-that is clause 13. That the ledger form on the carrier is the dot product in some basis.
-
-No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
-derived. No claim that K1 to K5, or any of their clauses, is discharged.
+APF Foundation Ledger — theorem node (Sib, 2026-12-03; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_a_process_whose_adjoint_is_its_inverse_keeps_the_ledger_form_and_on_rank_two_the_quarter_turn_squares_to_minus_one_its_commutant_is_two_dimensional_and_commuting_is_not_descent
+title: A process whose adjoint is its inverse keeps the ledger form; on rank two the quarter-turn squares to minus one, its commutant is two-dimensional, and commuting is not descent
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: the author to Sib, 2026-12-03 05:53 Pacific ("Proceed"), for the descent (piece 7) and K3. Paper 5
+ Supplement v7.33, lines 1660 to 1671 (reversible ledger isometry), 1686 to 1705 (held-circle holonomy),
+ 1798 to 1806 (the real commutant) and 2033 to 2039 (commutation is not descent).
+status: PROVED (standard axioms). On real matrices, with the dot product as the ledger form.
+statement: (1) In any rank, a real matrix whose transpose is its inverse keeps the dot product. On the plane:
+ (2) the quarter-turn squares to minus one and its transpose is its negative; (3) a matrix commutes with the
+ quarter-turn exactly when it is a real multiple of the unit plus a real multiple of the quarter-turn; (4) a
+ matrix whose transpose is its inverse and whose determinant is one is such a combination, with the two
+ squares summing to one; (5) every real scalar commutes with the quarter-turn and none is the quarter-turn.
+note: Not here: the circle theorem (that every rotation occurs); that a fragment's carrier is the plane
+ (clause 13); that the ledger form is the dot product in some basis.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Mathlib.LinearAlgebra.Matrix.Notation
 import Mathlib.LinearAlgebra.Matrix.Determinant.Basic

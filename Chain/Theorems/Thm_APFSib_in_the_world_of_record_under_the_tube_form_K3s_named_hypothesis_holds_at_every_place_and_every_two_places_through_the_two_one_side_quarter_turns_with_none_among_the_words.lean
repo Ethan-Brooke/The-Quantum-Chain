@@ -1,7 +1,9 @@
 /-
-APF Foundation Ledger — theorem node DRAFT (session EthanBrooke-01WrrBvt, Sib, 2026-12-03; not gated, not reviewed)
-name: APFSib_in_the_world_of_record_under_the_tube_form_K3s_named_hypothesis_holds_through_the_two_one_side_quarter_turns
+APF Foundation Ledger — theorem node (Sib, 2026-12-03; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_in_the_world_of_record_under_the_tube_form_K3s_named_hypothesis_holds_at_every_place_and_every_two_places_through_the_two_one_side_quarter_turns_with_none_among_the_words
 title: In the world of record under the tube form, K3's named hypothesis holds at every place and at every two places, through the two one-side quarter-turns, with no quarter-turn among the world's words
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
 source: CONSULTED FIRST. The author, to Sib, 2026-12-03 06:45 Pacific: "Proceed". The builder's file of 27 November,
  Thm_APFOne_under_the_tube_form_the_common_quarter_turn_comes_from_six_ticks_read_back_to_either_side_so_clauses_4_and_21_hold_from_the_worlds_own_words:
  the quarter-turn is a real combination of the six ticks read back to each side and of the makings, and with the
@@ -13,8 +15,8 @@ statement: in words. At every place, and with the first way at any place and the
  quarter-turn on the first way's side with the axis and the unit on the other side, and the same with the sides
  exchanged, both lie in the real algebra of the world's words read by makings, with the common quarter-turn
  left off the list. So K3's named hypothesis holds of that algebra's inclusion and the common quarter-turn.
-note: No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that
- Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+note: No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Theorems.Thm_APFOne_under_the_tube_form_clauses_9_11_and_30_to_32_at_every_place_and_every_two_places_and_clause_22_the_observable_action_is_faithful_up_to_a_common_factor
 import Theorems.Thm_APFSib_J_module_closure_from_the_arms_two_represented_one_arm_quarter_turns_add_up_to_the_quarter_turn_and_one_so_K3s_named_hypothesis_holds_with_no_closure_premise

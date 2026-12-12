@@ -1,5 +1,5 @@
 /-
-APF Foundation Ledger — theorem node DRAFT (session EthanBrooke-01WrrBvt, Sib, 2026-12-06; not gated, not reviewed)
+APF Foundation Ledger — theorem node (Sib, 2026-12-06; master header 2026-12-10; not gated, not reviewed)
 name: APFSib_Laws_of_Form_Chapters_2_to_5_the_canons_that_are_mathematics_theorems_5_to_7_each_stated_theorem_8_in_its_stronger_form_and_the_two_rules_of_the_algebra_on_readings_named
 title: Laws of Form, Chapters 2 to 5: the canons that are mathematics, each of the procedural theorems 5 to 7
  stated, the eighth in its stronger form, and the two rules of the algebra. On readings named
@@ -53,15 +53,17 @@ note: What is not typed, and why. The first canon (a sign is used only as allowe
  reference and awareness. The namings of Chapter 2 and the initials of Chapters 3 and 5 are the archive's
  definitions and their constructors, and are not statements. Rule 2 is typed for a variable of literal form,
  as the text uses it; the wider licence the rule's wording grants, a variable expression not of literal
- form, is not typed. The sentence after the fourth canon, that every arrangement will simplify and that
- every way of simplifying it ends in one simple expression, is statement 2. No lane. No claim
- that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim
- that K1 to K5, or any of their clauses, is discharged.
+ form, is not typed. Statement 2 is existence and uniqueness of a reachable simple expression: every form simplifies to the
+ mark or the void, and to exactly one of them. It is not the sentence after the fourth canon read as
+ termination: that every way of simplifying an arrangement ends, and ends there, is not typed (Auditor 063;
+ header narrowed 2026-12-11, proofs unchanged).
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Definitions.Def_APFSib_TheNumberOfCrossesInAFormOfLawsOfForm
 import Definitions.Def_LawsOfForm_Canonical
 import Theorems.Thm_LawsOfForm_every_form_calculates_to_the_mark_or_the_void_so_its_value_is_forced_by_the_two_initials_up_to_which_side_is_called_marked_and_nor2_settle_and_eval_follow
-import Theorems.Thm_LawsOfForm_algebraic_completeness
+import Theorems.Thm_LawsOfForm_the_primary_algebra_is_complete_two_expressions_are_equal_in_it_exactly_when_they_read_alike_at_every_valuation_the_archives_proof_carried_in_under_call_38
 
 set_option autoImplicit false
 

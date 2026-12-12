@@ -1,33 +1,25 @@
 /-
-APFSib.TraceDualityThm. Draft, not gated, not reviewed. Sib, session EthanBrooke-01WrrBvt, 2026-12-02.
-
-On whose word: the author, 22:27 Pacific, "proceed", to this seat's line on typing, for any fragment,
-the soundness statement of Paper 5.
-
-THIS IS THE LAST STEP OF THAT THEOREM, NOT THE THEOREM. Paper 5 Supplement v7.33, "Ledger-complete
-finite-fragment quantum soundness", ends: "S6 with positive operator-system extension gives density
-representations and Born probabilities", by its "Physical-state density extension": "Finite trace duality
-then gives the density operator". That step is typed here for any fragment, on one carrier of rank n.
-
-What is here. A helper first: the trace of a product of two matrices as a sum over both indices.
-1. A linear functional on the matrices of rank n is the trace against its matrix.
-2. The matrix with entries v a times the conjugate of v b is positive.
-3. THE STEP. Take any fragment. Suppose its effects are given matrices of rank n that are positive
-   contractions, the effects of each measurement sum to one, and each state has a linear functional on all
-   the matrices of rank n that respects the conjugate transpose, has a real part at least nought on every
-   positive matrix, takes the unit to one, and gives the fragment's weight on each effect. Then the fragment
-   has the far end's sound form: items (i) to (iv), with each state's density matrix the functional's own.
-
-What is not here. None of the 32 clauses is a hypothesis: the hypotheses are what the clauses must first
-give. The carrier is one block, not a sum of blocks. The functional is taken on all the matrices: its
-extension from the effects' span is not typed. That a positive functional respects the conjugate transpose
-is asked, not proved. The step turns back: a fragment with the sound form has such functionals, each the
-trace against its density matrix, so the step adds no content beyond the change of form; that converse is
-not typed here. Items (v) and (vi) are not touched. Nothing is derived from the inputs.
-
-No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
-derived. No claim that K1 to K5, or any of their clauses, is discharged. Nothing here says a weight is a
-probability.
+APF Foundation Ledger — theorem node (Sib, 2026-12-02; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_for_any_fragment_a_matrix_representation_of_its_effects_with_a_positive_unital_functional_for_each_state_gives_the_far_ends_sound_form_by_trace_duality
+title: For any fragment, a matrix representation of its effects with a positive unital functional for each state gives the far end's sound form by trace duality
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: the author to Sib, 2026-12-02 22:27 Pacific ("proceed"), to type Paper 5's soundness statement for
+ any fragment. Paper 5 Supplement v7.33, "Ledger-complete finite-fragment quantum soundness", its last step
+ by "Physical-state density extension" (finite trace duality).
+status: PROVED (standard axioms). For any fragment, on one carrier of rank n. The last step of that theorem,
+ not the theorem.
+statement: (1) A linear functional on the complex matrices of rank n is the trace against its matrix. (2) The
+ matrix with entries v a times the conjugate of v b is positive. (3) If a fragment's effects are positive
+ contraction matrices of rank n, each measurement's effects sum to one, and each state has a linear
+ functional on all the matrices that respects the conjugate transpose, has real part at least nought on
+ positive matrices, takes the unit to one and gives the fragment's weight on each effect, then the fragment
+ has the far end's sound form, items (i) to (iv), each state's density matrix being its functional's.
+note: None of the 32 clauses is a hypothesis. One block, not a sum of blocks. The functional is asked on all
+ the matrices; its extension from the effects' span is the companion state-extension theorem. Items (v) and
+ (vi) are not touched. Nothing here says a weight is a probability.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Definitions.Def_APFSib_TheMatrixOfALinearFunctionalOnMatricesReadOffItsValuesOnTheMatrixUnits
 import Definitions.Def_APFTarget_TheFarEndPaper5sSoundFragmentAndItsFourSaturationConditionsAsNamedFurtherKs

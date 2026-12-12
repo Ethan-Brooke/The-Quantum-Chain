@@ -1,5 +1,5 @@
 /-
-APF Foundation Ledger — theorem node DRAFT (session EthanBrooke-01WrrBvt, Sib, 2026-12-07; not gated, not reviewed)
+APF Foundation Ledger — theorem node (Sib, 2026-12-07; master header 2026-12-10; not gated, not reviewed)
 name: APFSib_step_1a_on_the_ring_what_tells_two_families_of_one_number_apart_is_no_count_and_member_kept_records_are_such_a_reading_and_fix_B01_as_written
 title: Step 1a. On the ring, what tells two families of one number apart is no count; member-kept records are
  such a reading, and on held rings they fix B01 as written
@@ -29,8 +29,9 @@ note: What it shows, for route 1. On the chain's own families, there are exactly
  B01 as written. So the families end turns on which records a family keeps, which is call 48 put as a fact
  about records rather than about B01's wording. WHAT IT DOES NOT SHOW. That a family keeps, or does not keep,
  member records: that is the choice the author's call 48 makes. That keeping one is paid for (1b, the
- builder's). Many places. No lane. No claim that the transfer is forced, that the carrier gap is closed or
- narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+ builder's). Many places.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Definitions.Def_APFSib_MemberKeptRecordsOnTheRingEachHeldRingsCommittedRecordProfileAtItsPairKeptMemberByMember
 import Theorems.Thm_APFClosedWorld_record_class_with_member_kept_records_call_7_is_closure_member_by_member_but_two_families_of_one_number_are_then_not_one_so_the_families_end_needs_the_counts

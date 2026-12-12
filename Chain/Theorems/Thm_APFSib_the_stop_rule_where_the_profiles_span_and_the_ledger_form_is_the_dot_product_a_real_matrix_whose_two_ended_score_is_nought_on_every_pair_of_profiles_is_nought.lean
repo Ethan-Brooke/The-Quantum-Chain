@@ -1,29 +1,21 @@
 /-
-APFSib.StopRule. Draft, not gated, not reviewed. Sib, session EthanBrooke-01WrrBvt, 2026-12-02.
-
-On whose word: the author, 23:12 Pacific, "Proceed - let's get as far on k2 as we can on this pass".
-
-Source: Paper 5 Supplement v7.33, lines 943 to 951, "Tomographic stop rule": if the closed-context
-algebra is an algebra of operators on the profile space, "the ledger form is nondegenerate, and the
-admissible preparation and terminal-test profiles span" the space, "then a process whose two-ended score
-vanishes in every context is the zero operator."
-
-What is here, on real matrices with the dot product as the ledger form.
-1. If the preparation profiles span and the test profiles span, a matrix whose two-ended score is nought
-   on every preparation and every test is nought. The Supplement asks the score to vanish in every
-   context; here it is asked with no context around the process, which is less, so the theorem says more.
-2. So two matrices with the same two-ended score on every preparation and test are the same matrix.
-
-What this gives K2 in the represented architecture, where the closed-context algebra is an algebra of
-matrices: the readout kernel is nought. Clause 8 (the scores separate) and clause 7 (b) (a record-null
-direction is quotient-null) then hold by this theorem, and the quotient of clause 6 is the algebra itself.
-
-What is not here. That the represented architecture is the declared one of clause 4: that is the author's
-reading. That the profiles span: here it is a hypothesis. A basis in which the ledger form is the dot
-product is taken as given.
-
-No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
-derived. No claim that K1 to K5, or any of their clauses, is discharged.
+APF Foundation Ledger — theorem node (Sib, 2026-12-02; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_the_stop_rule_where_the_profiles_span_and_the_ledger_form_is_the_dot_product_a_real_matrix_whose_two_ended_score_is_nought_on_every_pair_of_profiles_is_nought
+title: The stop rule: where the profiles span and the ledger form is the dot product, a real matrix whose two-ended score is nought on every pair of profiles is nought
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: the author to Sib, 2026-12-02 23:12 Pacific ("Proceed - let's get as far on k2 as we can on this
+ pass"). Paper 5 Supplement v7.33, lines 943 to 951, "Tomographic stop rule".
+status: PROVED (standard axioms). On real matrices with the dot product as the ledger form.
+statement: (1) If the preparation profiles span and the test profiles span, a matrix whose two-ended score is
+ nought on every preparation and test is nought (asked with no context around the process, which is less than
+ the Supplement asks). (2) So two matrices with the same two-ended score on every preparation and test are
+ the same matrix.
+note: In the represented architecture this makes the readout kernel nought, so clause 8 and clause 7 (b) hold
+ and clause 6's quotient is the algebra itself. That the represented architecture is the declared one of
+ clause 4 is the author's reading. That the profiles span is a hypothesis.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Mathlib.LinearAlgebra.Matrix.DotProduct
 import Mathlib.LinearAlgebra.Span.Basic

@@ -1,15 +1,20 @@
 /-
-APF Foundation Ledger — theorem node DRAFT (session EthanBrooke-01WrrBvt, Sib, 2026-12-03; not gated, not reviewed)
-name: APFSib_the_far_ends_sound_form_asks_for_no_complex_theory
+APF Foundation Ledger — theorem node (Sib, 2026-12-03; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_the_far_ends_sound_form_asks_for_no_complex_theory_for_any_fragment_a_representation_by_real_symmetric_matrices_gives_items_i_to_iv
 title: For any fragment, a representation by real symmetric matrices gives the far end's sound form, items (i) to (iv)
-status: SUPPLIED hypotheses, for any fragment. Nothing here is a world. A check on what the sound form asks.
-statement: in words. A real symmetric matrix whose form is at least nought on every real vector, read as a
- complex matrix, is positive in the far end's sense. So, for any fragment: if its effects are real symmetric
- matrices with form between nought and the squared length, its states real symmetric matrices of form at least
- nought and trace one, each measurement's effects sum to one, and the world's weight is the trace of the
- product, then the fragment meets the far end's sound form. No quarter-turn is asked.
-note: No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that
- Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: Sib, 2026-12-03, a check on what the far end's sound form asks. Paper 5 Supplement v7.33, the far
+ end's sound form, items (i) to (iv).
+status: PROVED (standard axioms). Supplied hypotheses, for any fragment; nothing here is a world.
+statement: A real symmetric matrix whose form is at least nought on every real vector is positive in the far
+ end's sense when read as a complex matrix. So if a fragment's effects are real symmetric matrices with form
+ between nought and the squared length, its states real symmetric matrices of form at least nought and
+ trace one, each measurement's effects sum to one, and the weight is the trace of the product, the fragment
+ meets the far end's sound form. No quarter-turn is asked.
+note: A check: the sound form alone does not ask for complex structure.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Definitions.Def_APFTarget_TheFarEndPaper5sSoundFragmentAndItsFourSaturationConditionsAsNamedFurtherKs
 import Mathlib.Data.Complex.BigOperators

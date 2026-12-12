@@ -1,21 +1,17 @@
 /-
-APFSib.TieRuleGeneralThm. Draft, not gated, not reviewed. Sib, session EthanBrooke-01WrrBvt, 2026-12-02.
-
-On whose word: the author, 22:14 Pacific, call B as advised. The definitions are in
-Def_APFSib_TheTieRuleInGeneralACandidateWithTwoSidesIsATieWhenTurnsOfTwoWaysExchangeItsSidesAndAMemberOfAWayWhenOnlyThatWaysTurnsDo.
-
-What is here, of the tie rule typed in general. Each holds of any states, ways, turns and candidate.
-
-1. No candidate is both a tie and a member of a way.
-2. A member has one way: a candidate that is a member of two ways has them the same.
-3. A two-valued reading is exchanged by a map exactly when the map turns it over. That is the condition
-   B07b's own theorems on the spine put on a symmetry: the reading after the map is the other value.
-
-What is not here: that every candidate is a tie or a member. That is a fact of a world, not of the rule.
-Nothing is said of a price, and nothing is derived from the inputs.
-
-No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
-derived. No claim that K1 to K5, or any of their clauses, is discharged.
+APF Foundation Ledger — theorem node (Sib, 2026-12-02; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_the_tie_rule_in_general_no_candidate_is_both_a_tie_and_a_member_a_member_has_one_way_and_a_two_valued_reading_is_exchanged_exactly_when_it_is_turned_over
+title: The tie rule in general: no candidate is both a tie and a member, a member has one way, and a two-valued reading is exchanged exactly when it is turned over
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: the author to Sib, 2026-12-02 22:14 Pacific, call B as advised.
+status: PROVED (standard axioms). Of any states, ways, turns and candidate.
+statement: (1) No candidate is both a tie and a member of a way. (2) A candidate that is a member of two ways has
+ them the same. (3) A two-valued reading is exchanged by a map exactly when the map turns it over.
+note: Not here: that every candidate is a tie or a member, a fact of a world, not of the rule. Nothing is said
+ of a price.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Definitions.Def_APFSib_TheTieRuleInGeneralACandidateWithTwoSidesIsATieWhenTurnsOfTwoWaysExchangeItsSidesAndAMemberOfAWayWhenOnlyThatWaysTurnsDo
 

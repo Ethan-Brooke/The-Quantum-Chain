@@ -1,25 +1,20 @@
 /-
-APFSib.PairMakingThm. Draft, not gated, not reviewed. Sib, session EthanBrooke-01WrrBvt, 2026-12-02.
-
-On whose word: the author, 22:01 Pacific, "tee up calls". Call 90 (5e) asks whether the making of a tie is a
-perturbation of a way's own side. His rule of 2 December: "We don't need ruling when math will do."
-
-What is here, on the tied grid of Paper 6, for every field, every place and every side.
-
-1. A MAKING OF THE PAIR OPENS NO SIDE OF EITHER WAY. After a making of the mark of the pair at a place, a side
-   of a way can be gained only at that place, and only if it could be gained there before.
-2. SO IT TURNS NO WAY THAT IS ON A SIDE. If the making can run, and a way's other side is shut at the place,
-   then after the making that way is wholly at the place on its side: its side is open there, its other side
-   is shut there, and no side of it is open anywhere else.
-
-A making of the pair may shut a side of a way. It never opens one.
-
-What is not here: the word of the tied grid is not assembled; these are the acts of its fragments on the field.
-Nothing is said of the records kept, of the links of the tube form, or of any declared form of the inputs. The
-tied grid is a supplied world.
-
-No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
-derived. No claim that K1 to K5, or any of their clauses, is discharged.
+APF Foundation Ledger — theorem node (Sib, 2026-12-02; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_on_the_tied_grid_a_making_of_the_mark_of_the_pair_opens_no_side_of_either_way_so_a_way_with_one_side_shut_at_the_place_is_wholly_there_on_the_other_after_it
+title: On the tied grid, a making of the mark of the pair opens no side of either way, so a way with one side shut at the place is wholly there on the other after it
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: the author to Sib, 2026-12-02 22:01 Pacific ("tee up calls"), call 90 (5e), and his rule of that day:
+ "We don't need ruling when math will do."
+status: PROVED (standard axioms). On the tied grid of Paper 6, a supplied world, for every field, place and
+ side.
+statement: (1) After a making of the mark of the pair at a place, a side of a way can be gained only at that place,
+ and only if it could be gained there before. (2) If the making can run and a way's other side is shut at the
+ place, after it that way is wholly at the place on its side.
+note: A making of the pair may shut a side of a way; it never opens one. The word of the tied grid is not
+ assembled; these are the acts of its fragments on the field.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Definitions.Def_APFPaper6_TheMarkOfThePair
 

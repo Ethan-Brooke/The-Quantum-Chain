@@ -1,5 +1,5 @@
 /-
-APF Foundation Ledger — definition node DRAFT (session EthanBrooke-01WrrBvt, Sib, 2026-12-06; not gated, not reviewed)
+APF Foundation Ledger — definition node (Sib, 2026-12-06; master header 2026-12-10; not gated, not reviewed)
 name: APFSib_TheNumberOfCrossesInAFormOfLawsOfForm
 title: The number of crosses in a form of Laws of Form
 inputs_revision: 2026-11-28.1
@@ -13,8 +13,8 @@ status: A definition only. No theorem. Used by this seat's file on Chapters 2 to
  step never adds a cross, so the steps back named by the fifth canon are not simplifying steps.
 statement: crosses a is the number of crosses written in the form a: none in the blank, one more than its
  content for a cross, and the sum for two forms side by side.
-note: No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born
- is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+note: No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Definitions.Def_LawsOfForm_Arithmetic
 

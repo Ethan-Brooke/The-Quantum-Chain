@@ -1,19 +1,19 @@
 /-
-APFSib.TraceDuality. Draft, not gated, not reviewed. Sib, session EthanBrooke-01WrrBvt, 2026-12-02.
-
-On whose word: the author, 22:27 Pacific, "proceed", to this seat's line "type that statement, with the 32
-clauses as hypotheses on a fragment and the far end as the conclusion, and read it against the Supplement.
-Then try the proof and report the clause where it stops."
-
-One name, for the last step of Paper 5's soundness theorem (Supplement v7.33, "Physical-state density
-extension": "Finite trace duality then gives the density operator").
-
-dualOf: the matrix of a linear functional on the matrices of rank n, read off its values on the matrix units.
-
-A definition. Nothing here is a world, and nothing is derived from the inputs.
-
-No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
-derived. No claim that K1 to K5, or any of their clauses, is discharged.
+APF Foundation Ledger — definition node (Sib, 2026-12-02; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_TheMatrixOfALinearFunctionalOnMatricesReadOffItsValuesOnTheMatrixUnits
+title: The matrix of a linear functional on the matrices of rank n, read off its values on the matrix units
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: the author to Sib, 2026-12-02 22:27 Pacific ("proceed"), to type Paper 5's soundness statement
+ for any fragment. Paper 5 Supplement v7.33, "Physical-state density extension": finite trace duality gives
+ the density operator. This is the name used in that last step.
+status: SUPPLIED definition. Nothing here is an input or a world.
+statement: dualOf f: for a linear functional f on the complex matrices of rank n, the matrix whose entry at
+ (a, b) is f read at the matrix unit (b, a).
+note: One name for the trace-duality step, used by the theorem on a matrix representation of a fragment's
+ effects.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Mathlib.Data.Complex.Basic
 import Mathlib.Data.Matrix.Basis

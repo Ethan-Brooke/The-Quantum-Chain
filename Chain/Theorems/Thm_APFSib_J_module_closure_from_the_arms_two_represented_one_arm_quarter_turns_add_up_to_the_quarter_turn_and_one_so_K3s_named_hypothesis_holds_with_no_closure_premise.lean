@@ -1,21 +1,25 @@
 /-
-APF Foundation Ledger — theorem node DRAFT (session EthanBrooke-01WrrBvt, Sib, 2026-12-03; not gated, not reviewed)
-name: APFSib_J_module_closure_from_the_arms
+APF Foundation Ledger — theorem node (Sib, 2026-12-03; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_J_module_closure_from_the_arms_two_represented_one_arm_quarter_turns_add_up_to_the_quarter_turn_and_one_so_K3s_named_hypothesis_holds_with_no_closure_premise
 title: J-module closure from the arms: two represented one-arm quarter-turns add up to the quarter-turn and one, so K3's named hypothesis holds with no closure premise
-status: For any rings. Nothing here is a world. Whether the Supplement's germ supplies the two one-arm
- quarter-turns as represented elements is a reading, and is not typed here.
-statement: in words. Let two elements of the target add up to one (the two arms' parts). A one-arm
- quarter-turn is the quarter-turn on one part and the unit on the other. If both one-arm quarter-turns are in
- the image of a ring map, their sum less one is sent to the quarter-turn; and where the parts are idempotent,
- annihilate each other and the second commutes with the quarter-turn, the two compose to the quarter-turn. So,
- for a faithful map and a quarter-turn that commutes with the image, K3's named hypothesis holds with no
- closure premise, and the sum of the two preimages less one is central and squares to minus one. For real
- algebras, one represented turn off the axis is enough. A central element squaring to minus one passes to the
- image of every onto ring map. Where two is a unit, a quarter-turn is congruent to the unit modulo no
- proper left ideal. And conjugation by a central quarter-turn whose adjoint is its negative changes no
- element: nothing read through the algebra tells it from the unit, though it is not the unit.
-note: No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that
- Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: Sib, 2026-12-03, on the author's direction to read K3 as K2 was read. Paper 5 Supplement v7.33,
+ the J-module closure clause (clause 23) and K3's named hypothesis.
+status: PROVED (standard axioms). For any rings; nothing here is a world.
+statement: Let two elements add up to one (the two arms' parts), and let a one-arm quarter-turn be the
+ quarter-turn on one part and the unit on the other. If both one-arm quarter-turns are in the image of a ring
+ map, their preimages' sum less one is sent to the quarter-turn; where the parts are idempotent, annihilate
+ each other and the second commutes with the quarter-turn, the two compose to the quarter-turn. So for a
+ faithful map and a quarter-turn commuting with the image, K3's named hypothesis holds with no closure
+ premise, and that sum less one is central and squares to minus one. For real algebras one represented turn
+ off the axis is enough. A central element squaring to minus one passes to the image of every onto ring map.
+ Where two is a unit, a quarter-turn is congruent to the unit modulo no proper left ideal. Conjugation by a
+ central quarter-turn whose adjoint is its negative changes no element.
+note: Whether the Supplement's germ supplies the two one-arm quarter-turns as represented elements is a
+ reading and is not typed here.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Theorems.Thm_APFSib_K3s_named_hypothesis_gives_one_central_element_squaring_to_minus_one_and_holds_for_some_quarter_turn_just_when_the_map_is_faithful_and_the_algebra_has_one
 import Mathlib.Algebra.Algebra.Hom

@@ -1,39 +1,26 @@
 /-
-APFSib.StateExtension. Draft, not gated, not reviewed. Sib, session EthanBrooke-01WrrBvt, 2026-12-02.
-
-On whose word: the author, 23:12 Pacific, "Proceed - let's get as far on k2 as we can on this pass".
-
-Source: Paper 5 Supplement v7.33, lines 2669 to 2699, "Physical-state density extension": on the operator
-system spanned by the physical effects and the unit, "Every positive unital physical state" there "extends
-to a positive unital functional on" the algebra, "and therefore has at least one density operator". The
-premise, K2's clause 12, is that every physical state is such a functional on the operator system.
-
-What is here.
-A. (The extension, in general.) In ANY real vector space with a cone of positive elements: a functional on
-   a subspace, at least nought on the subspace's positive elements, extends to the whole space and stays
-   at least nought on the cone, provided the subspace holds an element u of which some real multiple,
-   added to anything, is positive. This is M. Riesz's extension theorem, taken from Mathlib.
-B. (The unit is such an element.) For complex square matrices: add to any matrix the unit times the sum of
-   the sizes of its entries, and the form v* M v of the result has real part at least nought for every v.
-C. For a matrix that is minus its own conjugate transpose, the real part of the form is nought.
-D. THE STEP. Take any fragment. Suppose its effects are given complex matrices of rank n that are positive
-   contractions, and the effects of each measurement sum to one (clause 11, with the measurement clause).
-   Suppose there is a real subspace of hermitian matrices that holds the unit and every effect (the
-   operator system), and each state has a real linear functional on it that is at least nought on its
-   positive members, takes the unit to one, and gives the fragment's weight on each effect (clause 12).
-   Then the fragment has the far end's sound form: items (i) to (iv).
-
-What D adds to the last step of 22:40. That theorem asked for a complex linear functional on ALL the
-matrices that respects the conjugate transpose. Both are now proved from clause 12 as the Supplement states
-it, on the operator system alone.
-
-What is not here. One complex block of rank n, not a sum of blocks. The representation of the effects as
-complex matrices is taken as given: K3 is what the Supplement uses to get complex blocks, and none of it
-is here. That the readings are the physical ones (clause 10). Items (v) and (vi).
-
-No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
-derived. No claim that K1 to K5, or any of their clauses, is discharged. Nothing here says a weight is a
-probability.
+APF Foundation Ledger — theorem node (Sib, 2026-12-02; master header 2026-12-10; not gated, not reviewed)
+name: APFSib_for_any_fragment_states_positive_and_unital_on_the_operator_system_extend_to_all_matrices_so_K2s_clauses_11_and_12_on_one_complex_block_give_the_far_ends_sound_form
+title: For any fragment, states positive and unital on the operator system extend to all matrices, so K2's clauses 11 and 12 on one complex block give the far end's sound form
+inputs_revision: 2026-11-28.1
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: the author to Sib, 2026-12-02 23:12 Pacific ("Proceed - let's get as far on k2 as we can on this
+ pass"). Paper 5 Supplement v7.33, lines 2669 to 2699, "Physical-state density extension".
+status: PROVED (standard axioms). Part A for any real vector space with a cone; parts B to D on complex
+ matrices of rank n, one block.
+statement: (A) A functional on a subspace, at least nought on its positive elements, extends to the whole space
+ and stays at least nought on the cone, when the subspace holds an element of which some real multiple added
+ to anything is positive (M. Riesz's extension theorem, from Mathlib). (B) For complex square matrices the
+ unit is such an element. (C) For a matrix that is minus its conjugate transpose, the real part of v* M v is
+ nought. (D) If a fragment's effects are positive contraction matrices of rank n summing to one in each
+ measurement, and each state is a real linear functional, positive and unital, on a real subspace of
+ hermitian matrices holding the unit and every effect, giving the fragment's weight on each effect, then the
+ fragment has the far end's sound form, items (i) to (iv).
+note: The representation of the effects as complex matrices is taken as given; K3, which supplies complex
+ blocks, is not here. That the readings are the physical ones (clause 10) is not here. Items (v) and (vi)
+ are not touched. Nothing here says a weight is a probability.
+ No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is
+ derived. No claim that K1 to K5, or any of their clauses, is discharged.
 -/
 import Theorems.Thm_APFSib_for_any_fragment_a_matrix_representation_of_its_effects_with_a_positive_unital_functional_for_each_state_gives_the_far_ends_sound_form_by_trace_duality
 import Mathlib.Analysis.Convex.Cone.Extension
