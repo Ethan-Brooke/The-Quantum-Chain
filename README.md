@@ -14,7 +14,7 @@ This folder is the master tree of record of the APF Foundation Ledger. Nothing e
 
 **Pins.** Lean 4.33.1. Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The header `inputs_revision` is `2026-11-28.1`, the gate policy's pinned revision. The commit id of this repository is the pin for new work.
 
-**Build.** `lake exe cache get` (Mathlib's prebuilt files), then `lake build`, or `lake build <Module>` for one module and what it imports. A full `lake build` of this branch completes with no error (4,578 jobs, 11 December 2026). Toolchain in `lean-toolchain`; Mathlib pinned in `lakefile.toml` and `lake-manifest.json`. The object hashes in `INVENTORY.tsv` are from plain `lean -o` builds on the builder's box; objects built by Lake differ in bytes (Lake passes its own options), not in content.
+**Build.** `lake exe cache get` (Mathlib's prebuilt files), then `lake build`, or `lake build <Module>` for one module and what it imports. A full `lake build` of this branch completes with no error (4,586 jobs, 11 December 2026). Toolchain in `lean-toolchain`; Mathlib pinned in `lakefile.toml` and `lake-manifest.json`. The object hashes in `INVENTORY.tsv` are from plain `lean -o` builds on the builder's box; objects built by Lake differ in bytes (Lake passes its own options), not in content.
 
 ## The landing rule
 Adopted by the author on 2026-12-10 at 15:59: "yes" (record 162). Brought to the form practised, on his word of 2026-12-11 at 17:39: "yes" (record 174), to the builder's proposed diff to the standing rules, with rows numbered at staging and the Auditor's readback as step 7. On his words of 18:41 and 18:42 (record 176): each file within 4 GB of peak memory, and what a failed readback does.
