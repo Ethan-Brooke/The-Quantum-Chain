@@ -36,6 +36,12 @@ The chain's ends of record rest on 12 inputs and the calculus, read as one list.
 
 The count changes as the work proceeds. The Calls board has the current count and its history.
 
+## Public website routes
+
+- [APF status boards](https://admissibilityphysics.com/quantum-chain/): the landing page and five individually addressable boards.
+- [Published companion paper](https://admissibilityphysics.com/papers/paper-5/).
+- [Website software metadata](https://admissibilityphysics.com/quantum-chain/metadata.json).
+
 ## Pages
 
 - [README](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/README.md): status, the chain's diagram, layout and building.

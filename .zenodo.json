@@ -19,7 +19,9 @@
     "Laws of Form",
     "Spencer-Brown",
     "quantum structure",
-    "Prove2Me"
+    "Prove2Me",
+    "quantum foundations",
+    "theorem proving"
   ],
   "communities": [
     {
@@ -34,6 +36,11 @@
     },
     {
       "identifier": "https://ethan-brooke.github.io/The-Quantum-Chain/",
+      "relation": "isDocumentedBy",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://admissibilityphysics.com/quantum-chain/",
       "relation": "isDocumentedBy",
       "scheme": "url"
     }
