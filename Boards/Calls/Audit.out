@@ -1,6 +1,6 @@
-modules: 259; theorems audited: 1958
+modules: 260; theorems audited: 1962
 7 on [Classical.choice, Quot.sound]
-1217 on [Classical.choice, Quot.sound, propext]
+1221 on [Classical.choice, Quot.sound, propext]
 25 on [Quot.sound]
 170 on [Quot.sound, propext]
 212 on [propext]

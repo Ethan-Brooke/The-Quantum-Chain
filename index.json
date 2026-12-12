@@ -1,11 +1,11 @@
 {
  "about": "Index of the Lean modules under the five boards of The Quantum Chain: each module with its path, sha256, the boards whose import closure contains it, its header title and status, its theorems with the axioms each depends on, and its definitions. Auto-generated declarations (equation lemmas, matchers, recursors, instances) are omitted. Generated from the build; do not edit by hand.",
- "release": "V1.3 (BASIS 53)",
+ "release": "V1.3 (BASIS 54)",
  "lean": "v4.33.1",
  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
  "counts": {
-  "modules": 902,
-  "theorems": 8921,
+  "modules": 903,
+  "theorems": 8925,
   "definitions": 2901,
   "theorems_outside_the_standard_three": 0
  },
@@ -19660,6 +19660,54 @@
     },
     {
      "name": "APFOccupant.LinkCircle.the_circles_end_from_one_link_that_never_comes_back",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_a_pair_of_marks_tells_a_held_rings_four_states_apart_exactly_when_it_takes_one_of_marks_2_and_3_and_one_of_marks_6_and_7_so_its_ways_are_forced_up_to_crossing",
+   "path": "Chain/Theorems/Thm_APFOccupant_a_pair_of_marks_tells_a_held_rings_four_states_apart_exactly_when_it_takes_one_of_marks_2_and_3_and_one_of_marks_6_and_7_so_its_ways_are_forced_up_to_crossing.lean",
+   "sha256": "c4f212c354a7bb9a7ed7cf57ba88e18af315d00dfbfa9d8818a632cc6bf3b60a",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "A pair of marks tells a held ring's four states apart exactly when it takes one of marks 2 and 3 and one of marks 6 and 7, so its ways are forced up to crossing",
+   "status": "PROVED, by finite check over the four held states and the 64 ordered pairs of marks.",
+   "theorems": [
+    {
+     "name": "APFOccupant.HeldRing.a_pair_of_marks_tells_the_held_states_apart_iff",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.HeldRing.every_pair_that_tells_them_apart_reads_marks_3_and_7_up_to_crossing",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.HeldRing.four_held_states_are_four",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.HeldRing.what_tells_a_held_rings_states_apart_is_marks_3_and_7_up_to_crossing",
      "axioms": [
       "Classical.choice",
       "Quot.sound",

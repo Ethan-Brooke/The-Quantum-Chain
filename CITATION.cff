@@ -41,8 +41,8 @@ abstract: >-
   The Lean 4 tree of the quantum chain of Admissibility Physics, from G. Spencer-Brown's mark through
   Paper 5's K1 to K5 stages toward the far end (effects, states and the trace rule). Every theorem builds
   on at most Lean's three standard axioms, with no sorry. The chain's ends of record are proved on stated
-  hypotheses: thirteen inputs and the calculus, read as one list (BASIS 53). Four are sentences of the
-  inputs (B01, B06 and two of the basement's); nine are the author's recorded calls, readings and records,
+  hypotheses: twelve inputs and the calculus, read as one list (BASIS 54). Four are sentences of the
+  inputs (B01, B06 and two of the basement's); eight are the author's recorded calls, readings and records,
   listed on the Calls board. Nothing here claims that the ends follow from the inputs alone, that the
   quantum transfer is forced, that the carrier gap is closed or narrowed, or that the Born rule is derived;
   nor that K1 to K5, or any of their clauses, is discharged.

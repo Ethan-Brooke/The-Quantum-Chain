@@ -35,7 +35,7 @@ std={'propext','Classical.choice','Quot.sound'}
 bad=[t['name'] for r in recs for t in r['theorems'] if set(t['axioms'])-std]
 nT=sum(len(r['theorems']) for r in recs); nD=sum(len(r['definitions']) for r in recs)
 doc={'about':'Index of the Lean modules under the five boards of The Quantum Chain: each module with its path, sha256, the boards whose import closure contains it, its header title and status, its theorems with the axioms each depends on, and its definitions. Auto-generated declarations (equation lemmas, matchers, recursors, instances) are omitted. Generated from the build; do not edit by hand.',
- 'release':'V1.3 (BASIS 53)','lean':'v4.33.1','mathlib':'0df444a360eaa60ab8c11dca51a86af692955474',
+ 'release':'V1.3 (BASIS 54)','lean':'v4.33.1','mathlib':'0df444a360eaa60ab8c11dca51a86af692955474',
  'counts':{'modules':len(recs),'theorems':nT,'definitions':nD,'theorems_outside_the_standard_three':len(bad)},
  'modules':recs}
 json.dump(doc,open(f'{repo}/index.json','w'),indent=1,ensure_ascii=False)
