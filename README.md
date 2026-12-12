@@ -33,6 +33,6 @@ A row enters this tree only after all of these, in this order:
 
 **Staging is a pass of its own:** no file is written into the tree in the pass that stages it. **Row numbers are given at staging,** by an index-only commit, and the landing keeps them. Each row carries its Auditor's scope in full and says whether it changes the installed count. Deprecate, never delete. Copy to `Old/` before any overwrite; a replacement (`carry_replace.py`) may change code below the header only in comments and docstrings.
 
-**Where everything else went.** The pages, audits, intakes and working folders that used to sit in this folder are in `../ARCHIVE/`, unchanged, with a manifest. In `ROWS.tsv`, rows 1 to 576 come from a strict match of the ledgers' own row tables (429 rows); 147 are marked NOT YET MATCHED and 14 rows that name more than two modules are flagged. The ledger pages govern where they differ.
+**Where everything else went.** The pages, audits, intakes and working folders that used to sit in this folder are in `../ARCHIVE/`, unchanged, with a manifest. In `ROWS.tsv`, rows 1 to 576 come from a strict match of the ledgers' own row tables (429 rows); rows 478 to 481 were matched on 11 December from the NOTE pages that made them, by file name and hash; 143 are marked NOT YET MATCHED and 14 rows that name more than two modules are flagged. The ledger pages govern where they differ.
 
 No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
