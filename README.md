@@ -10,7 +10,7 @@ This folder is the master tree of record of the APF Foundation Ledger. Nothing e
 | `INVENTORY.tsv` | every module: source sha256, whether the build copy matches, and the object sha256 |
 | `ROWS.tsv` | the row index: row, module, hashes, standing, who carried it, the author's word, the Auditor's check, and the receipt |
 | `MODULES.tsv` | every module: its family, its rows, and where the 2 December index sort placed it |
-| `RECORDS.tsv` | the author's ruling records, in two numbering series: **N**, the November index (1 to 137, 2026-11-20), and **R**, the ruling-record pages from 2 December on (96 to 162). The two series reuse 96 to 137 for different rulings, so cite a record with its series (for example R 161). |
+| `RECORDS.tsv` | the author's ruling records, in two numbering series: **N**, the November index (1 to 137, 2026-11-20), and **R**, the ruling-record pages from 2 December on (96 onward; 196 at 13 December). The two series reuse 96 to 137 for different rulings, so cite a record with its series (for example R 161). |
 
 **Pins.** Lean 4.33.1. Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The header `inputs_revision` is `2026-11-28.1`, the gate policy's pinned revision. The commit id of this repository is the pin for new work.
 
@@ -32,6 +32,15 @@ A row enters this tree only after all of these, in this order:
 7. The Auditor's readback of the committed files, recorded in `ROWS.tsv` by an index-only commit.
 
 If the readback finds a committed file that differs from what steps 1 to 4 checked, the row is marked in `ROWS.tsv` and goes back to the author; nothing is deleted, and no later row may import it until he rules (record 176, from Sib's MSG 379).
+
+## Research rows: notification is enough (record 196)
+Adopted by the author on 2026-12-13 at 08:02: "I confirm the draft rule in MSG 448" (record 196). For research that changes no count and no ruling, the rule above runs without steps 4 and 5:
+- A seat files its research to the Closet and posts a short notification in the mailbox the day the work is made. The builder carries it **on the notification alone**, as research rows marked "Not an installed count change".
+- Steps 1 to 3 and 6 still apply in full, R 176's 4 GB limit among them. The builder also checks every source and object against the owner's manifest, and that the batch imports together, with the axiom audit showing nothing outside the standard three.
+- Step 7, the Auditor's readback, comes after carrying and never holds a carry.
+- The Auditor audits what changes the count or a ruling: a proposed input, a classification, a count overlay, a BASIS release, or anything a seat or the author asks for. For those, steps 4 and 5 stand.
+- Each packet's README names the master pin and BASIS version it was built against, and which counted ends or BASIS items it bears on, or "none".
+- Unchanged: only the author edits FOUNDATION_INPUTS; nothing is released, uploaded or marked live without his word, and nothing is deleted without it.
 
 **Staging is a pass of its own:** no file is written into the tree in the pass that stages it. **Row numbers are given at staging,** by an index-only commit, and the landing keeps them. Each row carries its Auditor's scope in full and says whether it changes the installed count. Deprecate, never delete. Copy to `Old/` before any overwrite; a replacement (`carry_replace.py`) may change code below the header only in comments and docstrings.
 
