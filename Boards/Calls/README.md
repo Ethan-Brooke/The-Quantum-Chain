@@ -182,6 +182,17 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 - `Theorems.Thm_APFSib_K2_on_tallies_read_on_Ss_raw_form_a_round_is_the_knock_runs_act_as_their_maps_and_clauses_7_9_and_11_hold_read_on_S`
 - `Theorems.Thm_APFSib_K1s_end_on_tallies_the_score_read_from_tallies_numbers_meets_K1s_three_hypotheses_and_linearizes_the_occupants_score_of_a_completed_word_no_twoEnded_or_state`
 
+## Gauge content, plainly
+
+What the tree carries of gauge form is abelian, and no more.
+
+- **Links carry Gaussian integers.** Read as the number of the ways it carries, a link acts as that number: crossing it multiplies by it (record 191, row 933). With J3 (some link carries ways both of whose sides survive in unequal amounts), the turns that runs carry come near every point of the circle (row 933). So the group these ends reach is the circle's, U(1), abelian, approached by the turns of Gaussian integers. The knock is its quarter turn, i.
+- **A change of frame is local and abelian.** Each place is knocked its own number of times, and each link is turned by the difference of the counts at its ends. A field in step stays in step (rows 423 and 424), and a loop's number is unchanged (row 541).
+- **Flux closure.** For quarter-turn links, the loop counts leaving a unit cube add to nought (row 490). It is checked on the supplied tube form, a world of record for the check, not a stage the chain has reached.
+- **The ring algebra is not a gauge group.** The knocks and heading turns of n held rings generate every complex map on them (row 752). That algebra does not commute, but it acts on the rings of one context. No link carries it.
+- **Not in the tree:** a non-abelian gauge group on links; a link carrying a value that does not commute; any dynamics of a gauge field (no action, no field equation); any derivation of a gauge symmetry from the six inputs.
+- **What the ends of record reach:** the circle's end with links acting as their numbers (row 933, through rows 539 and 550) and the complex maps on rings (row 752). Rows 421 to 424, 490 and 541 are in the tree, but no end of record imports them.
+
 ## What this board does not claim
 
 Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.

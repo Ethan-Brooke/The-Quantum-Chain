@@ -19,6 +19,17 @@ Author: Ethan Brooke ([ORCID 0009-0001-2261-4682](https://orcid.org/0009-0001-22
 
 Each file's header carries its own `status`, `source` and `statement`. They say what was proved, on what, and what was not.
 
+## Gauge content, plainly
+
+What the tree carries of gauge form is abelian, and no more.
+
+- **Links carry Gaussian integers.** Read as the number of the ways it carries, a link acts as that number: crossing it multiplies by it (record 191, row 933). With J3 (some link carries ways both of whose sides survive in unequal amounts), the turns that runs carry come near every point of the circle (row 933). So the group these ends reach is the circle's, U(1), abelian, approached by the turns of Gaussian integers. The knock is its quarter turn, i.
+- **A change of frame is local and abelian.** Each place is knocked its own number of times, and each link is turned by the difference of the counts at its ends. A field in step stays in step (rows 423 and 424), and a loop's number is unchanged (row 541).
+- **Flux closure.** For quarter-turn links, the loop counts leaving a unit cube add to nought (row 490). It is checked on the supplied tube form, a world of record for the check, not a stage the chain has reached.
+- **The ring algebra is not a gauge group.** The knocks and heading turns of n held rings generate every complex map on them (row 752). That algebra does not commute, but it acts on the rings of one context. No link carries it.
+- **Not in the tree:** a non-abelian gauge group on links; a link carrying a value that does not commute; any dynamics of a gauge field (no action, no field equation); any derivation of a gauge symmetry from the six inputs.
+- **What the ends of record reach:** the circle's end with links acting as their numbers (row 933, through rows 539 and 550) and the complex maps on rings (row 752). Rows 421 to 424, 490 and 541 are in the tree, but no end of record imports them.
+
 ## The chain
 
 Paper 5 sets out what a quantum theory has to supply, in five stages and a target. Each stage is a set of clauses, K1 to K5, and the target is the "far end": effects, states and the trace rule. The diagram shows how each stage stands in this repository. An arrow means "rests on". A dashed arrow is a reading, or holds only in the one world. A dashed line with no arrowhead joins things that the chain does not yet connect: the six inputs sit at the top, and the red box between them and K1 is the step that has not been done.

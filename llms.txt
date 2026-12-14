@@ -34,6 +34,10 @@ The chain's ends of record rest on 9 inputs and the calculus, read as one list. 
 - Since BASIS 54 (V1.3): records 165 and 168 and the walking-back item left the count; K1's and K2's ends are stated on tallies (record 183a); record 193 stands where record 144 stood (record 195).
 - The calculus: Laws of Form, shown and not counted.
 
+## Gauge content, plainly
+
+Abelian only. Links carry Gaussian integers and act as their numbers (row 933, record 191); with J3 their turns come near every point of the circle, U(1); the knock is its quarter turn. A change of frame is local (each place knocked its own count, links turned by the difference; rows 423, 424); a loop's number is unchanged (row 541); flux closes on unit cubes for quarter-turn links (row 490), checked on the supplied tube form. The knocks and heading turns of n rings generate every complex map on them (row 752): a non-commuting algebra on the rings of one context, carried by no link. Not in the tree: a non-abelian gauge group on links, any gauge dynamics, any derivation of a gauge symmetry from the inputs. The ends of record reach rows 933 (through 539, 550) and 752; rows 421 to 424, 490 and 541 are in the tree under no end.
+
 The count changes as the work proceeds. The Calls board has the current count and its history.
 
 ## Public website routes
