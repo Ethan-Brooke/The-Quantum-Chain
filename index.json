@@ -1,12 +1,12 @@
 {
  "about": "Index of the Lean modules under the five boards of The Quantum Chain: each module with its path, sha256, the boards whose import closure contains it, its header title and status, its theorems with the axioms each depends on, and its definitions. Auto-generated declarations (equation lemmas, matchers, recursors, instances) are omitted. Generated from the build; do not edit by hand.",
- "release": "V1.3 (BASIS 54)",
+ "release": "V1.4 (BASIS 58)",
  "lean": "v4.33.1",
  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
  "counts": {
-  "modules": 903,
-  "theorems": 8925,
-  "definitions": 2901,
+  "modules": 913,
+  "theorems": 9013,
+  "definitions": 2927,
   "theorems_outside_the_standard_three": 0
  },
  "modules": [
@@ -1036,6 +1036,25 @@
     "APFOccupant.Reduced.ringOf",
     "APFOccupant.Reduced.rings",
     "APFOccupant.Reduced.strip"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFOccupant_TheStripsSuperpositionFormReEntryOfTheTwoSidesTheCrossingOfOneTheRoundTheRoundTheOtherWayAndBothWaysHeldTogether",
+   "path": "Chain/Definitions/Def_APFOccupant_TheStripsSuperpositionFormReEntryOfTheTwoSidesTheCrossingOfOneTheRoundTheRoundTheOtherWayAndBothWaysHeldTogether.lean",
+   "sha256": "a71232e7789dbfcea20fcff7cfca90befeb91af3de421d9c042b0173c31b8bd1",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The strip's superposition form: re-entry of the two sides, the crossing of one, the round, the round the other way, and both ways held together",
+   "status": "SUPPLIED. Typing choices of this seat, each a reading of the review's S, named below. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFOccupant.StripForm.bothWays",
+    "APFOccupant.StripForm.crossOne",
+    "APFOccupant.StripForm.reenter",
+    "APFOccupant.StripForm.round",
+    "APFOccupant.StripForm.roundBack"
    ]
   },
   {
@@ -6021,6 +6040,83 @@
     "APFSib.HelperProg.hbind",
     "APFSib.HelperProg.hmeet",
     "APFSib.HelperProg.hret"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFSib_K1OnRecordsOfTalliesTheComplexNumberOfATallyTheHermitianProductOfTwoTalliesNumbersAndATallyOfTwoWaysReadingTwiceAnOutputsUnit",
+   "path": "Chain/Definitions/Def_APFSib_K1OnRecordsOfTalliesTheComplexNumberOfATallyTheHermitianProductOfTwoTalliesNumbersAndATallyOfTwoWaysReadingTwiceAnOutputsUnit.lean",
+   "sha256": "2aaa7c3421379c72abf2629bf6529ee3e9dd0ded6e8af96a83c67724015b5c07",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "For K1 on records of tallies: a tally's number as complex numbers, the hermitian product of two tallies' numbers, and a tally of two ways whose number is twice an output's unit",
+   "status": "SUPPLIED definitions. Nothing here is an input.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.K1OnRecordsOfTallies.tallyHerm",
+    "APFSib.K1OnRecordsOfTallies.tallyNum",
+    "APFSib.K1OnRecordsOfTallies.twoWays"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFSib_K1OnTalliesTheScoreOnTheRealSpanOfTalliesNumbersTheReadingAcrossTheKnockTheClassesRunsMakeFromOneRingAndTheWordScoreReadOnTallies",
+   "path": "Chain/Definitions/Def_APFSib_K1OnTalliesTheScoreOnTheRealSpanOfTalliesNumbersTheReadingAcrossTheKnockTheClassesRunsMakeFromOneRingAndTheWordScoreReadOnTallies.lean",
+   "sha256": "4b9a20896a7ddefbd8517a916c46031c665aad7cf19d6b9d146254d222a5914f",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "For K1's end on tallies: the score on the real span of tallies' numbers, the reading across the knock, the classes runs make from one ring, and the occupant's score of a completed word read on tallies",
+   "status": "SUPPLIED definitions. Nothing here is an input. None uses the master's twoEnded, state or scores.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.K1OnTallies.acrossKnockT",
+    "APFSib.K1OnTallies.classT",
+    "APFSib.K1OnTallies.classZ",
+    "APFSib.K1OnTallies.scoreT",
+    "APFSib.K1OnTallies.wordScoreZ"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFSib_K2OnTalliesSsRawFormReadAsTalliesARingsTwoSidesAsOneGaussianNumberMovesAndRunsOnSTheSameRatioAndAControlReadingOfFivesInTheFirstSize",
+   "path": "Chain/Definitions/Def_APFSib_K2OnTalliesSsRawFormReadAsTalliesARingsTwoSidesAsOneGaussianNumberMovesAndRunsOnSTheSameRatioAndAControlReadingOfFivesInTheFirstSize.lean",
+   "sha256": "61f55b87969359da4ff9f9b7a2d6448d0e403852a73e5777ba47c25ead38b1d6",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "For K2 on tallies: S's raw form read as tallies (a ring's two sides as one Gaussian number), moves and runs on S, two numbers of the same ratio, and a control reading of the fives in the first ring's size",
+   "status": "SUPPLIED definitions. Nothing here is an input. None uses the master's twoEnded, state or scores.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.K2OnTallies.SameRatio",
+    "APFSib.K2OnTallies.fivesInTheFirstSize",
+    "APFSib.K2OnTallies.gaussN",
+    "APFSib.K2OnTallies.gaussOf",
+    "APFSib.K2OnTallies.readS",
+    "APFSib.K2OnTallies.sMove",
+    "APFSib.K2OnTallies.sRun"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFSib_K2OnTalliesTheRunsAsMapsOfGaussianIntegersTheTwoEndedScoreAStatesReadingTheSizeAndTheRatioReadingOfANumber",
+   "path": "Chain/Definitions/Def_APFSib_K2OnTalliesTheRunsAsMapsOfGaussianIntegersTheTwoEndedScoreAStatesReadingTheSizeAndTheRatioReadingOfANumber.lean",
+   "sha256": "678b5959673bf72a56054075c1d53cb1717bf223a56816f1b7fee064eb4fdb9b",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "For K2 on tallies: the runs as maps of Gaussian integers, the two-ended score, a state's reading, the size and the ratio reading of a number",
+   "status": "SUPPLIED definitions. Nothing here is an input. None of them uses the master's twoEnded, state or scores.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.K2OnTallies.ractZ",
+    "APFSib.K2OnTallies.readQ",
+    "APFSib.K2OnTallies.readZ",
+    "APFSib.K2OnTallies.rmatZ",
+    "APFSib.K2OnTallies.scoreZ",
+    "APFSib.K2OnTallies.sizeZ"
    ]
   },
   {
@@ -20776,6 +20872,75 @@
     },
     {
      "name": "APFOccupant.Records.walkBack_undoes",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFOccupant_with_each_link_acting_as_its_number_the_circles_end_needs_no_walking_back_and_on_a_reversing_link_the_mirrored_back_hop_is_not_the_walk_back_of_the_hop_forward",
+   "path": "Chain/Theorems/Thm_APFOccupant_with_each_link_acting_as_its_number_the_circles_end_needs_no_walking_back_and_on_a_reversing_link_the_mirrored_back_hop_is_not_the_walk_back_of_the_hop_forward.lean",
+   "sha256": "a082c9e469d99b1a356128ad5935035772f9265db0036248acc1215a6e6f3860",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "With each link acting as its number, the circle's end needs no walking back; and on a reversing link the mirrored back hop is not the walk back of the hop forward",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFOccupant.LinkActsAsItsNumber.a_link_acting_as_its_number_keeps_the_knock",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.LinkActsAsItsNumber.for_the_J3_example_the_two_out_and_backs_differ",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.LinkActsAsItsNumber.on_a_keeping_link_the_mirrored_back_hop_is_the_walk_back",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.LinkActsAsItsNumber.on_a_reversing_link_out_and_back",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.LinkActsAsItsNumber.on_a_reversing_link_the_mirrored_back_hop_is_not_the_walk_back",
+     "axioms": []
+    },
+    {
+     "name": "APFOccupant.LinkActsAsItsNumber.on_a_reversing_link_the_walk_back_of_the_hop_is_the_hop",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.LinkActsAsItsNumber.real_score_def",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOccupant.LinkActsAsItsNumber.the_circles_end_with_each_link_acting_as_its_number",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -63365,6 +63530,166 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFSib_K1s_end_on_tallies_the_score_read_from_tallies_numbers_meets_K1s_three_hypotheses_and_linearizes_the_occupants_score_of_a_completed_word_no_twoEnded_or_state",
+   "path": "Chain/Theorems/Thm_APFSib_K1s_end_on_tallies_the_score_read_from_tallies_numbers_meets_K1s_three_hypotheses_and_linearizes_the_occupants_score_of_a_completed_word_no_twoEnded_or_state.lean",
+   "sha256": "60209d0d9b119756ca6d081e19edae1176b5dc0ba29d77b9d624a2c23561853b",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K1's end on tallies: the score read from tallies' numbers meets K1's three hypotheses and linearizes the occupant's score of a completed word, with no twoEnded or state",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.K1OnTallies.acrossKnockT_eq",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.classZ_exch",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.classZ_knock_exch",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.scoreT_self",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.scoreT_self_eq_zero",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.term_symm",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_K1_end_on_tallies",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_classes_on_tallies_span",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_diagonal_on_tallies_is_faithful_and_nonnegative",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_hermitian_product_on_tallies",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_reading_across_the_knock_on_tallies_is_alternating",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_reading_across_the_knock_on_tallies_is_the_score_with_a_tally_knocked",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_score_of_a_completed_word_on_tallies_is_the_pairing_of_its_classes",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_score_on_gaussian_numbers_is_K2s_restated_score",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_score_on_tallies_is_bilinear",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_score_on_tallies_is_nondegenerate",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.the_tallies_numbers_are_the_multiples_of_one_plus_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K1OnTallies.toC_star",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFSib_K1s_ruled_table_of_four_outputs_each_with_one_record_of_its_own_at_one_cost_is_nought_across_headings_with_one_number_so_the_hinges_two_assumed_conditions_hold_of_own_records",
    "path": "Chain/Theorems/Thm_APFSib_K1s_ruled_table_of_four_outputs_each_with_one_record_of_its_own_at_one_cost_is_nought_across_headings_with_one_number_so_the_hinges_two_assumed_conditions_hold_of_own_records.lean",
    "sha256": "38f1c8d0837f822eb141302d150c8704de7744e178c5cdb48a7441f1ebb97847",
@@ -65094,6 +65419,536 @@
     },
     {
      "name": "APFSib.K2Readout.the_unit_plus_its_quarter_turn_is_read_as_the_unit",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_K2_on_tallies_over_the_gaussian_integers_K2s_ends_restated_without_the_masters_two_ended_score_state_or_scores_runs_told_apart_the_order_and_the_soundness_read_on_tallies",
+   "path": "Chain/Theorems/Thm_APFSib_K2_on_tallies_over_the_gaussian_integers_K2s_ends_restated_without_the_masters_two_ended_score_state_or_scores_runs_told_apart_the_order_and_the_soundness_read_on_tallies.lean",
+   "sha256": "7361cf8dd137e6dadaf7d66a12b4d85c1aec713cc9b8571bbdf2aad5094c5bb5",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K2 on tallies over the Gaussian integers: K2's ends restated without the master's two-ended score, state or scores; runs told apart, the order, and the soundness read on tallies",
+   "status": "PROVED (standard axioms). No definitions.",
+   "theorems": [
+    {
+     "name": "APFSib.K2OnTallies.a_self_adjoint_map_every_state_reads_as_nought_is_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.clause_10_on_tallies",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.comp_add",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.comp_single",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.continuous_form",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.effect_soundness_on_tallies",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.every_reading_on_tallies_is_a_record",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.i_times_a_single_is_runs",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.measurement_soundness_on_tallies",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.ractZ_append",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.ractZ_map",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.ractZ_rundo",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.ractZ_unitary",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.readZ_add",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.readZ_cast",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.readZ_single",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.readZ_smul",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.readZ_sub",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.readZ_sum",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.scoreZ_add_in",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.scoreZ_add_out",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.scoreZ_single",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.scoreZ_sub_map",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.single_mulVec_Z",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.single_parts",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.sizeZ_eq",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.sizeZ_eq_zero",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.star_single",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.states_agree_on_tallies",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.states_on_tallies_determine_the_order",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.tendsto_round_div",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.tendsto_rounded",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_K2_ends_on_tallies",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_K2_readout_end_on_tallies",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_adjoint_of_a_runs_map_is_its_walk_back",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_certain_effect_on_tallies_is_the_unit",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_ratio_reading_is_blind_to_a_common_factor",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_score_null_space_on_tallies_is_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_unit_reads_every_number_as_one",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.toComplex_semiconj",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.twice_a_single_is_a_difference_of_runs",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.twice_every_map_is_a_whole_combination_of_runs",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.two_runs_told_apart_on_tallies",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.uniform_scalar_on_units",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_K2_on_tallies_read_on_Ss_raw_form_a_round_is_the_knock_runs_act_as_their_maps_and_clauses_7_9_and_11_hold_read_on_S",
+   "path": "Chain/Theorems/Thm_APFSib_K2_on_tallies_read_on_Ss_raw_form_a_round_is_the_knock_runs_act_as_their_maps_and_clauses_7_9_and_11_hold_read_on_S.lean",
+   "sha256": "b844baa2d8c8cdcfbcb89e52bcd3f1d6d14bc7967e602c68189761e700690f6e",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "K2 on tallies, read on S's raw form: a round is the knock, runs act as their maps, and clauses 7, 9 and 11 hold read on S",
+   "status": "PROVED (standard axioms). No definitions. Revised 2026-12-12 11:43 (MSG builder 338): the end no longer has the both-ways conjunct; the old bytes are in Old/.",
+   "theorems": [
+    {
+     "name": "APFSib.K2OnTallies.a_round_read_as_one_number_is_the_knock",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.both_ways_read_as_one_number_is_nought",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.gaussN_bijective",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.gaussN_sMove",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.gaussN_sRun",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.gaussOf_add",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.gaussOf_bijective",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.read_on_S_is_read_on_tallies",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.states_on_S_determine_the_order",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_K2_ends_read_on_S",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_certain_effect_on_S",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_round_back_read_as_one_number",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.two_runs_told_apart_on_S",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_K2_on_tallies_the_score_K2_reads_is_the_hermitian_product_of_tallies_that_K1s_table_on_records_and_the_knock_build_in_Sib_399",
+   "path": "Chain/Theorems/Thm_APFSib_K2_on_tallies_the_score_K2_reads_is_the_hermitian_product_of_tallies_that_K1s_table_on_records_and_the_knock_build_in_Sib_399.lean",
+   "sha256": "a23f422f2aa65513b71f5fb11c7d426edee4a891ddbe237a179b656fbef5dec3",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "K2 on tallies: the score K2 reads is the hermitian product of tallies that K1's table on records and the knock build in Sib 399",
+   "status": "PROVED (standard axioms). No definitions.",
+   "theorems": [
+    {
+     "name": "APFSib.K2OnTallies.a_reading_is_the_score_of_a_number_against_its_image",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.star_numN_dot",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_score_K2_reads_is_the_product_399_builds_from_records",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.the_score_of_two_tallies_is_the_real_part_of_their_product",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.K2OnTallies.with_one_tally_knocked_the_score_is_the_imaginary_part",
      "axioms": [
       "Classical.choice",
       "Quot.sound",

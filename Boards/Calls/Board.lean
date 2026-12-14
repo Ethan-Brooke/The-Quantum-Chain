@@ -1,16 +1,17 @@
 /-
 Board Calls: imports the end modules of this whiteboard. `lake build Boards.Calls.Board` builds exactly its chain.
-The ends of record at the builder's BASIS version 54 (11 December 2026): row 814 (four ends on families with no member
-repeated: the members' sum, one drawing, K3's end at a place, and the field), row 877 (the grid's end without ruling
-A), row 880 (the circle's end with the knock respected and walking back the mirror, R 177), and rows 745 to 752 (K2's
-readout on n rings, K2's end of record in row 559's place by R 166: its clauses 7, 9, 10 and 11, the closed readout
-quotient, and the heading turn under record 144). With them, the forms they stand beside: row 562 (one tally and K3's
-end in the installed sentence's own scope), row 528 (the members' sum), row 561 (the field without call 26), row 529
-(the grid on the places the runs reach), row 550 (the circle under record 143), row 559 (K2 under record 145) and row
-532 (K2 in the scope of 16 November 19:24); row 530 (worlds and need); rows 538 and 540 (one tally, K3 and the grid on
-the original occupant); row 541 (gauge: loops and frames); row 542 (a family is a superposition); and row 881 (a
-pair of marks tells a held ring's four states apart exactly when it takes one of marks 2 and 3 and one of marks 6 and 7:
-call 1 by theorem, record 178).
+The ends of record at the builder's BASIS version 58 (13 December 2026), eleven theorems in seven files: row 814 (four
+ends on families with no member repeated: one drawing, the members' sum, K3's end at a place, and the field), row 877
+(the grid's end without ruling A), row 933 (the circle's end with each link acting as its number, record 191), row 752
+(the exchange of two rings is their heading turn then the first knocked twice, and the knocks and heading turns
+generate every complex map), rows 918 and 923 (K2's ends on tallies, and read on S's raw form) and row 920 (K1's end on
+tallies), by records 183a, 191 and 195. With them, kept as entries, the ends of BASIS 54 they replace and the forms they
+stand beside: row 880 (the circle with the knock respected and walking back the mirror), rows 745 to 751 (K2's readout
+on n rings), row 562 (one tally and K3's end in the installed sentence's own scope), row 528 (the members' sum), row 561
+(the field without call 26), row 529 (the grid on the places the runs reach), row 550 (the circle under record 143),
+row 559 (K2 under record 145) and row 532 (K2 in the scope of 16 November 19:24); row 530 (worlds and need); rows 538 and
+540 (one tally, K3 and the grid on the original occupant); row 541 (gauge: loops and frames); row 542 (a family is a
+superposition); and row 881 (call 1 by theorem, record 178).
 See README.md in this folder for the files and their sha256.
 -/
 import Theorems.Thm_APFOccupant_the_ends_at_a_place_and_at_the_field_hold_for_contexts_of_any_number_of_held_rings_so_no_end_needs_two
@@ -37,3 +38,7 @@ import Theorems.Thm_APFSib_K2_readout_end_on_n_rings_the_closed_readout_quotient
 import Theorems.Thm_APFSib_K2_readout_on_n_rings_the_adjoint_of_a_runs_matrix_is_its_walk_back_the_two_ended_scores_are_phase_blind_context_and_adjoint_saturated_and_separate_so_the_null_space_is_nought
 import Theorems.Thm_APFSib_under_record_144_the_exchange_of_two_rings_is_their_heading_turn_then_the_first_knocked_twice_so_the_ring_knocks_and_heading_turns_generate_every_complex_map
 import Theorems.Thm_APFOccupant_a_pair_of_marks_tells_a_held_rings_four_states_apart_exactly_when_it_takes_one_of_marks_2_and_3_and_one_of_marks_6_and_7_so_its_ways_are_forced_up_to_crossing
+import Theorems.Thm_APFOccupant_with_each_link_acting_as_its_number_the_circles_end_needs_no_walking_back_and_on_a_reversing_link_the_mirrored_back_hop_is_not_the_walk_back_of_the_hop_forward
+import Theorems.Thm_APFSib_K2_on_tallies_over_the_gaussian_integers_K2s_ends_restated_without_the_masters_two_ended_score_state_or_scores_runs_told_apart_the_order_and_the_soundness_read_on_tallies
+import Theorems.Thm_APFSib_K2_on_tallies_read_on_Ss_raw_form_a_round_is_the_knock_runs_act_as_their_maps_and_clauses_7_9_and_11_hold_read_on_S
+import Theorems.Thm_APFSib_K1s_end_on_tallies_the_score_read_from_tallies_numbers_meets_K1s_three_hypotheses_and_linearizes_the_occupants_score_of_a_completed_word_no_twoEnded_or_state

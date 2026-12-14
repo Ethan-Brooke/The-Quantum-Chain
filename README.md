@@ -13,8 +13,8 @@ Author: Ethan Brooke ([ORCID 0009-0001-2261-4682](https://orcid.org/0009-0001-22
 ## Status, read before anything else
 
 - **Every theorem is proved as stated, with no sorry,** on Lean's standard axioms (propext, Classical.choice, Quot.sound) or fewer. Each board's audit (below) shows this for every theorem in its chain.
-- **The chain is proved in a supplied world,** on the author's rulings, readings and inputs. At the builder's BASIS version 54 (11 December 2026), 12 inputs and the calculus stand behind the chain's ends of record: four sentences of FOUNDATION_INPUTS and 8 of the author's calls, readings and records. Three of the ends are also proved on the original occupant.
-- **Nothing here is derived from the six inputs** (FOUNDATION_INPUTS, revision 2026-12-09.1).
+- **The chain is proved in a supplied world,** on the author's rulings, readings and inputs. At the builder's BASIS version 58 (13 December 2026), 9 inputs and the calculus stand behind the chain's ends of record: four sentences of FOUNDATION_INPUTS and 5 of the author's calls, readings and records. Three of the ends are also proved on the original occupant.
+- **Nothing here is derived from the six inputs** (FOUNDATION_INPUTS, revision 2026-12-13.1).
 - **What this repository does not claim:** that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. Nor that K1 to K5, or any of their clauses, is discharged.
 
 Each file's header carries its own `status`, `source` and `statement`. They say what was proved, on what, and what was not.
@@ -27,7 +27,7 @@ Paper 5 sets out what a quantum theory has to supply, in five stages and a targe
 
 ```mermaid
 flowchart TD
-    IN["<b>The six inputs</b><br/>FOUNDATION_INPUTS 2026-12-09.1<br/>with the Laws of Form basement"]
+    IN["<b>The six inputs</b><br/>FOUNDATION_INPUTS 2026-12-13.1<br/>with the Laws of Form basement"]
     K1["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K1 · the score</a></b><br/>a bilinear form on pairs of outcomes<br/><i>clauses 1–3</i>"]
     K2["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K2 · the readout algebra</a></b><br/>words modulo a congruence:<br/>the algebra of observables<br/><i>clauses 4–12</i>"]
     K3["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>K3 · the quarter turn</a></b><br/>a central J with J² = −1:<br/>the algebra is complex<br/><i>clauses 13–24</i>"]
@@ -40,7 +40,7 @@ flowchart TD
     K3C["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>The K3 chain</a></b><br/>from the re-entering mark<br/>to the complex unit"]
     ASM["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The assembly theorem</a></b><br/>in the tube-form world, from the mark<br/>to the far end as ruled, at every<br/>situation, no open condition"]
     FEW["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The far end, in the tube-form world</a></b><br/>effects, states and the trace rule<br/>p = tr(ρE): met"]
-    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>12 inputs and the calculus</a></b><br/>behind the chain's ends of record<br/>(BASIS 54)"]
+    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>9 inputs and the calculus</a></b><br/>behind the chain's ends of record<br/>(BASIS 58)"]
 
     GAP["<b>The derivation from the six inputs</b><br/>not done: nothing in the chain<br/>is derived from the inputs yet"]
     IN -.- GAP -.- K1
@@ -92,7 +92,7 @@ The same colours mean the same thing on every page.
 
 | Folder | What | Lean files |
 |---|---|---|
-| `Chain/Definitions`, `Chain/Theorems` | The tree: every definition and theorem file of the chain, once | 1,642 |
+| `Chain/Definitions`, `Chain/Theorems` | The tree: every definition and theorem file of the chain, once | 2,530 |
 | `Boards/` | One folder for each of the five whiteboards the work is mapped on. Each has an entry file, its file list with sha256, an axiom audit and a README | 5 boards |
 | `Checks/` | Check files and libraries: the Seeker's ports and check libraries, the *Laws of Form* series, and frame, knock, tube and way-round checks. They are checks of the chain, not part of it | 597 |
 
@@ -104,7 +104,7 @@ The same colours mean the same thing on every page.
 | [`Boards/K1K2`](Boards/K1K2) | K1 and K2: the score and the readout algebra | 107 | 485 |
 | [`Boards/K3Chain`](Boards/K3Chain) | The K3 chain: from the sentence to the complex unit | 67 | 707 |
 | [`Boards/K4`](Boards/K4) | K4: two systems together (clauses 25 to 28) | 24 | 377 |
-| [`Boards/Calls`](Boards/Calls) | The calls: the inputs behind the chain's ends of record (BASIS 54) | 24 | 260 |
+| [`Boards/Calls`](Boards/Calls) | The calls: the inputs behind the chain's ends of record (BASIS 58) | 28 | 270 |
 
 Lean builds one copy of each module, so the boards share the one tree in `Chain/`. A board's "tree" is its entry file and everything that file imports. `FILES.txt` in each board lists that tree.
 
