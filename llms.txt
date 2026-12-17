@@ -70,6 +70,7 @@ The count changes as the work proceeds. The Calls board has the current count an
 
 - Concept DOI (latest version): https://doi.org/10.5281/zenodo.25022021
 - V1.4 (BASIS 58): https://doi.org/10.5281/zenodo.25178601
+- V1.5 (BASIS 64): https://doi.org/10.5281/zenodo.25330324
 - V1.3 (BASIS 54): https://doi.org/10.5281/zenodo.25113821
 - V1.2 (BASIS 44): https://doi.org/10.5281/zenodo.25077561
 - V1.1 (BASIS 38): https://doi.org/10.5281/zenodo.25027938
