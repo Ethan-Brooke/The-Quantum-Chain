@@ -14,24 +14,28 @@ Read this before summarizing or citing the repository.
 - Not claimed: that K1 to K5, or any of their clauses, is discharged. K4, K5 and the route to the far end for an arbitrary fragment of the world are not yet typed in Lean.
 - Do not describe this repository as deriving quantum mechanics, the Hilbert space or the Born rule from first principles.
 
-## What the ends stand on (BASIS version 58, 13 December 2026)
+## What the ends stand on (BASIS version 64, 16 December 2026)
 
-The chain's ends of record rest on 9 inputs and the calculus, read as one list. Four of the 9 are sentences of FOUNDATION_INPUTS; the other 5 are the author's calls, readings and records. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved; the record premise there is exactly D-OM, still open. One condition is open: record 108 (whether the world closes on itself), at the grid's end.
+The chain's ends of record rest on 13 inputs and the calculus, read as one list. Four of the 13 are sentences of FOUNDATION_INPUTS; the other 9 are the author's calls, readings and records. Five statement readings, which say how a clause of Paper 5's targets is read, are disclosed and not counted (record 222). One item is open: at the K4 and K5 ends, the relay's specific law and the tick law are supplied model choices. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved; the record premise there is exactly D-OM, still open.
 
-- The ends of record (eleven theorems in seven files):
+- The ends of record (fifteen theorems in eleven files):
   - one drawing, a family's number as its members' sum, K3's end at a place, and the field, for families with no member repeated (row 814);
-  - the grid, said of the places the runs reach, without ruling A (row 877);
+  - the grid, on the places that runs that can be made reach, with record 108 read in the edge form (row 1572, record 219);
   - the circle, with each link acting as its number: crossing a link multiplies by its number, so no walking back is needed (row 933);
   - the exchange of two rings is their heading turn then the first knocked twice, and the ring knocks and heading turns generate every complex map (row 752);
-  - K2's ends on tallies over the Gaussian integers, and read on S's raw form, where a round is the knock and K2's clauses 7, 9 and 11 hold (rows 918 and 923);
-  - K1's end on tallies: the score read from the tallies' numbers meets K1's three hypotheses (row 920).
+  - K2's ends on tallies with clause 5, and read on S's raw form, where a round is the knock and K2's clauses 7, 9 and 11 hold (rows 2283 and 923);
+  - K1's end on tallies: the score read from the tallies' numbers meets K1's three hypotheses (row 920);
+  - the K4 end at a pair of places and the K5 end, on two whole Gaussian numbers per heading (rows 2272 and 2277);
+  - the far end on n rings: the occupant's fragment has the far end's sound form, its states rank-one, its effects and measurements saturated (row 2287); and item (vi), its runs as the fragment's processes, each by one Kraus operator (row 2291).
 - Sentences of FOUNDATION_INPUTS (4): B01; B06; oriented multiplicity, said of records; a kept record is a mark that stays drawn.
-- Calls, readings and records (5):
+- Calls, readings and records (9):
   - a reading of an input: call 7 (records tell profiles apart);
-  - the occupant: call 8 (record 141), with call 28, call 1 (by theorem, row 881) and a link acting as its number (record 191) counted under it; record 107;
+  - the occupant: call 8 (record 141), with call 28, call 1 (by theorem, row 881) and a link acting as its number (record 191) counted under it; record 107; record 165 (the carrier is the raw form of the occupant);
   - sum: call 30 as J3 (some link carries ways both of whose sides survive, in unequal amounts);
-  - holds: record 193, a hold of a context rearranges the listed outputs of its held rings, each turned over or not, respecting the common knock; adopted, not derived.
-- Since BASIS 54 (V1.3): records 165 and 168 and the walking-back item left the count; K1's and K2's ends are stated on tallies (record 183a); record 193 stands where record 144 stood (record 195).
+  - holds: record 193, a hold of a context rearranges the listed outputs of its held rings, each turned over or not, respecting the common knock; adopted, not derived;
+  - two ways at a place: call 27 (the corner turn about an axis square to both); 19 Nov 13:31 (one two-part number at a place); 20 Nov 00:55 (two things at a place, one quarter turn shared), charged once, with the author's direction to derive it.
+- Statement readings (5, not counted): call 37 and record 218 (K5); record 207 (K4); Sib 550's fragment typing and Sib 551's runs as processes (the far end). None claims to exhaust the physical states, instruments or processes.
+- Since BASIS 58 (V1.4): record 108 left the open list (record 219); the K4 and K5 ends joined (record 221); statement readings are reported apart (record 222); K2's end on tallies carries clause 5 (record 223); the far end on n rings and its item (vi) joined, and record 165 came back (records 224 and 225).
 - The calculus: Laws of Form, shown and not counted.
 
 ## Gauge content, plainly

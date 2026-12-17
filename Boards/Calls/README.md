@@ -2,7 +2,7 @@
 
 Every proof in this repository is complete, but the chain's **ends** rest on premises. Some are inputs. The rest are the author's rulings and readings, each recorded with its time and its words. This page lists the ones that stand behind the chain's ends of record now, grouped by what they are about, and records which have left. An item leaves when a theorem under the same end supplies it, when it is a repeat of another item, or when no file under the ends uses it.
 
-> **Status.** At the builder's BASIS version 58 (13 December 2026), **9 inputs and the calculus** stand behind the ends, read as one list (record 148). Four are sentences of FOUNDATION_INPUTS: B01, B06 and two of the basement's. The count was made on revision 2026-12-09.1; revision 2026-12-13.1 adds one sentence to the basement, that the occupant's raw form has one orientation, and no end of record uses it. The other 5 are the author's calls, readings and records. The calculus, Laws of Form, is shown and not counted. One condition is open: record 108, whether the world closes on itself, at the grid's end. None of the 5 is derived from the six inputs, which are FOUNDATION_INPUTS' six commitments: B01, B02, B04, B06, B07a and B07b. Two of the six, B01 and B06, are on the list. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved and the record premise exactly D-OM (rows 538, 540). Since BASIS 54: K1's and K2's ends of record are stated on tallies (record 183a, BASIS 56); the circle's end has each link act as its number (record 191, BASIS 57); and a hold of a context, record 193, stands where record 144 stood (record 195, BASIS 58).
+> **Status.** At the builder's BASIS version 64 (16 December 2026), **13 inputs and the calculus** stand behind the ends, read as one list (record 148). Four are sentences of FOUNDATION_INPUTS: B01, B06 and two of the basement's (oriented multiplicity, said of records; a kept record is a mark that stays drawn). The other 9 are the author's calls, readings and records. The calculus, Laws of Form, is shown and not counted. Five statement readings are disclosed and not counted (record 222): each says how a clause of Paper 5's targets is to be read. One item is open: at the K4 and K5 ends, the relay's specific law and the tick law are supplied model choices. Shown and not counted: the grid end's two domain premises and record 219's edge equality. None of the 9 is derived from the six inputs, which are FOUNDATION_INPUTS' six commitments: B01, B02, B04, B06, B07a and B07b. Two of the six, B01 and B06, are on the list. FOUNDATION_INPUTS is at revision 2026-12-13.1; its sentence that the occupant's raw form has one orientation is used by no end of record. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved and the record premise exactly D-OM (rows 538, 540). Since BASIS 58: record 108 is off the open list (record 219, BASIS 59); the K4 and K5 ends joined (record 221, BASIS 60); statement readings are reported apart (record 222, BASIS 61); K2's end on tallies carries clause 5 (record 223, BASIS 62); and the far end on n rings and its item (vi) joined (records 224 and 225, BASIS 63 and 64).
 
 ## The chain on this page
 
@@ -10,35 +10,41 @@ Every proof in this repository is complete, but the chain's **ends** rest on pre
 flowchart TD
     G1["<b>Inputs</b> · 4<br/>B01; B06; oriented multiplicity, said of records;<br/>a kept record is a mark that stays drawn<br/>(FOUNDATION_INPUTS)"]
     G2["<b>A reading of an input</b> · 1<br/>call 7: records tell profiles apart"]
-    G3["<b>The occupant</b> · 2<br/>call 8 (record 141), with call 28 (record 171),<br/>call 1 by theorem (row 881) and a link acting<br/>as its number (record 191) under it; record 107"]
+    G3["<b>The occupant</b> · 3<br/>call 8 (record 141), with call 28 (record 171),<br/>call 1 by theorem (row 881) and a link acting<br/>as its number (record 191) under it; record 107;<br/>record 165: the carrier is the raw form of the occupant"]
     G4["<b>Sum</b> · 1<br/>call 30 as J3 (record 143): both sides<br/>survive, in unequal amounts"]
     G6["<b>Holds</b> · 1<br/>record 193: a hold of a context rearranges<br/>the listed outputs of its held rings,<br/>each turned over or not (C1)"]
+    G7["<b>Two ways at a place</b> · 3<br/>call 27: the corner turn about an axis square to both;<br/>19 Nov 13:31: one two-part number at a place;<br/>20 Nov 00:55: two things at a place, one quarter turn<br/>shared (charged once, at the pairing)"]
     CALC["<b>The calculus</b><br/>Laws of Form: shown, not counted"]
+    READ["<b>Statement readings</b> · 5, disclosed, not counted<br/>call 37, record 218 (K5); record 207 (K4);<br/>Sib 550's fragment and Sib 551's runs (the far end)"]
     subgraph ENDS["The chain's ends of record"]
         E1["one drawing, the members' sum, K3's end at a place<br/>and the field: families with no member repeated (row 814)"]
-        E2["the grid, without ruling A (row 877)"]
+        E2["the grid: the places runs that can be made reach<br/>(row 1572, record 219)"]
         E3["the circle, each link acting as its number (row 933)"]
         E4["two rings exchanged by a heading turn and two knocks;<br/>knocks and heading turns give every complex map (row 752)"]
-        E5["K1's and K2's ends on tallies (rows 918, 920, 923)"]
+        E5["K1's and K2's ends on tallies, K2's with clause 5<br/>(rows 2283, 923, 920)"]
+        E6["K4 at a pair of places and K5, on two whole<br/>Gaussian numbers per heading (rows 2272, 2277)"]
+        E7["the far end on n rings, and item (vi): the runs<br/>as the fragment's processes (rows 2287, 2291)"]
     end
-    OPEN108["<b>Record 108</b><br/>whether the world closes on itself:<br/>open, at the grid's end"]
+    OPENR["<b>The relay's law and the tick law</b><br/>supplied model choices: open,<br/>at the K4 and K5 ends"]
     G1 --> ENDS
     G2 --> ENDS
     G3 --> ENDS
     G4 --> ENDS
     G6 --> ENDS
+    G7 --> ENDS
     CALC --> ENDS
-    OPEN108 -.- E2
+    READ -.- ENDS
+    OPENR -.- E6
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
     classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
     classDef rulings fill:#fff3c4,stroke:#b38600,stroke-width:2px,color:#3a2e00;
     classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
-    class E1,E2,E3,E4,E5 onrulings;
-    class G2,G3,G4,G6 rulings;
+    class E1,E2,E3,E4,E5,E6,E7 onrulings;
+    class G2,G3,G4,G6,G7,READ rulings;
     class G1,CALC inputs;
-    class OPEN108 open;
+    class OPENR open;
     subgraph KEY["Key"]
         direction LR
         k1["Proved in Lean<br/>(none on this page)"]:::proved
@@ -50,7 +56,7 @@ flowchart TD
     KEY ~~~ G1
 ```
 
-The four ends of row 814 are asked of families with no member repeated; with every family in scope they are the earlier ends of rows 562 and 528, and none of them needs call 24. The grid's end (row 877) holds without ruling A: the rule at each place is named by no other premise and not in the conclusion, so its premise does no work. The circle's end (row 933) has each link act as its number, call 8's own reading (record 191): crossing a link multiplies by its number, so the end needs no walking back, and W left at BASIS 57. Row 880's end, with walking back the mirror, stays in the tree. Under record 193, the exchange of two rings is their heading turn then the first knocked twice, and the ring knocks and heading turns generate every complex map (row 752). K1's and K2's ends of record are stated on tallies over the Gaussian integers (record 183a): K2's ends without the master's two-ended score or state (row 918), and read on S's raw form, where a round is the knock and clauses 7, 9 and 11 hold (row 923); K1's score, read from the tallies' numbers, meets K1's three hypotheses (row 920). They reach record 165 through no definition of theirs, so it left at BASIS 56. The readout ends on n rings (rows 745 to 751) stay in the tree.
+The four ends of row 814 are asked of families with no member repeated; with every family in scope they are the earlier ends of rows 562 and 528, and none of them needs call 24. The grid's end is row 1572's statement 1 (records 219 and 220): B01, the sentence at runs and record 108's condition are said only of runs that can be made, and the condition is read in the edge form, so record 108 is off the open list. Row 877's end, with its all-runs scope, stays in the tree. The circle's end (row 933) has each link act as its number, call 8's own reading (record 191): crossing a link multiplies by its number, so the end needs no walking back. Under record 193, the exchange of two rings is their heading turn then the first knocked twice, and the ring knocks and heading turns generate every complex map (row 752). K1's and K2's ends of record are stated on tallies over the Gaussian integers (record 183a): K2's ends with clause 5 (row 2283, in row 918's place, record 223), and read on S's raw form (row 923); K1's score, read from the tallies' numbers, meets K1's three hypotheses (row 920). The K4 and K5 ends are stated on two whole Gaussian numbers per heading (rows 2272 and 2277, record 221). They bring in call 27, 19 Nov 13:31 and the 00:55 ruling, the last charged once, at the pairing, with the author's direction to derive it. The far end on n rings (row 2287, record 224): the occupant's fragment on n rings has the far end's sound form, by clause 11 and trace duality, with its effects and measurements saturated. Its states are rank-one, so state saturation holds only at one ring. Item (vi) (row 2291, record 225) adds the occupant's runs as the fragment's processes, each acting by one Kraus operator. These two ends bring record 165 back, through the n-ring readout layer. The readout ends on n rings (rows 745 to 751) stay in the tree.
 
 **Parked:** in FOUNDATION_INPUTS and used by no end: B02, B04, B07a, B07b, record 122 part 2, call 26, and the basement's ruling A.
 
@@ -66,7 +72,7 @@ The same colours mean the same thing on every page.
 
 ## How the count has moved
 
-From BASIS 32 the count is made by the builder's count tool, by clauses, and inputs are counted apart from calls. From BASIS 40 the basement is unbundled: each of its sentences is counted, and the calculus is shown and not counted. From BASIS 41 calls and inputs are one list (record 148), and a reading removes an item only by theorem (record 147).
+From BASIS 32 the count is made by the builder's count tool, by clauses, and inputs are counted apart from calls. From BASIS 40 the basement is unbundled: each of its sentences is counted, and the calculus is shown and not counted. From BASIS 41 calls and inputs are one list (record 148), and a reading removes an item only by theorem (record 147). From BASIS 61 statement readings, which say how a clause of a target is read, are reported apart and not counted (record 222).
 
 | Date | Version | Behind the ends | What left |
 |---|---|---|---|
@@ -100,7 +106,13 @@ From BASIS 32 the count is made by the builder's count tool, by clauses, and inp
 | 12 Dec | BASIS 55 | 12 inputs and the calculus | K1's end on n rings joins the ends of record (record 183). Nothing comes in |
 | 12 Dec | BASIS 56 | 10 inputs and the calculus | K1's and K2's ends are stated on tallies (record 183a, rows 909 to 927): record 165 leaves. Record 168 leaves and counts with the calculus: which ring is numbered first is a labelling, and it is no fact (record 187). The walking back (hσ) is counted as W, one for one (record 188) |
 | 12 Dec | BASIS 57 | 9 inputs and the calculus | W leaves: with each link acting as its number (record 191, row 933), the circle's end needs no walking back |
-| 13 Dec | BASIS 58 | **9 inputs and the calculus** | record 193, a hold of a context (C1), stands where record 144 stood, one for one (record 195). Nothing leaves |
+| 13 Dec | BASIS 58 | 9 inputs and the calculus | record 193, a hold of a context (C1), stands where record 144 stood, one for one (record 195). Nothing leaves |
+| 16 Dec | BASIS 59 | 9 inputs and the calculus | record 108 leaves the open list: the grid's end is row 1572's statement 1, with record 108 read in the edge form (records 219 and 220). Its two domain premises and the edge equality are shown, not counted |
+| 16 Dec | BASIS 60 | 15 inputs and the calculus | the K4 and K5 ends join the ends of record (record 221, rows 2272 and 2277). In come call 27, 19 Nov 13:31, the 00:55 ruling (once, at the pairing), call 37, record 218 and record 207 |
+| 16 Dec | BASIS 61 | 12 inputs and the calculus | premises and statement readings are reported apart (record 222): call 37, record 218 and record 207 say how a clause of a target is read, and are disclosed, not counted |
+| 16 Dec | BASIS 62 | 12 inputs and the calculus | K2's ends on tallies with clause 5 (row 2283) stand where row 918's stood (record 223). The relay's law and the tick law are shown open, as supplied model choices. Nothing leaves |
+| 16 Dec | BASIS 63 | 13 inputs and the calculus | the far end on n rings joins the ends of record (record 224, row 2287). Record 165 comes back; the fragment's typing is a statement reading |
+| 16 Dec | BASIS 64 | **13 inputs and the calculus** | item (vi) on n rings joins the ends of record (record 225, row 2291). Nothing comes in; the runs as processes are a statement reading |
 
 An item that leaves is not withdrawn. It stays of record as the author's ruling; it is only no longer *behind the ends*.
 
@@ -110,19 +122,21 @@ Shown for the ends as they stood at BASIS 35. Every end with hypotheses has a wo
 
 ## The rule for counting
 
-A ruling named in a note of a file under the ends is counted when it gives the meaning of a definition the ends use, or when it grounds a premise an end leaves open. It is not counted when the premise it grounded is supplied by a theorem under the same end (record 125). `FILES.txt` in this folder lists the 270 files under the ends. That list is the set searched.
+A ruling named in a note of a file under the ends is counted when it gives the meaning of a definition the ends use, or when it grounds a premise an end leaves open. It is not counted when the premise it grounded is supplied by a theorem under the same end (record 125). `FILES.txt` in this folder lists the 485 files in this board's import closure, the ends and the kept entries. The count itself is made from the ends' own inventory by the builder's count tool, with the overlays of record (the BASIS 64 count bundle).
 
 ## The ends
 
-At BASIS 58 the ends of record are eleven theorems in seven files:
+At BASIS 64 the ends of record are fifteen theorems in eleven files:
 - row 814: one drawing, the members' sum, K3's end at a place and the field, on families with no member repeated;
-- row 877: the grid on the places reached, without ruling A;
+- row 1572: the grid, on the places that runs that can be made reach (record 219);
 - row 933: the circle, with each link acting as its number;
 - row 752: the exchange of two rings is their heading turn then the first knocked twice, and the ring knocks and heading turns generate every complex map;
-- rows 918 and 923: K2's ends on tallies, and read on S's raw form;
-- row 920: K1's end on tallies.
+- rows 2283 and 923: K2's ends on tallies with clause 5, and read on S's raw form;
+- row 920: K1's end on tallies;
+- rows 2272 and 2277: the K4 end at a pair of places and the K5 end, on two whole Gaussian numbers per heading;
+- rows 2287 and 2291: the far end on n rings, and item (vi), the runs as the fragment's processes.
 
-All are imported by this board's `Board.lean`. With them are kept the ends of BASIS 54 they replace, row 880 (the circle, with walking back the mirror) and rows 745 to 751 (K2's readout on n rings), and the forms they stand beside:
+All are imported by this board's `Board.lean`. With them are kept the ends of earlier BASIS versions they replace, row 877 (the grid without ruling A), row 918 (K2's ends on tallies), row 880 (the circle, with walking back the mirror) and rows 745 to 751 (K2's readout on n rings), and the forms they stand beside:
 - rows 562, 528, 561, 529 and 550, the ends of BASIS 44;
 - row 559 (K2 under record 145) and row 532 (K2 in the scope of 16 November 19:24);
 - row 530, worlds and need;
@@ -133,19 +147,19 @@ All are imported by this board's `Board.lean`. With them are kept the ends of BA
 
 Older forms of the ends stay on [the K3 chain](../K3Chain).
 
-**What this page does not claim:** that any of the 5 calls, readings and records follows from the six inputs, or that the count cannot change. Records 191 and 193 are a reading and an adoption, not derivations. On the original occupant the record premise is exactly D-OM on the family map (rows 538, 540); where it has been tested since is in the builder's ledger.
+**What this page does not claim:** that any of the 9 calls, readings and records follows from the six inputs, or that the count cannot change. Records 191 and 193 are a reading and an adoption, not derivations. The 00:55 ruling is charged once, with the author's direction to derive it. The far end's states are rank-one; the reading of its fragment and of its runs makes no claim that they exhaust the physical states, instruments or processes. On the original occupant the record premise is exactly D-OM on the family map (rows 538, 540); where it has been tested since is in the builder's ledger.
 
 ## Axiom audit
 
 ```
-modules: 270; theorems audited: 2078
+modules: 485; theorems audited: 4950
 7 on [Classical.choice, Quot.sound]
-1310 on [Classical.choice, Quot.sound, propext]
-32 on [Quot.sound]
-175 on [Quot.sound, propext]
-220 on [propext]
-16 on [Classical.choice]
-318 on []
+3189 on [Classical.choice, Quot.sound, propext]
+42 on [Quot.sound]
+441 on [Quot.sound, propext]
+531 on [propext]
+18 on [Classical.choice]
+722 on []
 outside the standard three: 0 []
 ```
 
@@ -181,6 +195,12 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 - `Theorems.Thm_APFSib_K2_on_tallies_over_the_gaussian_integers_K2s_ends_restated_without_the_masters_two_ended_score_state_or_scores_runs_told_apart_the_order_and_the_soundness_read_on_tallies`
 - `Theorems.Thm_APFSib_K2_on_tallies_read_on_Ss_raw_form_a_round_is_the_knock_runs_act_as_their_maps_and_clauses_7_9_and_11_hold_read_on_S`
 - `Theorems.Thm_APFSib_K1s_end_on_tallies_the_score_read_from_tallies_numbers_meets_K1s_three_hypotheses_and_linearizes_the_occupants_score_of_a_completed_word_no_twoEnded_or_state`
+- `Theorems.Thm_APFOne_the_grids_end_with_an_edge_the_places_runs_that_can_be_made_reach_sit_one_to_one_in_the_grid_a_horizon_by_length_gives_a_bounded_piece_and_a_ring_wider_than_twice_it_meets_it`
+- `Theorems.Thm_APFSib_the_K4_end_restated_on_two_whole_gaussian_numbers_per_heading_so_the_turn_rules_four_part_number_is_not_reached`
+- `Theorems.Thm_APFSib_the_K5_end_restated_on_two_whole_gaussian_numbers_per_heading_so_the_turn_rules_four_part_number_is_not_reached`
+- `Theorems.Thm_APFSib_the_K2_ends_on_tallies_with_clause_5_beside_them_offered_in_place_of_row_918s_end`
+- `Theorems.Thm_APFSib_the_far_end_at_the_ends_of_record_the_occupants_fragment_on_n_rings_has_the_far_ends_sound_form_by_clause_11_and_trace_duality_and_its_effects_and_measurements_are_saturated`
+- `Theorems.Thm_APFSib_the_far_ends_item_vi_at_the_ends_of_record_each_run_acts_on_the_occupants_densities_by_one_kraus_operator_and_the_K5_ends_relay_only_up_to_the_scale_two`
 
 ## Gauge content, plainly
 

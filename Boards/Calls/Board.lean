@@ -1,17 +1,19 @@
 /-
 Board Calls: imports the end modules of this whiteboard. `lake build Boards.Calls.Board` builds exactly its chain.
-The ends of record at the builder's BASIS version 58 (13 December 2026), eleven theorems in seven files: row 814 (four
-ends on families with no member repeated: one drawing, the members' sum, K3's end at a place, and the field), row 877
-(the grid's end without ruling A), row 933 (the circle's end with each link acting as its number, record 191), row 752
-(the exchange of two rings is their heading turn then the first knocked twice, and the knocks and heading turns
-generate every complex map), rows 918 and 923 (K2's ends on tallies, and read on S's raw form) and row 920 (K1's end on
-tallies), by records 183a, 191 and 195. With them, kept as entries, the ends of BASIS 54 they replace and the forms they
-stand beside: row 880 (the circle with the knock respected and walking back the mirror), rows 745 to 751 (K2's readout
-on n rings), row 562 (one tally and K3's end in the installed sentence's own scope), row 528 (the members' sum), row 561
-(the field without call 26), row 529 (the grid on the places the runs reach), row 550 (the circle under record 143),
-row 559 (K2 under record 145) and row 532 (K2 in the scope of 16 November 19:24); row 530 (worlds and need); rows 538 and
-540 (one tally, K3 and the grid on the original occupant); row 541 (gauge: loops and frames); row 542 (a family is a
-superposition); and row 881 (call 1 by theorem, record 178).
+The ends of record at the builder's BASIS version 64 (16 December 2026), fifteen theorems in eleven files: row 814 (four
+ends on families with no member repeated: one drawing, the members' sum, K3's end at a place, and the field), row 1572
+(the grid's end with an edge, record 219), row 933 (the circle's end with each link acting as its number, record 191),
+row 752 (the exchange of two rings is their heading turn then the first knocked twice, and the knocks and heading turns
+generate every complex map), row 2283 (K2's ends on tallies with clause 5, record 223), row 923 (K2's ends read on S's
+raw form), row 920 (K1's end on tallies), rows 2272 and 2277 (the K4 and K5 ends on two whole Gaussian numbers per
+heading, record 221), row 2287 (the far end on n rings, record 224) and row 2291 (item (vi) on n rings, record 225).
+With them, kept as entries, the ends of earlier BASIS versions they replace and the forms they stand beside: row 877
+(the grid without ruling A), row 918 (K2's ends on tallies), row 880 (the circle with the knock respected and walking
+back the mirror), rows 745 to 751 (K2's readout on n rings), row 562 (one tally and K3's end in the installed sentence's
+own scope), row 528 (the members' sum), row 561 (the field without call 26), row 529 (the grid on the places the runs
+reach), row 550 (the circle under record 143), row 559 (K2 under record 145) and row 532 (K2 in the scope of 16
+November 19:24); row 530 (worlds and need); rows 538 and 540 (one tally, K3 and the grid on the original occupant); row
+541 (gauge: loops and frames); row 542 (a family is a superposition); and row 881 (call 1 by theorem, record 178).
 See README.md in this folder for the files and their sha256.
 -/
 import Theorems.Thm_APFOccupant_the_ends_at_a_place_and_at_the_field_hold_for_contexts_of_any_number_of_held_rings_so_no_end_needs_two
@@ -42,3 +44,9 @@ import Theorems.Thm_APFOccupant_with_each_link_acting_as_its_number_the_circles_
 import Theorems.Thm_APFSib_K2_on_tallies_over_the_gaussian_integers_K2s_ends_restated_without_the_masters_two_ended_score_state_or_scores_runs_told_apart_the_order_and_the_soundness_read_on_tallies
 import Theorems.Thm_APFSib_K2_on_tallies_read_on_Ss_raw_form_a_round_is_the_knock_runs_act_as_their_maps_and_clauses_7_9_and_11_hold_read_on_S
 import Theorems.Thm_APFSib_K1s_end_on_tallies_the_score_read_from_tallies_numbers_meets_K1s_three_hypotheses_and_linearizes_the_occupants_score_of_a_completed_word_no_twoEnded_or_state
+import Theorems.Thm_APFOne_the_grids_end_with_an_edge_the_places_runs_that_can_be_made_reach_sit_one_to_one_in_the_grid_a_horizon_by_length_gives_a_bounded_piece_and_a_ring_wider_than_twice_it_meets_it
+import Theorems.Thm_APFSib_the_K4_end_restated_on_two_whole_gaussian_numbers_per_heading_so_the_turn_rules_four_part_number_is_not_reached
+import Theorems.Thm_APFSib_the_K5_end_restated_on_two_whole_gaussian_numbers_per_heading_so_the_turn_rules_four_part_number_is_not_reached
+import Theorems.Thm_APFSib_the_K2_ends_on_tallies_with_clause_5_beside_them_offered_in_place_of_row_918s_end
+import Theorems.Thm_APFSib_the_far_end_at_the_ends_of_record_the_occupants_fragment_on_n_rings_has_the_far_ends_sound_form_by_clause_11_and_trace_duality_and_its_effects_and_measurements_are_saturated
+import Theorems.Thm_APFSib_the_far_ends_item_vi_at_the_ends_of_record_each_run_acts_on_the_occupants_densities_by_one_kraus_operator_and_the_K5_ends_relay_only_up_to_the_scale_two

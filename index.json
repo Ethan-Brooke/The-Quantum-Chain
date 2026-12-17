@@ -1,12 +1,12 @@
 {
  "about": "Index of the Lean modules under the five boards of The Quantum Chain: each module with its path, sha256, the boards whose import closure contains it, its header title and status, its theorems with the axioms each depends on, and its definitions. Auto-generated declarations (equation lemmas, matchers, recursors, instances) are omitted. Generated from the build; do not edit by hand.",
- "release": "V1.4 (BASIS 58)",
+ "release": "V1.5 (BASIS 64)",
  "lean": "v4.33.1",
  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
  "counts": {
-  "modules": 913,
-  "theorems": 9013,
-  "definitions": 2927,
+  "modules": 950,
+  "theorems": 9221,
+  "definitions": 3129,
   "theorems_outside_the_standard_three": 0
  },
  "modules": [
@@ -75,7 +75,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The reading of \"irreducibly joint\" of 2026-11-12, tied to an alignment: its held family contains a tested task that needs a new record over a nonempty rest",
@@ -131,7 +132,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "PROPOSED Lean form of \"irreducibly joint\" in B06: a held family with a relation task that needs a new record",
@@ -149,7 +151,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Joint by the tie: a group of distinctions whose relation the occupant holds while every member is left with no side, so that the two ways of giving any member a side tie",
@@ -174,7 +177,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Two fuller supplied worlds for a relation held with its members raw: a ring of three members and three links with a turn at each member, and a square of nine readings of a pair whose rows and columns are the families read together",
@@ -1106,7 +1110,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A count of quarter turns added along the grid from the origin: the links of a line added from nought to a place on it, and for a way's links, those along the first axis to a place's first coordinate, then along the second, then along the third",
@@ -1319,7 +1324,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A word's action at a place, as ruled in call 35: what is held there alone, then the word, then a making there; two words of one way from the origin, six ticks alone and six ticks with a making partway; the matrix of the second's action; the same two words for each way of the joint; and the one world's actions at a place under call 35",
@@ -1402,7 +1408,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "One way's words of ticks, makings and the common quarter turn run through any links, the links turned over, and the weight such a word leaves at the origin; the list of six ticks; with one link of count one, the matrices by which six ticks and the word with a making partway act at the origin, each way's words on the joint, the weight the joint leaves where both makings keep it, the corner values and dual pieces at a place, and the one world's actions at a place each read by a making",
@@ -1519,7 +1526,8 @@
    "sha256": "116c5057c70d889acda1283ba5b1489982c4380c204542409bfa8a868c937d70",
    "boards": [
     "K3Chain",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The Choi corner. A positive map; the column read for peeling a positive map; a map of the first way with a reference of any finite type left as it was; a map of one way extended to the joint by the identity on a reference; its Choi matrix; a conjugation; the transpose; Kraus form; positive at a reference; positive on the corner",
@@ -1546,7 +1554,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The distinctions of the one world: each grid reading of the grid's half, read at the grid's context, and the side of each place of the marks' half",
@@ -1567,7 +1576,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The eight declared forms said of the one world: seven of them in every context, B05's floor at one context, the record of a distinction, the family cost, the occupant's state at every context, and the condition that a marks context's rows keep exactly their own places",
@@ -1601,6 +1611,26 @@
     "APFOne.TubeForm.FirstTest.EveryLineSingledOut",
     "APFOne.TubeForm.FirstTest.OnLine",
     "APFOne.TubeForm.FirstTest.SingledOut"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFOne_TheGridWithAnEdgeRunsThatCanBeMadeTheCountOfARunAndAWorldWhereRunsAreBoundedInLength",
+   "path": "Chain/Definitions/Def_APFOne_TheGridWithAnEdgeRunsThatCanBeMadeTheCountOfARunAndAWorldWhereRunsAreBoundedInLength.lean",
+   "sha256": "a42df32fa1832c964d4a68f950b71eedff2c0b30cb693f652369de4c681f8f43",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The grid with an edge: the count of a run, runs bounded in length, the records of a point, and a ring of places",
+   "status": "SUPPLIED definitions; nothing here is an input or a claim.",
+   "theorems": [],
+   "definitions": [
+    "APFOne.GridWithAnEdge.Bounded",
+    "APFOne.GridWithAnEdge.coordRecord",
+    "APFOne.GridWithAnEdge.countHop",
+    "APFOne.GridWithAnEdge.ringHop",
+    "APFOne.GridWithAnEdge.ringRecord",
+    "APFOne.GridWithAnEdge.runCount"
    ]
   },
   {
@@ -1685,7 +1715,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The joint under the tube form. The matrices by which six ticks and the word with a making partway act at a place of each of the four classes; a value chosen by a place's class; the four contexts of one way at any place, their matrices, their closing sides and their words; both ways' words run on a joint field; the weights one way and the joint leave at any place; the corner after two ways' matrices; and the one world's actions at any place, each word read by a making there",
@@ -1751,7 +1782,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The loop count of a way's links, the count of quarter turns around the square of places with a corner at a place and sides along two axes; and, for the test of whether a loop count is seen, a joint at one place, one link of a given count, five ticks of the first way, and the word of those ticks and a making",
@@ -1790,7 +1822,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The mirror of a way's field, conjugating each number, turning the part against the axis over, and turning the whole by a quarter turn for each step from the origin; one way's words of ticks, makings and the common quarter turn, and what they leave held at the origin; and, with one link of count one, six ticks, the word with a making partway, and four record weights at the origin",
@@ -1819,7 +1852,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The nine readings of the square taken off the joint of the two ways at the one world's tie: a frame for each way, a reading of one way or of the pair in a frame, and what can be found in turn on each line of the square",
@@ -1851,7 +1885,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The one world's actions at a place, each word read by a making there as call 35 rules: each way's makings, the tie's makings, the common quarter turn, and each way's word with a making partway followed by that way's making at the place on either side",
@@ -1916,7 +1951,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Call 33 as amended: the quarter-turn variant of the grid half and the quarter-turn one world. Each way's links between places count quarter turns; each tick reads them as Sib's tick through links; a way turned place by place by quarter turns with its links turned to match; a one world state at even links; and the sign variant's links as quarter-turn links, odd being two",
@@ -2017,7 +2053,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Call 33 (c), the test: the sign variant of the grid half. A way's number at a place times minus one; links between places for each way, per axis; the tick of each way reading the links it crosses as signs; and the sign variant's step and what can follow",
@@ -2055,7 +2092,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Step 3 on the sign turn: the signed one world, the sign variant of the grid half and the world of marks joined as the one world joins the grid and the marks, with the one world's fragments, records, bills and capacity; a sign at a place; and a one world state at even links",
@@ -2079,7 +2117,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Call 33 as amended, step 4: the source data of the quarter-turn one world, its distinctions being the one world's read with the links forgotten, renamed one to one to the one world's; what reads them; the occupant, its alignment and the actual joint; and seven of the declared forms said of it",
@@ -2109,7 +2148,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The source data of the one world: a protocol is a grid protocol followed by a marks protocol; what a protocol keeps; a record reads a distinction when it is that grid reading's record or that place's; the occupant, a tied pair and the modulator's marked place, carrying the pair's record and the place's side",
@@ -2176,7 +2216,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The ring brought to the one world's tie: a way turned over, the tie with two links between its two ways, a turn at a way that turns that way over and both links, and the pair's mark read through a link",
@@ -2315,7 +2356,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The tube form, links of a way that give a loop count of one on every square of the plane of the first two axes whose corners have both coordinates even; a place moved by another; a field moved; links read from a moved place; a word moved; the weight a word through links leaves at any place; and the class of a place",
@@ -2366,7 +2408,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Call 31: a variant of the one world's grid with a link for each context and place, whose making of the tie reads and writes the pair through the link; a turn of a way at a place that turns the joint there and the links at that place",
@@ -2389,7 +2432,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Step 1 of building the variant as a world: the variant's step on its own states, and what can follow in it, with the grid's records, bills and capacity",
@@ -2535,7 +2579,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Two ways at two places. The weight the joint leaves with the first way at one place and the second at another, read at the corner both closing makings keep after the first way's word of one context at its place and the second way's word of another at its place; and the one world's actions there, each way's words read by that way's making at its own place",
@@ -2554,7 +2599,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "What can be found in turn from a joint of two ways, read as what a record allows: the sides on which the first way can be found and then the second, with the joint at the one world's tie",
@@ -2599,7 +2645,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Contextual continuation equivalence of words",
@@ -2708,7 +2755,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A protocol draws exactly a family; every part of a family can be drawn alone",
@@ -2868,7 +2916,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "An occupant of a family: a protocol that serves it, keeps no record it does not need, bills exactly the cost of the records it keeps and bills no more than any protocol serving it; and the availability sentence in those words",
@@ -2905,7 +2954,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A record ledger: records each carry a cost, a protocol keeps a finite set of them, its bill is the sum of their costs, and the records a distinction needs are those every sufficient set contains",
@@ -2953,7 +3003,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Regulation on the word vocabulary: disturbances, budgeted responses, held marks",
@@ -3019,7 +3070,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "On a record ledger, a counted family: within capacity, each member tested and support-novel over the others, and each member, held alone, needing a record of positive cost that the others together do not need",
@@ -3051,7 +3103,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The least bill: one cost a record carries on any source data, the least bill among the protocols that maintain it",
@@ -3068,7 +3121,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "On a record ledger: the records a family needs are those every protocol serving it keeps; the ledger form of K1's score for two members of an indexed family is the total cost of the records both are party to",
@@ -3088,7 +3142,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "On a record ledger: the ledger form of the score of two families is their shared cost; a counted family is a finite family within capacity, tested, each member support-novel over the others; and the availability sentence",
@@ -3107,7 +3162,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The class of a mark among the combinations of marks: one vector for the mark held and for the mark read",
@@ -3322,7 +3378,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The weighted record model of the ledger's family cost",
@@ -3362,7 +3419,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The shared cost of two families: the cost of holding them apart less the cost of holding them together",
@@ -3637,7 +3695,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "What a state holds, as a class. RULED for what is recorded: the records its held family keeps. Two other candidates, not chosen, are kept as typed",
@@ -4346,7 +4405,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Supplied data for small worlds with two raw states, and the eight declared forms stated on that data",
@@ -5042,7 +5102,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "For the world with the tie: the word and protocol that read a list of records, the records a distinction needs, the family cost, and the statement that the eight declared forms hold on the supplied data",
@@ -5547,6 +5608,23 @@
    ]
   },
   {
+   "module": "Definitions.Def_APFSib_AK5TargetOnTheJointTheChoiCornerFaithfulAndFullTheLocalIdentityExtensionTheMovesPositiveAtEveryReferenceAndTheTraceAccountedForTheSuppliedMovesOfAWay",
+   "path": "Chain/Definitions/Def_APFSib_AK5TargetOnTheJointTheChoiCornerFaithfulAndFullTheLocalIdentityExtensionTheMovesPositiveAtEveryReferenceAndTheTraceAccountedForTheSuppliedMovesOfAWay.lean",
+   "sha256": "e0d4999f6dd0a92b6619f55149b2435cb4da52d457124e200ad470959401cfd3",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A K5 target on the joint: the Choi corner faithful and full, the local identity extension, the moves positive at every reference, and the trace accounted for; the supplied moves of a way",
+   "status": "SUPPLIED definitions; no claim.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.KFiveTarget.K5Target",
+    "APFSib.KFiveTarget.outcomes",
+    "APFSib.KFiveTarget.wayMoves"
+   ]
+  },
+  {
    "module": "Definitions.Def_APFSib_ALabelledTreeWithALabelledFollowOnSetAtEachOfItsEndsByTheLabelOfThatEnd",
    "path": "Chain/Definitions/Def_APFSib_ALabelledTreeWithALabelledFollowOnSetAtEachOfItsEndsByTheLabelOfThatEnd.lean",
    "sha256": "d7d7c79b71c36ed92927cc5781327a2f15c0e4eb0e0d7adb217fd941a231e559",
@@ -5939,7 +6017,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "K2's clause 7 part (a) at one place. Sixteen completed contexts of the world of two ways at a place, each the second way turned, then the first way turned, then a making by each way (call 35: a word's action at a place is the word followed by a making there); the four one-way pieces they read back; the coefficients that write a unit of one way from those pieces; and the record share of a completed context on a held joint",
@@ -6194,7 +6273,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A making as an effect for a score (its own adjoint), the unit of each corner of a joint, and a score that agrees with K1's ruled score at the four corners",
@@ -6443,7 +6523,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "K2 at one place. The joint of two ways at a place read as four complex numbers, one at each corner; the matrices of what acts on it in the world of two ways at a place (each way's two makings and each way's turn onto its next axis) and in the one world at a place (the makings, the tie's two makings and the common quarter turn); the matrix of a word; the weight form on the four numbers; and the state a held joint gives",
@@ -6554,7 +6635,8 @@
    "path": "Chain/Definitions/Def_APFSib_TheMatrixOfALinearFunctionalOnMatricesReadOffItsValuesOnTheMatrixUnits.lean",
    "sha256": "b1141ecbf01eb12ecff93465aac32580f68dd33ca4281ef75c07a08f9dcd984b",
    "boards": [
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The matrix of a linear functional on the matrices of rank n, read off its values on the matrix units",
@@ -6631,6 +6713,41 @@
     "APFSib.ResRetry.startWeight",
     "APFSib.ResRetry.succTree",
     "APFSib.ResRetry.tryThen"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFSib_TheOccupantsFragmentOnNRingsItsStatesNumbersOfSizeOneItsEffectsTheReadoutAlgebrasMembersEveryStateReadsBetweenNoughtAndItsSizeAndItsWeightTheStatesReading",
+   "path": "Chain/Definitions/Def_APFSib_TheOccupantsFragmentOnNRingsItsStatesNumbersOfSizeOneItsEffectsTheReadoutAlgebrasMembersEveryStateReadsBetweenNoughtAndItsSizeAndItsWeightTheStatesReading.lean",
+   "sha256": "710a9831001646c4938640cebc7e230382e1fc8a92c46dc2f5585c7cc8d14714",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The occupant's fragment on n rings: its states, numbers of size one; its effects, the readout algebra's self-adjoint members every state reads between nought and its size; its measurements, finitely many effects summing to the unit; and its weight, the state's reading",
+   "status": "SUPPLIED definitions. The typing choice: the fragment is the one the K2 ends of record read. Its states are the numbers of size one (clause 9's states), its effects the self-adjoint members of the readout algebra that every state reads between nought and its own size (clause 11's effects), its measurements finitely many effects summing to the unit (clause 11's measurements), and its weight the state's reading of the effect. No mixture of numbers is a state here.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.TheFarEndAtTheEnds.OccEf",
+    "APFSib.TheFarEndAtTheEnds.OccMs",
+    "APFSib.TheFarEndAtTheEnds.OccSt",
+    "APFSib.TheFarEndAtTheEnds.complexForm",
+    "APFSib.TheFarEndAtTheEnds.occupantFragment"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFSib_TheOccupantsRunsAsTheProcessesOfItsFragmentOnNRingsAndTheDensityOfANumber",
+   "path": "Chain/Definitions/Def_APFSib_TheOccupantsRunsAsTheProcessesOfItsFragmentOnNRingsAndTheDensityOfANumber.lean",
+   "sha256": "5c89a5ab3bb23f0062fb13abd2bd8c72949c709197ef9df432beed0b11cf4021",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The occupant's runs as the processes of its fragment on n rings, and the density of a number",
+   "status": "SUPPLIED definitions. The typing choice: the fragment's processes are the occupant's runs, each acting on a number of size one by its matrix. A run keeps the size, by the unitarity on file, so it carries a state to a state.",
+   "theorems": [],
+   "definitions": [
+    "APFSib.TheFarEndAtTheEnds.densityOf",
+    "APFSib.TheFarEndAtTheEnds.occupantProcesses"
    ]
   },
   {
@@ -6744,7 +6861,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The record of two ways read together as one pair of records, K1's table on such pairs, and a score that agrees with K1's ruled score on pairs read together",
@@ -7675,7 +7793,8 @@
    "boards": [
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The far end, stated: a finite fragment's operational data, a finite complex representation meeting items (i) to (vi) of Paper 5's finite-fragment soundness theorem, and the four further conditions of its strong saturation form, named as further Ks",
@@ -7839,6 +7958,355 @@
    ]
   },
   {
+   "module": "Definitions.Def_APFTwoG_AWaysNumberAsTwoWholeGaussianNumbersOneForEachHeadingTheirSumAndWholeMultiples",
+   "path": "Chain/Definitions/Def_APFTwoG_AWaysNumberAsTwoWholeGaussianNumbersOneForEachHeadingTheirSumAndWholeMultiples.lean",
+   "sha256": "91c54f1f79a5c4fd283c1bd835ce0c84b8ad46318ee2924e3c19ecb0d0ca62cb",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A way's number as two whole Gaussian numbers, one for each heading; their sum and whole multiples",
+   "status": "SUPPLIED definitions. The typing choice: a way's number is four whole numbers read as two whole Gaussian numbers, r + x i on the first heading and y + z i on the second (Sib 539: the world's pair is the Gaussian product on each pair of headings; row 1660: cpart reads the same two). The parts keep the names r, x, y, z of the four-part number, part for part, so that every restated proof is the original's text with the names of the table below; the names carry no reading of axes. This file has no product of two numbers: the turn rule's quaternion product (qmul), and the three rulings that ground it (19 Nov 05:17, 19 Nov 07:30, 20 Nov 13:10), are not here.",
+   "theorems": [
+    {
+     "name": "APFTwoG.NumG.ext",
+     "axioms": []
+    },
+    {
+     "name": "APFTwoG.NumG.ext_iff",
+     "axioms": []
+    }
+   ],
+   "definitions": [
+    "APFTwoG.NumG",
+    "APFTwoG.NumG.first",
+    "APFTwoG.NumG.r",
+    "APFTwoG.NumG.second",
+    "APFTwoG.NumG.x",
+    "APFTwoG.NumG.y",
+    "APFTwoG.NumG.z",
+    "APFTwoG.gadd",
+    "APFTwoG.gscale"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFTwoG_AWaysNumberTimesAGaussianIntegerOnTheTwoGaussianNumber",
+   "path": "Chain/Definitions/Def_APFTwoG_AWaysNumberTimesAGaussianIntegerOnTheTwoGaussianNumber.lean",
+   "sha256": "57f05871ac7cb672aa97b6a7e63c45cc48cbb5ca1ac8534a01bef6420ebc4ab7",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A way's number times a Gaussian integer, and a state of the mark world with its number so multiplied, restated on two whole Gaussian numbers per heading",
+   "status": "DEFINITIONS (supplied, no premise).",
+   "theorems": [],
+   "definitions": [
+    "APFTwoG.KFiveReading.gmul",
+    "APFTwoG.KFiveReading.gmulSt"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFTwoG_AWaysTwoGaussianNumberReadAsTwoComplexNumbers",
+   "path": "Chain/Definitions/Def_APFTwoG_AWaysTwoGaussianNumberReadAsTwoComplexNumbers.lean",
+   "sha256": "3635f412cff5a8b9380b47791d05ab1b975b3df4c195432973a36b99ad526abb",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A way's two Gaussian numbers read as two complex numbers",
+   "status": "SUPPLIED definition, as row 1588's (record 218 reads a way's number as its rank-one matrix through it).",
+   "theorems": [],
+   "definitions": [
+    "APFTwoG.Place.cpart"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFTwoG_MarkAndMakingOnTheTwoGaussianNumber",
+   "path": "Chain/Definitions/Def_APFTwoG_MarkAndMakingOnTheTwoGaussianNumber.lean",
+   "sha256": "36ef16264e1051d8c229d68ae6ade281b4032db67be32467c624c194a5374267",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A place of the grid world with three marks, one for each axis: the two sides of a mark, a making that gains a side and keeps its record, a reading of a record, and the turn to the next axis, which keeps none, restated on two whole Gaussian numbers per heading",
+   "status": "SUPPLIED. A world of this seat's, in the shape of the pull-back seat's two-sided world, with the grid world's two-part number in the place of its held circle. Supplied: that an axis at a place is a mark and its two headings the mark's two sides; that a making leaves what is held wholly on the heading gained; that the turn to the next axis can be taken in place with no hop; that the three turns act alike; that a record costs one unit and the capacity is six.",
+   "theorems": [],
+   "definitions": [
+    "APFTwoG.MarkWorld.Fr",
+    "APFTwoG.MarkWorld.InClass",
+    "APFTwoG.MarkWorld.Raw",
+    "APFTwoG.MarkWorld.Rc",
+    "APFTwoG.MarkWorld.Res",
+    "APFTwoG.MarkWorld.SideOpen",
+    "APFTwoG.MarkWorld.St",
+    "APFTwoG.MarkWorld.act",
+    "APFTwoG.MarkWorld.bothListed",
+    "APFTwoG.MarkWorld.calibration",
+    "APFTwoG.MarkWorld.cap",
+    "APFTwoG.MarkWorld.gain",
+    "APFTwoG.MarkWorld.keptFrag",
+    "APFTwoG.MarkWorld.kf",
+    "APFTwoG.MarkWorld.made",
+    "APFTwoG.MarkWorld.partOn",
+    "APFTwoG.MarkWorld.readRec",
+    "APFTwoG.MarkWorld.readSide",
+    "APFTwoG.MarkWorld.relay",
+    "APFTwoG.MarkWorld.resource",
+    "APFTwoG.MarkWorld.runs",
+    "APFTwoG.MarkWorld.step",
+    "APFTwoG.MarkWorld.turnNext"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFTwoG_MarksOnTheGridOnTheTwoGaussianNumber",
+   "path": "Chain/Definitions/Def_APFTwoG_MarksOnTheGridOnTheTwoGaussianNumber.lean",
+   "sha256": "57678e72475a38f610dc1e13df096708846bdc7091f8185eb7822e209734768d",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Marks at every place of the grid: a way's two-part number at each place, a record of the rule that turns it onto the next axis and hops it one place, a making at a place that gains a side and leaves what is held at that place, and readings, restated on two whole Gaussian numbers per heading",
+   "status": "SUPPLIED. Supplied: one way only; the axes taken round and round (the order with the axes there and back, row 9 of the world ledger, is NOT modelled); the context is the axis the whole field is laid along, the same at every place; a making at a place leaves what is held wholly at that place, on the heading gained; a record costs one unit; one capacity for the whole patch.",
+   "theorems": [],
+   "definitions": [
+    "APFTwoG.MarkGrid.Fr",
+    "APFTwoG.MarkGrid.HeldInBox",
+    "APFTwoG.MarkGrid.InClass",
+    "APFTwoG.MarkGrid.Raw",
+    "APFTwoG.MarkGrid.Rc",
+    "APFTwoG.MarkGrid.Res",
+    "APFTwoG.MarkGrid.St",
+    "APFTwoG.MarkGrid.act",
+    "APFTwoG.MarkGrid.ahead",
+    "APFTwoG.MarkGrid.behind",
+    "APFTwoG.MarkGrid.calibration",
+    "APFTwoG.MarkGrid.cap",
+    "APFTwoG.MarkGrid.gain",
+    "APFTwoG.MarkGrid.grow",
+    "APFTwoG.MarkGrid.hopOf",
+    "APFTwoG.MarkGrid.keptFrag",
+    "APFTwoG.MarkGrid.kf",
+    "APFTwoG.MarkGrid.made",
+    "APFTwoG.MarkGrid.onlyAt",
+    "APFTwoG.MarkGrid.readSide",
+    "APFTwoG.MarkGrid.resource",
+    "APFTwoG.MarkGrid.runs",
+    "APFTwoG.MarkGrid.step",
+    "APFTwoG.MarkGrid.tickField"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFTwoG_OnTheGridOfTwoWaysAFragmentsAndAWordsFieldMapAndRecordMapOnTheTwoGaussianNumber",
+   "path": "Chain/Definitions/Def_APFTwoG_OnTheGridOfTwoWaysAFragmentsAndAWordsFieldMapAndRecordMapOnTheTwoGaussianNumber.lean",
+   "sha256": "f284da7f0cbba9c5c4a8d16eee8bca1b6851fde10f70e846e1058d680cd3b183",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "On the grid of two ways: a fragment's and a word's field map and record map, their readings, and each way's words as words of the world, restated on two whole Gaussian numbers per heading",
+   "status": "DEFINITIONS. No ruling is typed here.",
+   "theorems": [],
+   "definitions": [
+    "APFTwoG.MoveGivenRecords.ReadsPass",
+    "APFTwoG.MoveGivenRecords.fieldOf",
+    "APFTwoG.MoveGivenRecords.fragReads",
+    "APFTwoG.MoveGivenRecords.hopsFirst",
+    "APFTwoG.MoveGivenRecords.hopsSecond",
+    "APFTwoG.MoveGivenRecords.noField",
+    "APFTwoG.MoveGivenRecords.recsOf",
+    "APFTwoG.MoveGivenRecords.wordField",
+    "APFTwoG.MoveGivenRecords.wordFirst",
+    "APFTwoG.MoveGivenRecords.wordRecs",
+    "APFTwoG.MoveGivenRecords.wordSecond"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFTwoG_TheGridsOwnWordsAtAPairOfPlacesOnTheTwoGaussianNumber",
+   "path": "Chain/Definitions/Def_APFTwoG_TheGridsOwnWordsAtAPairOfPlacesOnTheTwoGaussianNumber.lean",
+   "sha256": "5b559f27b5cab91e7a80ef2cacf0d6ecfd15398eb1aecb05e177c1bbaeaedc58",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The grid's own words at a pair of places: runs of one way that end in the context they began in, read on the joint field; the ring they generate; and moves at one place, and at one pair of places, restated on two whole Gaussian numbers per heading",
+   "status": "SUPPLIED definitions; nothing here is an input or a claim.",
+   "theorems": [],
+   "definitions": [
+    "APFTwoG.GridK4.GenF",
+    "APFTwoG.GridK4.Words1",
+    "APFTwoG.GridK4.Words2",
+    "APFTwoG.GridK4.at1",
+    "APFTwoG.GridK4.at2",
+    "APFTwoG.GridK4.atPair",
+    "APFTwoG.GridK4.coef",
+    "APFTwoG.GridK4.exch",
+    "APFTwoG.GridK4.fadd",
+    "APFTwoG.GridK4.fneg",
+    "APFTwoG.GridK4.move",
+    "APFTwoG.GridK4.part",
+    "APFTwoG.GridK4.round1",
+    "APFTwoG.GridK4.roundList",
+    "APFTwoG.GridK4.single",
+    "APFTwoG.GridK4.walk1",
+    "APFTwoG.GridK4.walk2"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFTwoG_TheK4TargetAtAPairOfPlacesOnTheTwoGaussianNumber",
+   "path": "Chain/Definitions/Def_APFTwoG_TheK4TargetAtAPairOfPlacesOnTheTwoGaussianNumber.lean",
+   "sha256": "7f786a9b3a16caff78204713a16ad6a59928109b25ad849ab41c142f45d5e59b",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The K4 target at a pair of places: the ring a set of moves generates, Paper 5's clauses 25 to 28 for two embeddings of a way's operations into moves of the joint, and the grid's turn and making as moves of each way, restated on two whole Gaussian numbers per heading",
+   "status": "SUPPLIED definitions; a target, not an input and not a claim.",
+   "theorems": [],
+   "definitions": [
+    "APFTwoG.TheK4Target.Generated",
+    "APFTwoG.TheK4Target.GoesWith",
+    "APFTwoG.TheK4Target.K4Target",
+    "APFTwoG.TheK4Target.MakingsAndKnock",
+    "APFTwoG.TheK4Target.MovesOf",
+    "APFTwoG.TheK4Target.TurnsAndKnock",
+    "APFTwoG.TheK4Target.TurnsAndMakings",
+    "APFTwoG.TheK4Target.fourTerm",
+    "APFTwoG.TheK4Target.jneg",
+    "APFTwoG.TheK4Target.readBottom",
+    "APFTwoG.TheK4Target.readTop",
+    "APFTwoG.TheK4Target.unitBottom",
+    "APFTwoG.TheK4Target.unitJoint00",
+    "APFTwoG.TheK4Target.unitJoint01",
+    "APFTwoG.TheK4Target.unitJoint10",
+    "APFTwoG.TheK4Target.unitJoint11",
+    "APFTwoG.TheK4Target.unitTop",
+    "APFTwoG.TheK4Target.wayMake1",
+    "APFTwoG.TheK4Target.wayMake2",
+    "APFTwoG.TheK4Target.wayTurn1",
+    "APFTwoG.TheK4Target.wayTurn2",
+    "APFTwoG.TheK4Target.zero4"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFTwoG_TwoWaysAtAPlaceOnTheTwoGaussianNumber",
+   "path": "Chain/Definitions/Def_APFTwoG_TwoWaysAtAPlaceOnTheTwoGaussianNumber.lean",
+   "sha256": "d1305c3725dc1f76342c726f7697a5ee78f4ea91a438ed5bc2b2a856e2edf05a",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Two ways at a place with marks: a joint of their two numbers, the common quarter turn, an operation on one way given by what it makes of the two unit numbers, its action on the first and on the second way of a joint, the antisymmetric joint and the joint with a reference of the same type, restated on two whole Gaussian numbers per heading",
+   "status": "SUPPLIED, and not ruled. Supplied: that two ways at a place hold a joint of their two numbers, with the common quarter turn of either way counted as the same turn of the joint (the balanced product, which Paper 5 says is to be derived and not assumed); that an operation on one way acts on the joint and leaves the other way as it was.",
+   "theorems": [],
+   "definitions": [
+    "APFTwoG.TwoWays.IsAnti",
+    "APFTwoG.TwoWays.Joint2",
+    "APFTwoG.TwoWays.actFirst",
+    "APFTwoG.TwoWays.actSecond",
+    "APFTwoG.TwoWays.choiJoint",
+    "APFTwoG.TwoWays.cmul",
+    "APFTwoG.TwoWays.firstOpen",
+    "APFTwoG.TwoWays.gainFirst",
+    "APFTwoG.TwoWays.jadd",
+    "APFTwoG.TwoWays.jcmul",
+    "APFTwoG.TwoWays.jointOf",
+    "APFTwoG.TwoWays.jquarter",
+    "APFTwoG.TwoWays.opOn",
+    "APFTwoG.TwoWays.pairOf",
+    "APFTwoG.TwoWays.partOnH",
+    "APFTwoG.TwoWays.quarter",
+    "APFTwoG.TwoWays.relayH",
+    "APFTwoG.TwoWays.secondOpen",
+    "APFTwoG.TwoWays.singlet",
+    "APFTwoG.TwoWays.turnBoth"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFTwoG_TwoWaysOnTheGridOnTheTwoGaussianNumber",
+   "path": "Chain/Definitions/Def_APFTwoG_TwoWaysOnTheGridOnTheTwoGaussianNumber.lean",
+   "sha256": "2390d535147386b291c47e04abb8fa7721749e2334d0f998864f04fe376683fb",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Two ways on the grid: what the two hold for each pair of places, a record of the rule for each way, a making by each way at a place, the records and the bill, the pair of two fields, and the mirror image of a field, restated on two whole Gaussian numbers per heading",
+   "status": "SUPPLIED. The joint at each pair of places is the joint the author ruled for one place; that two things at two different places hold such a joint is this seat's step and is NOT RULED. Each way moves by the one-axis rule on its own; a making by a way at a place leaves that way at that place; a record costs one unit; the capacity is given.",
+   "theorems": [],
+   "definitions": [
+    "APFTwoG.TwoWaysGrid.Ctx",
+    "APFTwoG.TwoWaysGrid.Fr",
+    "APFTwoG.TwoWaysGrid.InClass",
+    "APFTwoG.TwoWaysGrid.JField",
+    "APFTwoG.TwoWaysGrid.Raw",
+    "APFTwoG.TwoWaysGrid.Rc",
+    "APFTwoG.TwoWaysGrid.Res",
+    "APFTwoG.TwoWaysGrid.St",
+    "APFTwoG.TwoWaysGrid.act",
+    "APFTwoG.TwoWaysGrid.calibration",
+    "APFTwoG.TwoWaysGrid.cap",
+    "APFTwoG.TwoWaysGrid.gain",
+    "APFTwoG.TwoWaysGrid.keptFrag",
+    "APFTwoG.TwoWaysGrid.kf",
+    "APFTwoG.TwoWaysGrid.made",
+    "APFTwoG.TwoWaysGrid.madeF",
+    "APFTwoG.TwoWaysGrid.madeFirstF",
+    "APFTwoG.TwoWaysGrid.madeSecondF",
+    "APFTwoG.TwoWaysGrid.negP",
+    "APFTwoG.TwoWaysGrid.openAt",
+    "APFTwoG.TwoWaysGrid.openFirstAt",
+    "APFTwoG.TwoWaysGrid.openSecondAt",
+    "APFTwoG.TwoWaysGrid.pairF",
+    "APFTwoG.TwoWaysGrid.readSide",
+    "APFTwoG.TwoWaysGrid.recAt",
+    "APFTwoG.TwoWaysGrid.resource",
+    "APFTwoG.TwoWaysGrid.runs",
+    "APFTwoG.TwoWaysGrid.step",
+    "APFTwoG.TwoWaysGrid.swapJ",
+    "APFTwoG.TwoWaysGrid.tickFirst",
+    "APFTwoG.TwoWaysGrid.tickSecond",
+    "APFTwoG.TwoWaysGrid.zeroJ"
+   ]
+  },
+  {
+   "module": "Definitions.Def_APFTwoG_TwoWaysWorldOnTheTwoGaussianNumber",
+   "path": "Chain/Definitions/Def_APFTwoG_TwoWaysWorldOnTheTwoGaussianNumber.lean",
+   "sha256": "36b4b9b8e916a36a27d9038880f1a4f3939d80370dd34c6981793d7bc5513737",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Two ways at a place as a world with records: a making or a reading for either way, a turn of either way onto its next axis, the bill by the number of records kept, and the continuation class, restated on two whole Gaussian numbers per heading",
+   "status": "SUPPLIED. The joint is supplied and NOT RULED. Supplied besides: each way has its own three marks at the place and its own records; each way is turned onto its next axis on its own; a making by one way leaves the joint as the making leaves that way's part of it; a record costs one unit and the capacity is twelve.",
+   "theorems": [],
+   "definitions": [
+    "APFTwoG.TwoWays.Ctx",
+    "APFTwoG.TwoWays.Fr",
+    "APFTwoG.TwoWays.InClass",
+    "APFTwoG.TwoWays.Raw",
+    "APFTwoG.TwoWays.Rc",
+    "APFTwoG.TwoWays.Res",
+    "APFTwoG.TwoWays.St",
+    "APFTwoG.TwoWays.act",
+    "APFTwoG.TwoWays.axisOf",
+    "APFTwoG.TwoWays.calibration",
+    "APFTwoG.TwoWays.cap",
+    "APFTwoG.TwoWays.gain",
+    "APFTwoG.TwoWays.gainSecond",
+    "APFTwoG.TwoWays.gained",
+    "APFTwoG.TwoWays.keptFrag",
+    "APFTwoG.TwoWays.kf",
+    "APFTwoG.TwoWays.made",
+    "APFTwoG.TwoWays.readSide",
+    "APFTwoG.TwoWays.recOf",
+    "APFTwoG.TwoWays.resource",
+    "APFTwoG.TwoWays.runs",
+    "APFTwoG.TwoWays.sideOpen",
+    "APFTwoG.TwoWays.step",
+    "APFTwoG.TwoWays.turnFirst",
+    "APFTwoG.TwoWays.turnSecond"
+   ]
+  },
+  {
    "module": "Definitions.Def_APF_B01_DeclaredInput",
    "path": "Chain/Definitions/Def_APF_B01_DeclaredInput.lean",
    "sha256": "9dd8c7f218adcd2c4dd4b2f8ea1236c75bc7054d667d10d7004bf76819635258",
@@ -7987,7 +8455,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A proposed declared form for the reduced B06 of proposed inputs revision 2026-11-18.1: its first nine sentences, on the data of the present declared form with the record data added",
@@ -8005,7 +8474,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A proposed declared form for the reduced B06 with its seventh sentence said of every process, as the author ruled on 2026-11-20: every process pays epsilon for each record it keeps, and nothing else",
@@ -8023,7 +8493,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A proposed declared form for all eleven sentences of the reduced B06 of proposed inputs revision 2026-11-18.1: the form for sentences 1 to 9 read on the foundation's words, with the two kept sentences on processes added",
@@ -8394,7 +8865,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A family built by more genuinely new tested distinctions than the capacity can pay for is not admissible, and a context with less than one floor of spare capacity cannot take one more",
@@ -8442,7 +8914,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A support-novel chain in an admissible family has at most C/epsilon members",
@@ -8466,7 +8939,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "In the residue world A2 holds at the protocol binding and the protocol it selects for the pair keeps a record the pair does not need",
@@ -8532,7 +9006,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The distinctions an alignment carries are jointly held at its carrier by the empty response",
@@ -8572,7 +9047,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "What the occupancy input asserts when its continuation class is the whole-word budgeted class",
@@ -8604,7 +9080,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The eight declared forms hold on a small supplied world in which the endpoint bridge fails",
@@ -8783,7 +9260,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "In the residue world bills count the records kept and each distinction is served by its own record, yet family cost is not the number of records the family needs",
@@ -8850,7 +9328,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "At the extensional joint class, B06's cost clause is ledger admissibility and the subfamily clause is a theorem",
@@ -9047,7 +9526,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "One supplied world in which a process that keeps no record turns a side from not held to held and cannot be undone, and which still meets the eight declared forms, B02 with its second sentence, the joint class, the held-relation reading and the record sentences",
@@ -9445,7 +9925,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The family B06 says is held, written as raw distinctions, is ledger-admissible in the vocabulary of B02, B03 and B05; B03 and B05 then apply to it",
@@ -9493,7 +9974,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The hypotheses of the held-family theorems are met together on a small supplied world",
@@ -9554,7 +10036,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Inside the family B06 says is held, \"needs a new record\" is just \"tested and support-novel\"; so if actual joint alignments hold a relation, HeldRelationExists follows and B05 prices it",
@@ -9594,7 +10077,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The eight declared forms hold in one supplied world where no relation is held and in another where the occupant holds one",
@@ -9834,7 +10318,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Joint by the tie: a member with no side leaves two ways of giving it one, each one record more and so of equal cost; a reading of a group held while every proper part is fully open needs a record of the whole group; and the differences the occupant holds in a group close",
@@ -9953,7 +10438,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A world that meets the eight declared forms, the occupant statement in full and the sentence on sufficiency, in which each member of a pair has a paid record of its own and K1's typed conditions hold for the pair's score, yet one member is not support-novel over the other: the other's protocol keeps a record sufficient for it and does not use it for it",
@@ -10517,7 +11003,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "One supplied world in which a hold moves every state, and which still meets the eight declared forms, B02 with its second sentence, the joint class, the held-relation reading, the four record sentences and the two hold readings",
@@ -10943,7 +11430,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The occupant is an actual disturbance at which two of its marks are held by one budgeted response",
@@ -10967,7 +11455,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The occupant gives every part of its held family a finite joint cost",
@@ -10991,7 +11480,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "On a square of nine readings of a pair: the rows and the columns count the same readings; every five of the six lines can be held together and all six cannot; the singlet's records hold the pair opposed along each axis with every reading of a member raw; and with them either of the two other columns can be held but not both",
@@ -11086,7 +11576,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "One supplied world meets the eight declared forms, B02 with its second sentence, B06 at the extensional joint class, the held-relation reading, and the four record sentences adopted on 2026-11-14, all together",
@@ -11445,7 +11936,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The residue world with a do-nothing protocol added: the eight declared forms hold, holding nothing costs nothing, the occupant holds the pair with its parts at one unit a record, and the pair still costs more than its two members through a joint record",
@@ -11871,7 +12363,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "One supplied world in which two families share a record and a hold moves every state, and which still meets the eight declared forms, B02 with its second sentence, the joint class, the held-relation reading, the four record sentences and the two hold readings",
@@ -12317,7 +12810,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The eight declared forms and both readings of 2026-11-13 hold in one supplied world where family cost is subadditive and in another where it is not",
@@ -12687,7 +13181,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A family of supplied worlds, one for each weight of a shared record, in which the eight declared forms and both readings hold and the whole costs more than, as much as, or less than its two parts",
@@ -13107,7 +13602,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "What the proposed declared form of the reduced B06 gives: the present form of 2026-09-14; the pull-back seat's joined form of its three record sentences; and, of the sentences the reduction retires, the occupant statement in full, that holding nothing costs nothing, that a protocol keeping no record costs nothing, and the family reading where every protocol is in budget",
@@ -13180,7 +13676,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "What the proposed form of all eleven sentences of the reduced B06 gives: the form for sentences 1 to 9, the join of protocol keeping and word keeping, the pull-back seat's forms of the two sentences on processes, and that the empty word bills nothing and can follow every state",
@@ -13253,7 +13750,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "What the reduced B06 gives once its seventh sentence is said of every process: the form of pass 96 and with it sentence 10; the floor on every word that keeps a record; an initial segment never bills more, so prefix restriction holds and the whole-word class is the hereditary class; a word done twice bills as done once; a word followed by another never bills more than the two bills added",
@@ -13358,7 +13856,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The typings of the reduced B06's record sentences do not depend on how the distinctions are named: serving, what a family needs, drawing exactly, one record each, every record drawn, and every part drawn alone are carried along a one-to-one renaming of the distinctions",
@@ -13421,7 +13920,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A world meeting the eight declared forms, with A2 and BW at the protocol binding and an occupant that holds the pair with its parts, in which the records cost 1, 2 and 1",
@@ -13760,7 +14260,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Which supplied worlds meet the occupant statement in full (each record costs epsilon, holding nothing costs nothing) and which do not; the worlds that meet it still show the pair costing as much as, less than, and more than its two parts",
@@ -13986,7 +14487,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The supplied worlds of this seat's independence results also meet the sentence added to B02: every combination of sides of every finite family of their distinctions is held by some state",
@@ -14118,7 +14620,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Under the protocol binding, A2 says the family cost of each task family is attained by the realized protocol, and BW says no other admissible protocol has the same bill",
@@ -14158,7 +14661,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "At the protocol binding, the protocol A2 selects keeps every record its family needs, and keeps nothing else when some admitted protocol keeps exactly those records",
@@ -15669,7 +16173,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The world of marks put in the foundation's word data: every word bills no more than the capacity, so a word can follow exactly when it runs; the physical states are the same as before; a knock of the modulator, as a run of five steps, can follow every state, any number of times running, and bills one record; and a word that keeps no record changes no side",
@@ -17013,7 +17518,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The world of marks in word form meets this seat's proposed form of the reduced B06 with its seventh sentence said of every process: every word bills one unit for each record it keeps and nothing else, and a closed word that keeps no record changes no distinction; the alignment shown is the modulator's one place, carried",
@@ -21037,7 +21543,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K4"
@@ -23068,7 +23575,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A word of one way through any links reads a number's mirror at the origin as the same word through the links turned over reads the number. So where every loop count is nought or a half turn, no word tells a number from its mirror; and with one link of count n around one square, the mirror is unseen for n nought or two and seen by six ticks and a making for n one or three",
@@ -23918,7 +24426,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Importing clause 7 (a) into the one world. At even links every word of one way's ticks, makings and common quarter turns carries the mirror of a field to the mirror of its result, so no such word, read by a making at the origin, tells a way's number from its mirror; the two numbers with both parts one, the second with the part against turned over, are mirrors and not complex multiples, while the world of two ways at a place tells the matching joints apart. With one link of count one, six ticks tell them apart, and four completed contexts at the origin tell a way's numbers apart exactly up to a complex multiple",
@@ -26577,7 +27086,8 @@
    "sha256": "4a5358c0a7ed45b5b076ba7991daebfad8e3ccd52e048e097e26a7cb354430a6",
    "boards": [
     "K3Chain",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "At every two places, the full Choi corner. The products of the two ways' units are the world's and are the joint's sixteen units, so the corner is full and tensor-faithful; a map of one way extends by the identity on the reference; its Choi matrix is what the extension makes of the corner's rank-one element and fixes the map; and the map is positive on the corner exactly when its Choi matrix is positive, exactly when it is a sum of conjugations, exactly when it is positive at every finite reference",
@@ -29598,7 +30108,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "In the one world each distinction is fixed by what can follow, a marks word follows there exactly when it follows in the marks, and a word that keeps no record changes no record of the grid, no side of the marks and no distinction",
@@ -29663,7 +30174,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "In the one world each world's words run and bill as they do alone, what can follow alone can follow there, and the coupled step does on the marks what the knock of both does, keeps the same records, turns the grid's field touching no record of the grid, leaves what the grid can gain and how it makes as it was, and keeps the modulators and the grid in step",
@@ -29838,7 +30350,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "In the one world the occupant keeps the tied pair's record and no record of either way; at the tie only the side opposed of the mark of the pair can be gained while each way can be found on either side; what can be found in turn from the tie is joint by the tie; the two ways of giving a way a side bill one record each; and the one world meets every declared form",
@@ -30009,7 +30522,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Call 33 as amended. In the quarter-turn one world, a way turned at each place by any count of quarter turns, with its links turned to match, carries every word, ticks and the coupled step included; at links of count nought it is the one world; and the sign variant is its case of links of count nought or two, the sign at a place being two quarter turns there",
@@ -30281,7 +30795,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The ring in the quarter-turn one world, and the converse of the loop count. A way's links are a turn of even links exactly when every loop count is nought, and two ways of linking are one turn apart exactly when their loop counts agree; a state is reached from even links by turns exactly when every loop count of both ways is nought, and at such a state what can follow is the one world's; and with the square, the quarter-turn one world meets every declared form",
@@ -30399,7 +30914,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The square in the quarter-turn one world. Every reading of the square commutes with a quarter turn of the joint, so what can be found on a line is unchanged by one; every list of turns leaves each joint a quarter turn of what it was; so after any turns at the occupant, its tie is a quarter turn of the tied pair, on every line what is found from it keeps the line's count, and no assignment of the nine readings fits every family read from it",
@@ -30526,7 +31042,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The K2 hinge carried into the world. In the quarter-turn one world, every turn made place by place and the coupled step's turn keep the weight of what is held; each way's tick through any links doubles the weight of a field held at finitely many places, so every share of it is kept; and each making shares the weight of what it tests out over its outcomes. So the score Sib's hinge forces does the same",
@@ -30666,7 +31183,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The loop count. In the quarter-turn one world no turn changes the count of quarter turns around any square of places, so from even links every loop count stays nought; and a state that differs from an even-link state only by one link of any count but nought, so with a loop of that count, has a word that can follow it and cannot follow the even-link state",
@@ -30764,7 +31282,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Call 33 (c), the test, passed. In the sign variant, a way's number at a place times minus one, with that way's links into and out of the place flipped, carries every word, ticks included, to itself; no reading sees it; at even links the sign variant is the grid; so every state reached from even links by signs has what can follow the grid state has",
@@ -31256,7 +31775,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Read family by family, the one world's tie meets every line of the square: whatever can be found in turn on a line keeps that line's count, every line has something to find, the pair is found opposed along X, Z and Y, and each way is found on either side; and no one value for each of the nine readings fits every family, while the one world meets every declared form",
@@ -31908,6 +32428,107 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFOne_the_grids_end_with_an_edge_the_places_runs_that_can_be_made_reach_sit_one_to_one_in_the_grid_a_horizon_by_length_gives_a_bounded_piece_and_a_ring_wider_than_twice_it_meets_it",
+   "path": "Chain/Theorems/Thm_APFOne_the_grids_end_with_an_edge_the_places_runs_that_can_be_made_reach_sit_one_to_one_in_the_grid_a_horizon_by_length_gives_a_bounded_piece_and_a_ring_wider_than_twice_it_meets_it.lean",
+   "sha256": "6c3152aec9127db7795a5c8f8709c000addcea3b55e13c745267ea4f382c8c4f",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The grid's end with an edge: the places that runs which can be made reach sit one to one in the grid; a horizon by length gives a bounded piece of it, and a ring wider than twice the horizon meets it",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFOne.GridWithAnEdge.a_horizon_by_length_meets_the_grids_end_with_an_edge",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOne.GridWithAnEdge.a_ring_wider_than_twice_the_horizon_meets_the_edge_condition",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOne.GridWithAnEdge.a_runs_count_is_at_most_its_length",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOne.GridWithAnEdge.beyond_the_horizon_a_point_is_no_place",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOne.GridWithAnEdge.equal_counts_give_equal_oriented_multiplicities",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOne.GridWithAnEdge.on_the_ring_a_runs_end_is_its_count",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOne.GridWithAnEdge.run_count_clauses",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOne.GridWithAnEdge.the_grids_end_gives_the_edge_condition",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOne.GridWithAnEdge.the_places_runs_that_can_be_made_reach_sit_one_to_one_in_the_grid",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOne.GridWithAnEdge.the_rings_records_meet_B01_and_the_sentence",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFOne.GridWithAnEdge.with_every_run_made_the_ring_fails_the_edge_condition",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFOne_the_kinds_row_the_maps_the_undo_can_hold_are_kept_by_the_quarter_word_and_where_the_x_reading_is_not_quiet_every_success_makes_it_quiet",
    "path": "Chain/Theorems/Thm_APFOne_the_kinds_row_the_maps_the_undo_can_hold_are_kept_by_the_quarter_word_and_where_the_x_reading_is_not_quiet_every_success_makes_it_quiet.lean",
    "sha256": "c839c37db30b25f959eb62d53c96a61d8d0a81474d6311ac0082056cbc0f8a4d",
@@ -32411,7 +33032,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The one world meets all eight declared forms in every context; B05's floor of one holds at every context because every bill is a whole number, the nested context among them, where one place reads another's cell and a row keeps more than its own places",
@@ -32484,7 +33106,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The one world meets seven of the eight declared forms in every context, B01, B02, B03, B04, B06, B07a and B07b, and B05's floor at every context whose marks rows keep exactly their own places, the modulator's among them; there a family costs the number of records it needs",
@@ -32645,7 +33268,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The one world meets the proposed form of the reduced B06 with the bill said of every process, its occupant carrying one distinction of each half, a tied pair's record and the modulator's side, every part of which is drawn alone by some protocol",
@@ -32933,7 +33557,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "In the one world a paired protocol keeps its grid part's records and its marks part's, no distinction of one half reads like one of the other, each distinction has one record and a record reads one distinction, so one record each holds, every record kept is drawn, and in every context some protocol draws nothing",
@@ -33153,7 +33778,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Call 33 as amended, the headline. The quarter-turn one world meets every declared form in every context, B05's floor of one included; a way turned place by place by any count of quarter turns, with its links turned to match, carries every word of it; and at links of count nought it is the one world",
@@ -33479,7 +34105,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Step 3 on the sign turn. In the signed one world a sign at a place, with the links there flipped, carries every word to itself, the coupled step and the marks' fragments included; at even links the signed one world is the one world; so every state reached from even links by signs has what can follow the one world state has, at the occupant among them",
@@ -33632,7 +34259,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K4"
@@ -36820,7 +37448,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "K2's clauses 4, 6, 8, 10 and 12 at a place of the one world, under call 35, composed from pass 242 and Sib's files at a place. With each word read by a making there, the one world's actions at a place generate every complex map of the joint; adjoints are among them; the two-ended score separates every map; the makings, and each way's word with a making partway turned by the common quarter turn, are self-adjoint idempotents that do not commute; and each held joint gives a positive unital state. The word with a making partway is minus two i times the making with the axis read through one turn",
@@ -36941,7 +37570,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "K2's clause 4 at a place of the one world, under call 35. Six ticks of a way alone, read at their start, act there by minus four i, so they commute with every making; six ticks with a making partway act at the start by a map of rank one that does not commute with the making there; and with them, the one world's actions at a place generate every complex map of the joint, with a + b times the common quarter turn as all that commutes with them",
@@ -37336,7 +37966,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The builder's half of Amendment C's step 2. Under the tube form, at each of the four classes six ticks and the word with a making partway act at the class place by matrices written out; a word moved by an even step acts at the moved place by the same matrix, so at every place each of one way's contexts acts by its class's matrix; both ways' words on a joint held with both ways at a place act column by column; at every place the row each context reads is the single link's row turned by a number of size one, so every one-way and joint record weight at every place is the single link's at the origin and every place reads the single link's four effects; and so K2's clauses 4, 6, 7 (a), 8, 10 and 12 hold at every place, for one way and for the joint",
@@ -41787,7 +42418,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "With one link of count one on each way, K2's clauses 4, 6, 7 (a), 8, 10 and 12 at a place of the one world, from the world's own words. Six ticks act at the origin by four times a turn of the two parts and the word with a making partway by four times a self-adjoint idempotent; each way's words act on a joint held at the origin by those matrices, one way after the other; the actions at a place, each read by a making, generate every complex map of the joint; and sixteen completed contexts, each way's word and making in turn, tell held joints apart exactly up to a complex multiple",
@@ -42411,7 +43043,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The empty word is a continuation from every raw possibility and reaches that possibility only (C1)",
@@ -42435,7 +43068,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "If the bill of a word is the sum of the costs of the records it keeps, and the empty word keeps no record, the empty word bills zero and is a continuation from every raw possibility",
@@ -42467,7 +43101,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Two supplied worlds of the eight declared forms, with a monotone calibration and the identity continuation, in which prefix restriction fails, and in which it holds while contiguous-subword heredity fails",
@@ -42713,7 +43348,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "If the bill of a word is the sum of the costs of the records it keeps and a step erases nothing, then an initial segment never bills more than the whole, prefix restriction holds for the whole-word class, and that class is the hereditary class; with one more clause, contiguous-subword heredity holds too",
@@ -42793,7 +43429,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "An initial segment of a continuation is a continuation when its calibrated resource does not exceed that of the whole (C3, conditional)",
@@ -42857,7 +43494,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "For the whole-word continuation class, contiguous-subword heredity gives prefix restriction",
@@ -43113,7 +43751,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "In a record ledger the bill is the sum of the costs of the records kept, what is maintained is what is kept, and serving a distinction takes the records it needs, all by construction; two protocols keeping the same records bill the same, and one keeping nothing bills nothing",
@@ -43193,7 +43832,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The costs of two families add when protocols can be run side by side and taken apart; in two worlds where all eight declared forms hold and the two distinctions have no record in common, the pair costs more than the sum in one and less in the other",
@@ -43684,7 +44324,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The ledger's family cost is nonnegative and does not fall when a feasible family grows",
@@ -43716,7 +44357,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Feasibility, family cost and ledger admissibility do not change when distinctions are relabelled",
@@ -43772,7 +44414,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Family cost is subadditive on a pair of families when their protocols can be run side by side for at most the sum of their bills",
@@ -43828,7 +44471,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "What follows if holding nothing costs nothing: the count of records covers the empty family, B05 at the empty family is a floor on each single distinction, and nothing is the one cheapest family",
@@ -43950,7 +44594,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A pull-back. The narrow floor typed by records follows from the declared forms of B03 and B05 with \"Holding nothing costs nothing\", for protocols whose records each serve a tested distinction and whose sufficient support is used",
@@ -44025,7 +44670,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The narrow floor typed by records, from the declared forms of B03 and B05 with \"Holding nothing costs nothing\", resting on the author's ruling as he said it: every record a protocol keeps is the record of some tested distinction, and used for it",
@@ -44092,7 +44738,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "FREE on source data: a protocol that keeps no record bills nothing. It is consistent with the eight declared forms, the occupant statement in full and the sufficiency sentence; with a protocol that keeps nothing it gives \"holding nothing costs nothing\", and without one it does not",
@@ -44267,7 +44914,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The occupant is everything held; a family is a part of it. The occupant and every part of it is held with exactly the records it needs, at exactly their cost",
@@ -44325,7 +44973,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "What follows if each record the occupant keeps costs epsilon: cost is a count on every part, B05's floor holds on the parts without B05, and parts needing equally many records cost the same",
@@ -44455,7 +45104,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The cost of a family that has an occupant is the cost of the records it needs; the declared B05 then gives a paid record for each tested support-novel addition; in the residue world every nonempty family has an occupant, and in the overhead and discount worlds the pair has none",
@@ -44688,7 +45338,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The records a family needs each cost epsilon exactly when each costs at least epsilon and the family cost is no more than their number times epsilon",
@@ -44736,7 +45387,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "On the parts of what the occupant holds, with each record costing epsilon and holding nothing free, the cost of two parts together less their two costs is epsilon times (the records only the two together need, less the records both need)",
@@ -44832,7 +45484,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "On source data where a bill is the sum of the costs of the records kept, a distinction that needs a record of positive cost which a family does not need is support-novel over that family; one that needs no such record is not, and adds nothing to the cost",
@@ -44920,7 +45573,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "From the one item, a protocol that draws exactly a family is its occupant at epsilon for each record; and where every part can be drawn alone, the occupant statement holds in full",
@@ -44968,7 +45622,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The sentence \"every record a protocol keeps is the record of some tested distinction, and is used for it\" typed a second, stricter way; the strict form gives the form on file; the form on file does not follow from the declared forms when nothing is tested",
@@ -45026,7 +45681,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The sentence on records typed so that joint records count: every record a protocol keeps is kept for some nonempty tested family the protocol serves, and no protocol that keeps only its other records serves that family; the floor on keeping a record follows under it",
@@ -45101,7 +45757,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "What the candidate \"to draw a distinction is to keep its record, at epsilon\", typed on protocols, gives of B06's sentences: 9, 10, 11 and 13, the floor on keeping a record without B05, B03 with a uniform bound, and 7 and 8 where a protocol keeps exactly what a family needs",
@@ -45181,7 +45838,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Where every protocol's bill is a whole number, a family that some protocol holds has a cheapest protocol and its cost is a whole number, and B05's floor of one holds for every added distinction that is support-novel",
@@ -45983,7 +46641,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -46403,7 +47062,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -46455,7 +47115,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -46625,7 +47286,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -47023,7 +47685,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -47049,7 +47712,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -47342,7 +48006,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -47523,7 +48188,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -47573,7 +48239,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -48185,7 +48852,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -48362,7 +49030,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -48598,7 +49267,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -48721,7 +49391,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -49138,7 +49809,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -49519,7 +50191,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -49764,7 +50437,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -49979,7 +50653,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -50005,7 +50680,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -50047,7 +50723,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -50091,7 +50768,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -51024,7 +51702,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -54371,7 +55050,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K3Chain"
@@ -57139,7 +57819,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K4"
@@ -57300,7 +57981,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K4"
@@ -57705,7 +58387,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K4"
@@ -57890,7 +58573,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The eight declared forms hold together on a small supplied world; in one such world a process sends two different physical objects to the same one, and in another no process changes anything",
@@ -58630,7 +59314,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "A mark of the pair ties two ways: its sides are read off the two ways' own marks; a gain of one of its sides can leave a joint that is no pair, and is no two operations one on each way; from two ways tied at a place, a record of the rule for each carries them to two places, and the second can be found only on the side and at the place opposite to where the first is found",
@@ -59668,7 +60353,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Marks at every place of the grid: a record of the rule keeps no record of a side and changes none; a making leaves what is held at one place; after a making and a record of the rule the two sides of the next mark are at two places; and a side can be gained only inside a box that widens one place along one axis each record",
@@ -60632,7 +61318,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The mark of the pair as a word of the world: its making keeps its own record and no record of either way, and bills one; B06's sentences on processes that keep no record hold; the story of a tied pair is one word that runs exactly when the two ways are found at opposite places on opposite sides, and bills three; and the same two makings that can follow the untied start cannot follow the tie",
@@ -60941,7 +61628,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The world with the tie meets all eight declared forms on the supplied data, where the capacity allows one record, and B02 with its second sentence; the cost of a family is the number of records it needs, the pair's record counted as one",
@@ -61078,7 +61766,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "The world with the tie, two ways on the grid with a making of the mark of the pair, meets the reduced B06 with its seventh sentence said of every process, where the capacity allows one record; its occupant is a tied pair; and a tie is a protocol that keeps a record and changes what is recorded",
@@ -61351,7 +62040,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Two ways at a place as a world with records, on the supplied joint: a turn of one way changes nothing in what the other can gain; what one way can gain after a gain of the other is, over the two gains, what it could gain before; on a pair the two ways are independent; an antisymmetric joint is not a pair; and B06's sentences on record-free processes hold",
@@ -61670,7 +62360,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K4"
@@ -61862,7 +62553,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Two ways on the grid: a pair of two fields is carried as a pair by the rule and by makings; the records of the rule for the two ways come to the same in either order; a record of the rule for one way changes nothing in what the other can gain at any place; B06's sentences on record-free processes hold; and read the other way round the second way is carried as a mirror image",
@@ -62093,7 +62785,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Two ways on the grid: over the places and sides a making by one way can be at, the other way can gain at any place exactly what it could before, for any joint whatever; and a word that keeps no record is one to one",
@@ -62184,7 +62877,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "What bears on the choice of a joint for two ways at a place: pairs are not closed under adding; a multiple of either way's number is that multiple of the pair, so a quarter turn of one and a quarter turn back of the other leave the pair; a multiple of the joint is the same held state; and with the second way read in the mirror a common quarter turn leaves the pair",
@@ -64017,7 +64711,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -64706,7 +65401,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -65161,7 +65857,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "K1K2"
@@ -67179,6 +67876,108 @@
     },
     {
      "name": "APFSib.Orientation.what_can_follow_is_unchanged_by_the_common_quarter_turn",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_a_K5_target_on_the_joint_is_met_by_the_supplied_moves_of_a_way_the_turn_keeps_the_trace_up_to_two_and_adding_the_transpose_breaks_clause_31",
+   "path": "Chain/Theorems/Thm_APFSib_a_K5_target_on_the_joint_is_met_by_the_supplied_moves_of_a_way_the_turn_keeps_the_trace_up_to_two_and_adding_the_transpose_breaks_clause_31.lean",
+   "sha256": "9fad9c2a3ffe7a7b8f2bfd4227cb1c99e7b4b8400319d2b11a95082b07e6f5d4",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A K5 target on the joint is met by the supplied moves of a way; the turn keeps the trace up to two; adding the transpose breaks clause 31",
+   "status": "PROVED for the supplied matrices of a way; research row under record 196. Not an end; no end imports it.",
+   "theorems": [
+    {
+     "name": "APFSib.KFiveTarget.a_conjugations_trace",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.KFiveTarget.a_makings_two_outcomes_share_out_the_trace",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.KFiveTarget.a_makings_two_side_matrices_are_self_adjoint_idempotent_and_add_to_one",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.KFiveTarget.adding_the_transpose_breaks_clause_31_though_it_keeps_the_trace",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.KFiveTarget.i_times_the_identity_is_the_knock_read_in_complex_numbers",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.KFiveTarget.the_corner_is_tensor_faithful_and_full",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.KFiveTarget.the_side_matrix_is_the_making_read_in_complex_numbers",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.KFiveTarget.the_supplied_moves_of_a_way_meet_the_K5_target",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.KFiveTarget.the_turn_keeps_the_trace_up_to_two_and_the_knock_keeps_it",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.KFiveTarget.the_turns_matrix_is_the_relay_read_in_complex_numbers",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.KFiveTarget.the_turns_matrix_undone_after_it_is_twice_the_identity",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -71546,6 +72345,234 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFSib_clause_5_tests_and_scores_on_the_occupants_sector",
+   "path": "Chain/Theorems/Thm_APFSib_clause_5_tests_and_scores_on_the_occupants_sector.lean",
+   "sha256": "22a5ae9d3c888f421843471f57e032e1bce58b0a22f9acd6ede9b14581417484",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Clause 5's tests and scores on the occupant's sector: every completed experiment reads as a reading of its middle run, so for any numbers prepared and any effects read the agreement of completed experiments is kept before and after every run; with every number and effect it is row 918's relation, with every two-ended score it is equality of maps; ring-count readouts are closed under the runs and give a coarser relation",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.a_knock_reads_as_nothing_under_ring_counts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.a_map_read_after_moves_the_effect_back",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.a_move_keeps_ring_counts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.a_run_keeps_ring_counts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.a_two_ended_score_moves_back",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.clause_5_for_any_preparations_and_readouts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.clause_5_for_any_two_ended_scores",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.every_completed_experiment_is_a_reading_of_its_middle_run",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.every_completed_two_ended_score_is_one_of_its_middle_run",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.the_readouts_decide_the_relation",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.the_size_and_the_ratio_reading_are_kept",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.with_every_number_and_effect_the_completed_experiments_give_row_918s_relation",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveOnTheSector.with_every_two_ended_score_the_runs_are_equal_maps",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_clause_5s_null_ideal_on_the_occupants_runs_is_one_minus_i_times_their_span_and_two_is_the_least_factor_that_keeps_it_under_every_map",
+   "path": "Chain/Theorems/Thm_APFSib_clause_5s_null_ideal_on_the_occupants_runs_is_one_minus_i_times_their_span_and_two_is_the_least_factor_that_keeps_it_under_every_map.lean",
+   "sha256": "0ab324b7e41fed030995cb4042c2982cade4581b6b62cb85bc1b7065a2677df3",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Clause 5's null ideal on the occupant's runs is one minus i times their span, and two is the least factor that keeps it under every map",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.a_run_of_knocks",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.a_unit_is_one_more_than_a_multiple_of_one_minus_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.every_difference_of_equivalent_runs_is_one_minus_i_times_the_runs_span",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.every_row_of_a_run_sums_to_one_more_than_a_multiple_of_one_minus_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.in_the_runs_span_two_rows_sum_alike_up_to_one_minus_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.knocking_every_ring_once_is_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.one_is_not_enough",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.one_minus_i_times_the_runs_span_is_a_difference_of_equivalent_runs",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.the_common_phase_is_unseen_by_readings_and_seen_by_two_ended_scores",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.the_runs_span_is_closed_under_gaussian_integers",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.the_runs_span_is_closed_under_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.ClauseFiveNullIdeal.twice_any_maps_on_either_side_keep_the_differences",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFSib_complex_from_phases_revised_for_records_the_algebra_the_effects_and_the_two_one_arm_turns_generate_holds_the_turn_central_and_not_its_own_adjoint_and_one_block_makes_it_complex",
    "path": "Chain/Theorems/Thm_APFSib_complex_from_phases_revised_for_records_the_algebra_the_effects_and_the_two_one_arm_turns_generate_holds_the_turn_central_and_not_its_own_adjoint_and_one_block_makes_it_complex.lean",
    "sha256": "f124a0d69753f588ccca646f9fb9c729e29b3766931fa18c00c3aad111f05912",
@@ -72442,7 +73469,8 @@
    "path": "Chain/Theorems/Thm_APFSib_for_any_fragment_a_matrix_representation_of_its_effects_with_a_positive_unital_functional_for_each_state_gives_the_far_ends_sound_form_by_trace_duality.lean",
    "sha256": "d18a4d9865a250c9cfbd0863bd0078ef3feac66d8eb1f45433228bd60306801f",
    "boards": [
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [
     "Map"
@@ -74671,7 +75699,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "On a joint of two ways, a score that agrees with K1's ruled score at the four corners scores a product state nought, so it is not faithful; a score for which each way's makings are effects holds the corners apart, so with the common quarter turn unseen it is forced to the joint's weight and the product rule follows; no score does both",
@@ -74975,7 +76004,8 @@
     "K1K2",
     "K3Chain",
     "K4",
-    "Map"
+    "Map",
+    "Calls"
    ],
    "entry_of": [],
    "title": "Read together, a joint's record is the pair of its two records; then K1's ruled score, the cost of the records two states are both party to, holds the corners apart, forces the joint's score to twice eps times its weight, makes every making of either way an effect, and is faithful; and K1's table of pairs is the product of the two ways' tables",
@@ -75061,6 +76091,164 @@
     },
     {
      "name": "APFSib.Score.with_k1_on_pairs_the_score_of_a_pair_is_the_product",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_the_K2_ends_on_tallies_with_clause_5_beside_them_offered_in_place_of_row_918s_end",
+   "path": "Chain/Theorems/Thm_APFSib_the_K2_ends_on_tallies_with_clause_5_beside_them_offered_in_place_of_row_918s_end.lean",
+   "sha256": "2af617e6b4248142a6f5fbb2d318459bf8745ac9afd48de88d6bf6ac87e1103b",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The K2 ends on tallies with clause 5 beside them, offered in place of row 918's end",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.K2EndWithClauseFive.the_K2_ends_on_tallies_with_clause_5",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_the_K4_end_restated_on_two_whole_gaussian_numbers_per_heading_so_the_turn_rules_four_part_number_is_not_reached",
+   "path": "Chain/Theorems/Thm_APFSib_the_K4_end_restated_on_two_whole_gaussian_numbers_per_heading_so_the_turn_rules_four_part_number_is_not_reached.lean",
+   "sha256": "6052fa028ef5d15043f93577dfca21e69198773bca013bca9f0e8e4fb4afb50c",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The K4 end at a pair of places, restated on two whole Gaussian numbers per heading: the turn rule's four-part number is not reached",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.TheK4EndOnTwoGaussianNumbers.the_K4_end_at_a_pair_of_places",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_the_K5_end_restated_on_two_whole_gaussian_numbers_per_heading_so_the_turn_rules_four_part_number_is_not_reached",
+   "path": "Chain/Theorems/Thm_APFSib_the_K5_end_restated_on_two_whole_gaussian_numbers_per_heading_so_the_turn_rules_four_part_number_is_not_reached.lean",
+   "sha256": "81e579f1b245e278edfca061ee8a9feeba4b8f354831170aaf574921fc6cc16d",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The K5 end, restated on two whole Gaussian numbers per heading: the turn rule's four-part number is not reached",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.TheK5EndOnTwoGaussianNumbers.the_K5_end",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_the_K5_step_a_ways_number_read_up_to_a_common_phase_is_its_rank_one_matrix_and_a_moves_map_on_a_ways_matrices_is_forced_to_be_its_conjugation",
+   "path": "Chain/Theorems/Thm_APFSib_the_K5_step_a_ways_number_read_up_to_a_common_phase_is_its_rank_one_matrix_and_a_moves_map_on_a_ways_matrices_is_forced_to_be_its_conjugation.lean",
+   "sha256": "750c3e00844b4f452935db59569ca89a5d3aae549c2d89254ced9fb2bf439a5b",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The K5 step: a way's number read up to a common phase is its rank-one matrix, and a move's map on a way's matrices is forced to be its conjugation",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.TheKFiveStep.a_common_phase_leaves_the_rank_one_matrix",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKFiveStep.a_moves_conjugation_on_a_rank_one_matrix",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKFiveStep.a_moves_map_on_a_ways_matrices_is_forced_to_be_its_conjugation",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKFiveStep.the_K5_target_is_met_by_the_maps_the_ways_moves_force",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKFiveStep.the_corners_from_four_rank_one_matrices",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKFiveStep.the_maps_the_ways_moves_force_are_the_supplied_moves_and_outcomes",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKFiveStep.the_rank_one_matrix_reads_a_number_up_to_a_common_phase",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKFiveStep.the_worlds_moves_of_a_way_on_its_rank_one_matrix",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheKFiveStep.two_maps_that_agree_on_every_rank_one_matrix_are_one",
      "axioms": [
       "Classical.choice",
       "Quot.sound",
@@ -76168,6 +77356,142 @@
    "definitions": []
   },
   {
+   "module": "Theorems.Thm_APFSib_the_far_end_at_the_ends_of_record_the_occupants_fragment_on_n_rings_has_the_far_ends_sound_form_by_clause_11_and_trace_duality_and_its_effects_and_measurements_are_saturated",
+   "path": "Chain/Theorems/Thm_APFSib_the_far_end_at_the_ends_of_record_the_occupants_fragment_on_n_rings_has_the_far_ends_sound_form_by_clause_11_and_trace_duality_and_its_effects_and_measurements_are_saturated.lean",
+   "sha256": "f11b9a38a9db6b0c9b862c848f1b18b25fa7ca8162161016c6234ae4fbf4c81d",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The far end at the ends of record: the occupant's fragment on n rings has the far end's sound form, by clause 11's end and trace duality, and its effects and measurements are saturated, by the readout end",
+   "status": "PROVED (standard axioms). On the occupant's fragment on n rings as the definitions file types it: states are numbers of size one, so every state's density is of rank one.",
+   "theorems": [
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.a_positive_matrix_for_the_far_end_is_positive_in_the_readout_layer",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.a_positive_matrix_of_the_readout_layer_is_positive_for_the_far_end",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.an_effect_of_the_occupant_is_a_positive_contraction",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.every_family_of_positive_contractions_summing_to_the_unit_is_a_measurement_of_the_occupant",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.the_far_end_at_the_ends_of_record_on_n_rings",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.the_far_ends_form_is_the_readout_layers_form",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.the_occupants_effects_are_exactly_the_positive_contractions",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.the_occupants_fragment_on_n_rings_has_the_far_ends_sound_form",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_the_far_ends_item_vi_at_the_ends_of_record_each_run_acts_on_the_occupants_densities_by_one_kraus_operator_and_the_K5_ends_relay_only_up_to_the_scale_two",
+   "path": "Chain/Theorems/Thm_APFSib_the_far_ends_item_vi_at_the_ends_of_record_each_run_acts_on_the_occupants_densities_by_one_kraus_operator_and_the_K5_ends_relay_only_up_to_the_scale_two.lean",
+   "sha256": "1a15618044cf5b3a7d797dc905c2a34191ce913e43b87686c110e2328e02e224",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [
+    "Calls"
+   ],
+   "title": "The far end's item (vi) at the ends of record: each run acts on the occupant's densities by one Kraus operator, so the fragment with its runs meets items (i) to (iv) and (vi); and the K5 end's relay meets item (vi)'s form only up to the scale two",
+   "status": "PROVED (standard axioms). On the occupant's fragment on n rings, with its runs as its processes; and, for the K5 end, on its own carrier of two headings, which is not that fragment's.",
+   "theorems": [
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.a_run_carries_a_numbers_density_to_its_conjugate",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.the_K5_ends_relay_is_a_kraus_operator_whose_square_sums_to_two",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.the_density_of_a_number_of_size_one_is_a_density",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.the_occupants_fragment_with_its_runs_meets_items_i_to_iv_and_vi",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFarEndAtTheEnds.the_trace_of_a_numbers_density_against_a_matrix_is_its_form",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
    "module": "Theorems.Thm_APFSib_the_far_ends_sound_form_asks_for_no_complex_theory_for_any_fragment_a_representation_by_real_symmetric_matrices_gives_items_i_to_iv",
    "path": "Chain/Theorems/Thm_APFSib_the_far_ends_sound_form_asks_for_no_complex_theory_for_any_fragment_a_representation_by_real_symmetric_matrices_gives_items_i_to_iv.lean",
    "sha256": "899ac6d5f3e0c87f5bfe9897925c5c0ff69b90cdd6f1f0d7493e235305b99cae",
@@ -76193,6 +77517,149 @@
      "axioms": [
       "Classical.choice",
       "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_the_fold_derived_a_pairing_of_two_gaussian_numbers_on_two_outputs_is_the_product_or_the_mirror_product_and_read_the_same_way_round_it_is_the_product",
+   "path": "Chain/Theorems/Thm_APFSib_the_fold_derived_a_pairing_of_two_gaussian_numbers_on_two_outputs_is_the_product_or_the_mirror_product_and_read_the_same_way_round_it_is_the_product.lean",
+   "sha256": "ecc575acb0f8f79f30377c0e7d11eddce2820c8a5e50f7bac9c586fe12d57ec5",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The fold, derived: a pairing of two Gaussian numbers on two outputs is the product or the mirror product, and read the same way round it is the product",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.TheFold.a_quarter_turn_by_a_gaussian_number_is_i_or_its_reverse_and_read_the_same_way_round_i",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFold.an_additive_map_is_fixed_by_one_and_i",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFold.gaussian_by_parts",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFold.iG_mul_iG",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFold.read_the_same_way_round_the_pairing_is_the_product",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFold.the_cross_term_of_i_times",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFold.the_mirror_product_turns_the_outputs_the_other_way_round",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFold.the_pairing_is_the_first_number_times_its_pairing_with_one",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFold.the_pairing_is_the_product_or_the_mirror_product",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFold.the_second_turn_is_the_carriers_turn_or_its_reverse",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFold.then_each_ways_turn_is_the_one_quarter_turn",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFSib_the_fold_from_the_one_rule_a_pairing_that_keeps_each_ways_tick_is_the_product_so_the_K4_end_takes_no_orientation_sentence",
+   "path": "Chain/Theorems/Thm_APFSib_the_fold_from_the_one_rule_a_pairing_that_keeps_each_ways_tick_is_the_product_so_the_K4_end_takes_no_orientation_sentence.lean",
+   "sha256": "ecc2a50e317a43b9099ebf8ad62e6a9955827bef1170bf57411173d54a7b791f",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The fold from the one rule: a pairing that keeps each way's tick is the product, so the K4 end takes no orientation sentence",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFSib.TheFoldFromTheRule.a_pairing_that_keeps_the_first_ways_rule_turns_with_the_joint",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFoldFromTheRule.a_pairing_that_keeps_the_one_rule_in_each_way_is_the_product",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFoldFromTheRule.a_pairing_that_keeps_the_second_ways_rule_turns_with_the_joint",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFoldFromTheRule.the_mirror_pairing_does_not_keep_the_second_ways_rule",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFoldFromTheRule.the_one_rule_in_gaussian_numbers",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFSib.TheFoldFromTheRule.the_product_keeps_the_one_rule_in_each_way",
+     "axioms": [
       "propext"
      ]
     }
@@ -86617,6 +88084,977 @@
      "name": "APFTarget.the_strong_target_gives_the_strong_target_held_to_the_closure_reading",
      "axioms": [
       "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFTwoG_a_words_move_is_its_effect_on_the_field_given_the_records_it_keeps_on_the_two_gaussian_number",
+   "path": "Chain/Theorems/Thm_APFTwoG_a_words_move_is_its_effect_on_the_field_given_the_records_it_keeps_on_the_two_gaussian_number.lean",
+   "sha256": "9ca76fc22378901014dbb4f27392a342f14b7ca230ab9a4ada1aa4538e278c9c",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A word's move is its effect on the field given the records it keeps: it runs, or its map leaves nought; and every word of row 1570 is such a word of the world, restated on two whole Gaussian numbers per heading",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFTwoG.MoveGivenRecords.a_fragment_acts_on_records_and_field_apart",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.a_fragment_whose_reading_passes_runs_or_its_field_map_leaves_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.a_fragments_field_map_adds",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.a_fragments_field_map_leaves_nought_on_nought",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.a_making_whose_side_is_closed_leaves_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.a_word_that_runs_leaves_its_record_map_and_its_field_map",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.a_words_field_map_adds",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.a_words_field_map_leaves_nought_on_nought",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.every_word_of_row_1570_is_a_word_of_the_world_that_runs_or_whose_map_leaves_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.exch_add",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.given_its_readings_a_word_runs_or_its_field_map_leaves_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.madeFirstF_add",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.madeSecondF_add",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.the_field_a_word_leaves_reads_no_record",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.the_first_ways_hops_read_nothing_and_walk",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.the_records_a_word_leaves_read_no_field",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.the_second_ways_hops_read_nothing_and_walk",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.tickFirst_add",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.MoveGivenRecords.tickSecond_add",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFTwoG_the_K5_reading_numbers_with_one_rank_one_matrix_are_one_B01_object_on_the_two_gaussian_number",
+   "path": "Chain/Theorems/Thm_APFTwoG_the_K5_reading_numbers_with_one_rank_one_matrix_are_one_B01_object_on_the_two_gaussian_number.lean",
+   "sha256": "548e3391be587c502541179e7c9733574b63989833361c189c7cf927a347013a",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The K5 reading checked: a way's records forget every nonzero Gaussian multiple, so numbers with one rank-one matrix are one B01 object, restated on two whole Gaussian numbers per heading",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFTwoG.KFiveReading.a_fragment_runs_and_acts_alike_on_a_multiple",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.a_gaussian_integer_is_nought_in_complex_numbers_exactly_when_it_is",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.a_gaussian_multiple_read_in_complex_numbers",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.a_making_commutes_with_a_gaussian_multiple",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.a_number_is_fixed_by_its_complex_parts",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.a_part_times_a_nonzero_gaussian_integer_is_nought_exactly_when_it_is",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.a_side_is_open_after_a_nonzero_multiple_exactly_when_before",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.a_state_and_its_number_times_a_nonzero_gaussian_integer_are_one_object",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.a_state_and_its_number_times_a_nonzero_gaussian_integer_have_one_profile",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.a_word_runs_from_a_multiple_exactly_when_it_runs",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.numbers_with_one_rank_one_matrix_are_one_object",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.numbers_with_one_rank_one_matrix_have_one_profile",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.the_records_forget_the_weight_the_rank_one_matrix_keeps",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveReading.the_relay_commutes_with_a_gaussian_multiple",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFTwoG_the_grid_of_two_ways_from_the_grid_of_one_way_on_the_two_gaussian_number",
+   "path": "Chain/Theorems/Thm_APFTwoG_the_grid_of_two_ways_from_the_grid_of_one_way_on_the_two_gaussian_number.lean",
+   "sha256": "4e5849836cfc59ebdae06022eb5108a71cc610d1a681c7605f508ba0f0818b5d",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The grid of two ways, derived from the grid of one way and the fold: on every pair, each way's tick and making is the one-way one on its own field, restated on two whole Gaussian numbers per heading",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFTwoG.TheTwoWayGridFromOne.a_quarter_turn_of_either_way_is_the_joints_one_quarter_turn",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTwoWayGridFromOne.the_first_ways_making_on_a_pair",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTwoWayGridFromOne.the_first_ways_tick_on_a_pair",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTwoWayGridFromOne.the_one_way_tick_keeps_a_gaussian_multiple",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTwoWayGridFromOne.the_pair_exchanged",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTwoWayGridFromOne.the_relay_keeps_a_gaussian_multiple",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTwoWayGridFromOne.the_second_ways_making_on_a_pair",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTwoWayGridFromOne.the_second_ways_tick_on_a_pair",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTwoWayGridFromOne.the_worlds_pair_is_the_gaussian_product",
+     "axioms": [
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFTwoG_the_grids_own_words_generate_every_move_at_a_pair_of_places_on_the_two_gaussian_number",
+   "path": "Chain/Theorems/Thm_APFTwoG_the_grids_own_words_generate_every_move_at_a_pair_of_places_on_the_two_gaussian_number.lean",
+   "sha256": "798e3ce2d20192edd3269e53badaf9ace3af3a472f6d0cbc1f79300fddb817bb",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The grid's own words that end in their context generate every move at a pair of places: a round of six hops returns a way to its place, and four rounds give the way's turn there, restated on two whole Gaussian numbers per heading",
+   "status": "PROVED (standard axioms), of the SUPPLIED joint and the SUPPLIED grid world, on the field alone.",
+   "theorems": [
+    {
+     "name": "APFTwoG.GridK4.a_field_map_stays_in_the_ring_written_another_way",
+     "axioms": [
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.a_making_is_a_word_of_the_first_way",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.a_move_at_a_place_of_a_generated_move",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.a_move_of_a_way_leaves_nought",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.a_product_at_a_pair_is_the_product_of_the_moves_at_each_place",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.a_ring_of_fewer_maps_is_held_by_the_ring_of_more",
+     "axioms": []
+    },
+    {
+     "name": "APFTwoG.GridK4.a_round_is_a_word_of_the_first_way",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.a_round_is_held_at_its_place",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.ahead_ahead_ne",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.ahead_behind",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.at1_comp",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.at1_one",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.behind_ahead",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.behind_behind_ne",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.every_move_of_the_first_way_at_a_place_is_in_the_ring_of_its_words",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.every_move_of_the_second_way_at_a_place_is_in_the_ring_of_its_words",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.exch_exch",
+     "axioms": [
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.hop",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.made_first_is_single",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.nought_plus_nought",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.swap_add",
+     "axioms": []
+    },
+    {
+     "name": "APFTwoG.GridK4.swap_neg",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.swap_swap",
+     "axioms": []
+    },
+    {
+     "name": "APFTwoG.GridK4.the_first_ways_making_at_a_place_is_a_word",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.the_first_ways_turn_at_a_place_from_rounds",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.the_first_ways_turn_at_a_place_is_in_the_ring_of_its_words",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.the_grids_own_words_generate_every_move_at_a_pair_of_places",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.the_moves_at_the_two_places_commute",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.the_ring_of_the_second_ways_words_is_the_first_ways_exchanged",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.the_round_comes_back",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.the_second_ways_making_is_the_first_ways_with_the_ways_exchanged",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.the_second_ways_move_is_the_first_ways_with_the_ways_exchanged",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.the_second_ways_run_is_the_first_ways_with_the_ways_exchanged",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.the_second_ways_tick_is_the_first_ways_with_the_ways_exchanged",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.GridK4.tick_first_at",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFTwoG_the_k4_target_at_a_pair_of_places_the_models_two_ways_meet_it_on_the_two_gaussian_number",
+   "path": "Chain/Theorems/Thm_APFTwoG_the_k4_target_at_a_pair_of_places_the_models_two_ways_meet_it_on_the_two_gaussian_number.lean",
+   "sha256": "cc1f7b0bfe10f6de0a8543aecee3c8f234f220e435e90fd9758d518a237121c0",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The K4 target at a pair of places: the supplied model's two ways meet it; each way's turn and makings generate every move of the joint that goes with sums and with the common quarter turn; turns with the knock alone, or makings with the knock alone, do not, restated on two whole Gaussian numbers per heading",
+   "status": "PROVED (standard axioms), of the SUPPLIED joint of Def_APFPaper6_TwoWaysAtAPlace.",
+   "theorems": [
+    {
+     "name": "APFTwoG.TheK4Target.a_gaussian_multiple_of_a_generated_move_is_generated",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.a_joint_that_is_its_own_double_is_nought",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.a_move_of_the_first_way_is_generated_by_its_four_unit_moves",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.a_move_of_the_second_way_is_generated_by_its_four_unit_moves",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.a_move_that_goes_with_sums_and_the_quarter_turn_goes_with_gaussian_multiples",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.a_move_that_goes_with_sums_goes_with_whole_multiples",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.a_turn_or_making_of_one_way_commutes_with_one_of_the_other",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.a_whole_multiple_of_a_generated_move_is_generated",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.every_generated_move_goes_with_what_every_generator_goes_with",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.every_joint_is_a_sum_of_gaussian_multiples_of_the_four_unit_joints",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.every_such_move_is_a_sum_of_four_products_of_a_move_of_each_way",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.generated_of_eq",
+     "axioms": [
+      "Quot.sound"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.generated_of_fewer",
+     "axioms": []
+    },
+    {
+     "name": "APFTwoG.TheK4Target.if_every_move_of_each_way_is_generated_so_is_every_move_that_goes_with_the_quarter_turn",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.makings_with_the_knock_alone_do_not_generate_the_first_ways_turn",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.neither_turns_with_the_knock_nor_makings_with_the_knock_meet_clause_28",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.the_first_ways_making_goes_with_the_quarter_turn",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.the_first_ways_turn_and_makings_generate_the_common_quarter_turn",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.the_first_ways_turn_goes_with_the_quarter_turn",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.the_grids_making_at_a_pair_of_places_is_the_making_here",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.the_models_two_ways_meet_the_k4_target",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.the_second_ways_turn_and_makings_generate_the_common_quarter_turn",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.the_turns_and_makings_generate_every_move_of_the_first_way",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.the_turns_and_makings_generate_every_move_of_the_second_way",
+     "axioms": [
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.the_turns_and_makings_generate_every_move_that_goes_with_the_quarter_turn",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheK4Target.turns_with_the_knock_alone_do_not_generate_the_first_ways_making",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFTwoG_the_one_rule_in_gaussian_numbers_on_the_two_gaussian_number",
+   "path": "Chain/Theorems/Thm_APFTwoG_the_one_rule_in_gaussian_numbers_on_the_two_gaussian_number.lean",
+   "sha256": "44e72f6d17ba1c20f746fb6fadb7f0ce155615ae0cc288168c60353a914706cd",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The one rule in Gaussian numbers, on the two-Gaussian number",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFTwoG.TheFoldFromTheRule.the_one_rule_in_gaussian_numbers",
+     "axioms": [
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFTwoG_the_turn_the_making_and_the_knock_read_in_complex_numbers_on_the_two_gaussian_number",
+   "path": "Chain/Theorems/Thm_APFTwoG_the_turn_the_making_and_the_knock_read_in_complex_numbers_on_the_two_gaussian_number.lean",
+   "sha256": "f0510279d5b90f62d7073e91d091b26efde125d37ddc0412fce8ce70a85ed37a",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "A K5 target on the joint is met by the supplied moves of a way; the turn keeps the trace up to two; adding the transpose breaks clause 31, restated on two whole Gaussian numbers per heading",
+   "status": "PROVED for the supplied matrices of a way; research row under record 196. Not an end; no end imports it.",
+   "theorems": [
+    {
+     "name": "APFTwoG.KFiveTarget.i_times_the_identity_is_the_knock_read_in_complex_numbers",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveTarget.the_side_matrix_is_the_making_read_in_complex_numbers",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.KFiveTarget.the_turns_matrix_is_the_relay_read_in_complex_numbers",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFTwoG_the_turns_factor_two_is_unseen_on_the_two_gaussian_number",
+   "path": "Chain/Theorems/Thm_APFTwoG_the_turns_factor_two_is_unseen_on_the_two_gaussian_number.lean",
+   "sha256": "846cef4138a754c82eac6a8592890db0068a8576aff5c187e0ef6ef494f07a3a",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The turn's factor two is the weight of one plus i times the number, which is one object with it: so clause 32's positive scale is unseen, restated on two whole Gaussian numbers per heading",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFTwoG.TheTurnsScale.one_plus_i_times_the_number_is_one_object_with_it",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTurnsScale.one_plus_i_times_the_number_weighs_twice",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTurnsScale.the_turned_number_weighs_twice",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTurnsScale.the_turned_number_weighs_what_one_plus_i_times_it_weighs",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTurnsScale.the_turns_factor_two_is_unseen",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TheTurnsScale.the_weight_is_the_sum_of_the_parts_squares",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFTwoG_the_worlds_moves_of_a_way_on_its_rank_one_matrix_on_the_two_gaussian_number",
+   "path": "Chain/Theorems/Thm_APFTwoG_the_worlds_moves_of_a_way_on_its_rank_one_matrix_on_the_two_gaussian_number.lean",
+   "sha256": "4db40911326fe630d14d68559b1f0414be89b0b872b96bce27ef2db68e2db626",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "The K5 step: a way's number read up to a common phase is its rank-one matrix, and a move's map on a way's matrices is forced to be its conjugation, restated on two whole Gaussian numbers per heading",
+   "status": "PROVED (standard axioms).",
+   "theorems": [
+    {
+     "name": "APFTwoG.TheKFiveStep.the_worlds_moves_of_a_way_on_its_rank_one_matrix",
+     "axioms": [
+      "Classical.choice",
+      "Quot.sound",
+      "propext"
+     ]
+    }
+   ],
+   "definitions": []
+  },
+  {
+   "module": "Theorems.Thm_APFTwoG_two_ways_at_a_place_every_joint_a_sum_of_two_pairs_and_the_operations_commute_on_the_two_gaussian_number",
+   "path": "Chain/Theorems/Thm_APFTwoG_two_ways_at_a_place_every_joint_a_sum_of_two_pairs_and_the_operations_commute_on_the_two_gaussian_number.lean",
+   "sha256": "9c745e6cba0fcf2077bde64cdeb34b78804d0997f401453cc6ad2b32918efa64",
+   "boards": [
+    "Calls"
+   ],
+   "entry_of": [],
+   "title": "Two ways at a place with marks, on a supplied joint: operations on one way act on the joint, commute with operations on the other, leave it as it was when they do nothing, share the common quarter turn, and every joint is a sum of pairs (the clauses K4 lists); an operation is fixed by what it does to the joint with a reference of the same type, and the makings share out the weight (clauses K5 lists); the mirror image is no such operation; and on the antisymmetric joint the two ways are on opposite sides of every mark, restated on two whole Gaussian numbers per heading",
+   "status": "PROVED of a SUPPLIED joint. NOT RULED: nothing on file says what two things at a place hold. No declared input is consumed. The clauses of K4 and K5 are met as FORMS on this joint. K4 asks that the balanced product be derived from orientation preservation; here it is supplied. K5's positivity clause holds here for a plain reason: the operations act on the numbers themselves, and a weight is a sum of squares. No words, records or bills are built for two ways; the eight declared forms are not checked of two ways.",
+   "theorems": [
+    {
+     "name": "APFTwoG.TwoWays.doing_nothing_to_a_way_leaves_the_joint",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TwoWays.every_joint_is_a_sum_of_two_pairs",
+     "axioms": [
+      "propext"
+     ]
+    },
+    {
+     "name": "APFTwoG.TwoWays.operations_on_the_two_ways_commute",
+     "axioms": [
       "Quot.sound",
       "propext"
      ]
