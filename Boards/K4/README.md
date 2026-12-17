@@ -2,7 +2,7 @@
 
 K4 asks that two systems join into one, each keeping its own complex unit. Its clause 27 says more: both embeddings must send $i$ to **the same** quarter turn. In the one world of record, this becomes a question about the lattice gauge field the world's steps run through. Which arrangement of plaquette fluxes lets every place see a complex unit, at the least cost, with the same $i$ everywhere? The answer typed here is the **tube form**: a quarter flux quantum through one plaquette of every $2\times2$ cell, the same at every height.
 
-> **Status.** Every theorem below is proved in Lean on the standard axioms. The route to the tube form rests on the author's records 134 to 136 and 138 and on calls 49 to 53. They concern the carrying of a way, the target at a place, every place alike, A2's price of one record per loop, and that capacity saturation is A1. On those rulings the tube form (W-04) is derived rather than supplied. Nothing here is derived from the six inputs. For an arbitrary fragment, K4 and the gluing theorem are not typed.
+> **Status.** Every theorem below is proved in Lean on the standard axioms. The route to the tube form rests on the author's records 134 to 136 and 138 and on calls 49 to 53. They concern the carrying of a way, the target at a place, every place alike, A2's price of one record per loop, and that capacity saturation is A1. On those rulings the tube form (W-04) is derived rather than supplied. Nothing here is derived from the six inputs. **At BASIS 64 (16 December 2026, release V1.5) K4 has an end of record:** the K4 end at a pair of places, stated on two whole Gaussian numbers per heading (row 2272, record 221). It stands on the inputs listed on [the Calls page](../Calls), and at that end the relay's law and the tick law are supplied model choices, shown there as open. The boxes and cards below are the route to the tube form as it stood on 8 December, and every theorem in them stays in the tree. For an arbitrary fragment, K4 and the gluing theorem are not typed.
 
 ## The chain on this page
 
@@ -29,6 +29,10 @@ flowchart TD
     R500 --> R504 --> TF
     R499 --> TF
     R501 -.-> CK
+    E64["<b>K4's end of record, BASIS 64</b><br/>at a pair of places, on two whole<br/>Gaussian numbers per heading (row 2272)"]
+    SUP["<b>The relay's law and the tick law</b><br/>supplied model choices: open"]
+    TF -.-> E64
+    SUP -.- E64
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
     classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
@@ -37,7 +41,8 @@ flowchart TD
     classDef target fill:#ffffff,stroke:#666,stroke-width:2px,stroke-dasharray:5 4,color:#222;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
     class R492,R493,R497,R501,R503 proved;
-    class R495,R500,R499,R504,TF onrulings;
+    class R495,R500,R499,R504,TF,E64 onrulings;
+    class SUP open;
     class CK proved;
     style CK stroke-dasharray:5 4
     subgraph KEY["Key"]

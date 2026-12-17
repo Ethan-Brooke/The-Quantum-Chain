@@ -2,7 +2,7 @@
 
 The far end is what a quantum theory finally delivers. Its **effects** are positive operators below the identity. Its **states** are density matrices. Its **trace rule** reads the weight of an effect on a state as $\operatorname{tr}(\rho E)$. Paper 5 calls a fragment of the world **sound** when it can be written this way. This page shows how the chain reaches that target. In the tube-form world it does so completely, at every situation. For an arbitrary fragment it is reached only through a final step that changes the form, not the content.
 
-> **Status.** In the tube-form world the assembly theorem is proved with no hypothesis: the far end as ruled holds at every situation. That this world is the world of record rests on records 134 to 138. For any fragment, two conditional theorems are proved: the trace-duality step, and the observation that the sound form needs no complex theory. The route from K1 through K5 to the far end, for an arbitrary fragment, is not typed. Nothing here is derived from the six inputs, and nothing here says a weight is a probability.
+> **Status.** In the tube-form world the assembly theorem is proved with no hypothesis: the far end as ruled holds at every situation. That this world is the world of record rests on records 134 to 138. For any fragment, two conditional theorems are proved: the trace-duality step, and the observation that the sound form needs no complex theory. **At BASIS 64 (16 December 2026, release V1.5) K5 and the far end have ends of record:** the K5 end on two whole Gaussian numbers per heading (row 2277, record 221); the far end on the occupant's fragment on n rings, by clause 11 and trace duality (row 2287, record 224); and its item (vi), the occupant's runs as the fragment's processes, each acting by one Kraus operator (row 2291, record 225). Its states are rank-one, so state saturation holds only at one ring. They stand on the inputs listed on [the Calls page](../Calls). The route from the K4 and K5 ends to the far end is not typed. The route from K1 through K5 to the far end, for an arbitrary fragment, is not typed. Nothing here is derived from the six inputs, and nothing here says a weight is a probability.
 
 ## The chain on this page
 
@@ -28,6 +28,12 @@ flowchart TD
     ASM --> FEW
     TD -.-> ROUTE
     REAL -.-> ROUTE
+    E5["<b>K5's end of record, BASIS 64</b><br/>on two whole Gaussian numbers<br/>per heading (row 2277)"]
+    EF["<b>The far end on n rings, BASIS 64</b><br/>the occupant's fragment has the sound form (row 2287);<br/>item (vi): its runs as processes (row 2291)"]
+    GAP["<b>The route from the K4 and K5 ends<br/>to the far end</b>"]
+    E5 -.-> GAP
+    GAP -.-> EF
+    TD --> EF
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
     classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
@@ -35,9 +41,9 @@ flowchart TD
     classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
     class W,BR,KR,R4,ASM,FEW,TD,REAL proved;
-    class WR onrulings;
+    class WR,E5,EF onrulings;
     class RUL rulings;
-    class ROUTE open;
+    class ROUTE,GAP open;
     subgraph KEY["Key"]
         direction LR
         k1["Proved in Lean"]:::proved

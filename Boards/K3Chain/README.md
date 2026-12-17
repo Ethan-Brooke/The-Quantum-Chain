@@ -2,7 +2,7 @@
 
 K3 asks for a **quarter turn**: an element $J$ of the readout algebra that commutes with everything and squares to $-1$. That is exactly what makes a real algebra of observables complex. The K3 chain builds such a $J$ from below. It starts from Spencer-Brown's *Laws of Form*, where a held state is a mark that re-enters itself. Through a circuit whose two outputs step by a quarter turn, it reaches the common knock, which no count can see and which squares to $-1$. Then a purely algebraic step, the descent, turns that element into the algebra's complex structure.
 
-> **Status.** The descent and the modulator are proved in Lean outright: the descent for any rings, the modulator on Spencer-Brown's circuit. The chain from the sentence to the complex unit is proved on seven named hypotheses, met in the supplied world on the author's rulings (records 86 to 89, 98 to 118). K3 is reached **for one site's algebra**. The algebra of several sites, and an arbitrary fragment, are not covered. Nothing here is derived from the six inputs.
+> **Status.** The descent and the modulator are proved in Lean outright: the descent for any rings, the modulator on Spencer-Brown's circuit. The chain from the sentence to the complex unit is proved on seven named hypotheses, met in the supplied world on the author's rulings (records 86 to 89, 98 to 118). K3 is reached **for one site's algebra**. **At BASIS 64 (16 December 2026, release V1.5) the K3 ends of record are four:** at a place and the field, on families with no member repeated (row 814); the grid, as the places reached by runs that can be made, with record 108 read in the edge form (row 1572, records 219 and 220); the circle, with each link acting as its number (row 933); and that ring knocks and heading turns give every complex map on a context's rings (row 752). They stand on the inputs listed on [the Calls page](../Calls). The boxes and cards below are the chain as it stood on 8 December, and every theorem in them stays in the tree. The algebra of several sites, and an arbitrary fragment, are not covered. Nothing here is derived from the six inputs.
 
 ## The chain on this page
 
@@ -19,7 +19,8 @@ flowchart TD
     DESC["<b>The descent</b> (any rings)<br/>a central J with J² = −1<br/>makes a real algebra complex"]
     K3P["<b>K3, for one site's algebra</b><br/>the algebra the counts generate has<br/>exactly one central J with J² = −1"]
     REC["<b>Records 104–118</b><br/>the count, the sign, the place, the ring:<br/>the end at a place and the grid"]
-    ENDS["<b>The chain's ends</b><br/>the grid from records, the circle,<br/>the end at a place (rows 370, 405–409, 505)"]
+    ENDS["<b>The chain's ends on 8 December</b><br/>the grid from records, the circle,<br/>the end at a place (rows 370, 405–409, 505)"]
+    E64["<b>K3's ends of record, BASIS 64</b><br/>at a place and the field (row 814);<br/>the grid, runs that can be made (row 1572);<br/>the circle, links acting as their numbers (row 933);<br/>knocks and heading turns give every complex map (row 752)"]
     OPEN["<b>K3 for several sites, or for<br/>an arbitrary fragment</b>"]
 
     BASE --> MOD
@@ -33,6 +34,7 @@ flowchart TD
     REC --> ENDS
     CHAIN --> ENDS
     K3P -.-> OPEN
+    ENDS -.-> E64
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
     classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
@@ -40,7 +42,7 @@ flowchart TD
     classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
     class MOD,RING,WAVE,ARMS,CENT,DESC proved;
-    class CHAIN,K3P,ENDS onrulings;
+    class CHAIN,K3P,ENDS,E64 onrulings;
     class BASE,RUL,REC rulings;
     class OPEN open;
     subgraph KEY["Key"]
