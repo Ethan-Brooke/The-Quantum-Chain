@@ -1,11 +1,12 @@
 # APF Foundation Ledger: the master tree
 
-This folder is the master tree of record of the APF Foundation Ledger. Nothing else lives here.
+This folder is the master tree of record of the APF Foundation Ledger, with the inputs file it is read against. Nothing else lives here.
 
 | Path | What |
 |---|---|
 | `Definitions/`, `Theorems/` | the tree: one file per module, as `Def_APF<Prefix>_<Title>.lean` and `Thm_APF<Prefix>_<sentence>.lean` |
 | `Index/`, `Reference/` | the sort of the tree into its standings, and one reference countermodel |
+| `Inputs/` | `FOUNDATION_INPUTS.json`, a byte-for-byte copy of the current inputs revision, with its `SHA256SUMS`. Only the author edits the inputs. Outside the build |
 | `Old/` | the pre-edit copies kept before any overwrite (Lean only). They are outside the build |
 | `INVENTORY.tsv` | every module: source sha256, whether the build copy matches, and the object sha256 |
 | `ROWS.tsv` | the row index: row, module, hashes, standing, who carried it, the author's word, the Auditor's check, and the receipt |
