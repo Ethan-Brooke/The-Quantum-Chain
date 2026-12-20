@@ -208,6 +208,15 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 - `Theorems.Thm_APFTarget_the_full_finite_quantum_model_meets_the_sound_target_and_the_saturation_K_and_a_fragment_of_one_state_and_one_effect_meets_the_sound_target_and_not_the_saturation_K`
 - `Theorems.Thm_APFTarget_the_literal_saturation_K_gives_the_gaussian_rational_reading_which_gives_the_closure_reading_and_a_fragment_of_one_state_and_one_effect_fails_the_closure_reading`
 
+## Open, and narrowed since V1.5
+
+Research rows carried into the tree since V1.5, on the Seeker's original served trial and its K2 representation. No end of record imports them, and none changes the count. The open item on this page they bear on is reading a weight as a probability.
+
+- **One exclusion and short lists (the Seeker's 313, rows 3571 and 3590 to 3608).** With each effect weighted alike on every measurement of at most three outcomes, one exclusion fixes the prepared state's score.
+- **Two blocked controls fix a yes-or-no question (the Seeker's 315, rows 3633 to 3638 and 3642 to 3652).** After a repeatable stage the two successor effects are equal, and the aligned preparation reads 1/2, 1/4, 1/4. Every split a, 1 − a passes all paid feasibility checks; only a = 1/2 agrees with the next reading after a certain first outcome.
+- **A certain first outcome (the Seeker's 316, rows 3658 and 3660 to 3673).** With one weight for each later effect across lists of up to three later outcomes, normalization, positivity and three blocked native controls give the ordinary reading after a certain first outcome, and the product rule at every successful paid input.
+- **Still open:** why one weight serves an effect across lists. A list-dependent rival keeps every support and total, yet gives one question 3/4 on a two-outcome list and 1/2 on a three-outcome list, and the native direct screens alone form only two-outcome lists.
+
 ## What this board does not claim
 
 Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.

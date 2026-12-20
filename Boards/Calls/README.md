@@ -2,7 +2,7 @@
 
 Every proof in this repository is complete, but the chain's **ends** rest on premises. Some are inputs. The rest are the author's rulings and readings, each recorded with its time and its words. This page lists the ones that stand behind the chain's ends of record now, grouped by what they are about, and records which have left. An item leaves when a theorem under the same end supplies it, when it is a repeat of another item, or when no file under the ends uses it.
 
-> **Status.** At the builder's BASIS version 64 (16 December 2026), **13 inputs and the calculus** stand behind the ends, read as one list (record 148). Four are sentences of FOUNDATION_INPUTS: B01, B06 and two of the basement's (oriented multiplicity, said of records; a kept record is a mark that stays drawn). The other 9 are the author's calls, readings and records. The calculus, Laws of Form, is shown and not counted. Five statement readings are disclosed and not counted (record 222): each says how a clause of Paper 5's targets is to be read. One item is open: at the K4 and K5 ends, the relay's specific law and the tick law are supplied model choices. Shown and not counted: the grid end's two domain premises and record 219's edge equality. None of the 9 is derived from the six inputs, which are FOUNDATION_INPUTS' six commitments: B01, B02, B04, B06, B07a and B07b. Two of the six, B01 and B06, are on the list. FOUNDATION_INPUTS is at revision 2026-12-13.1; its sentence that the occupant's raw form has one orientation is used by no end of record. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved and the record premise exactly D-OM (rows 538, 540). Since BASIS 58: record 108 is off the open list (record 219, BASIS 59); the K4 and K5 ends joined (record 221, BASIS 60); statement readings are reported apart (record 222, BASIS 61); K2's end on tallies carries clause 5 (record 223, BASIS 62); and the far end on n rings and its item (vi) joined (records 224 and 225, BASIS 63 and 64).
+> **Status.** At the builder's BASIS version 64 (16 December 2026), **13 inputs and the calculus** stand behind the ends, read as one list (record 148). Four are sentences of FOUNDATION_INPUTS: B01, B06 and two of the basement's (oriented multiplicity, said of records; a kept record is a mark that stays drawn). The other 9 are the author's calls, readings and records. The calculus, Laws of Form, is shown and not counted. Five statement readings are disclosed and not counted (record 222): each says how a clause of Paper 5's targets is to be read. One item is open: at the K4 and K5 ends, the relay's specific law and the tick law are supplied model choices. Shown and not counted: the grid end's two domain premises and record 219's edge equality. None of the 9 is derived from the six inputs, which are FOUNDATION_INPUTS' six commitments: B01, B02, B04, B06, B07a and B07b. Two of the six, B01 and B06, are on the list. FOUNDATION_INPUTS is at revision 2026-12-20.1; its sentence that the occupant's raw form has one orientation is used by no end of record. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved and the record premise exactly D-OM (rows 538, 540). Since BASIS 58: record 108 is off the open list (record 219, BASIS 59); the K4 and K5 ends joined (record 221, BASIS 60); statement readings are reported apart (record 222, BASIS 61); K2's end on tallies carries clause 5 (record 223, BASIS 62); and the far end on n rings and its item (vi) joined (records 224 and 225, BASIS 63 and 64).
 
 ## The chain on this page
 
@@ -13,7 +13,7 @@ flowchart TD
     G3["<b>The occupant</b> · 3<br/>call 8 (record 141), with call 28 (record 171),<br/>call 1 by theorem (row 881) and a link acting<br/>as its number (record 191) under it; record 107;<br/>record 165: the carrier is the raw form of the occupant"]
     G4["<b>Sum</b> · 1<br/>call 30 as J3 (record 143): both sides<br/>survive, in unequal amounts"]
     G6["<b>Holds</b> · 1<br/>record 193: a hold of a context rearranges<br/>the listed outputs of its held rings,<br/>each turned over or not (C1)"]
-    G7["<b>Two ways at a place</b> · 3<br/>call 27: the corner turn about an axis square to both;<br/>19 Nov 13:31: one two-part number at a place;<br/>20 Nov 00:55: two things at a place, one quarter turn<br/>shared (charged once, at the pairing)"]
+    G7["<b>Two ways at a place</b> · 3<br/>call 27: the corner turn about an axis square to both;<br/>19 Nov 13:31: one two-part number at a place;<br/>20 Nov 00:55: two things at a place, one quarter turn<br/>shared (charged once, at the pairing);<br/>its turn restated by record 235: like members"]
     CALC["<b>The calculus</b><br/>Laws of Form: shown, not counted"]
     READ["<b>Statement readings</b> · 5, disclosed, not counted<br/>call 37, record 218 (K5); record 207 (K4);<br/>Sib 550's fragment and Sib 551's runs (the far end)"]
     subgraph ENDS["The chain's ends of record"]
@@ -69,6 +69,14 @@ The four ends of row 814 are asked of families with no member repeated; with eve
 | 🟪 | purple | **The inputs** (FOUNDATION_INPUTS): its six commitments, B01, B02, B04, B06, B07a and B07b, and its basement. Nothing in the chain is derived from the six yet. |
 
 The same colours mean the same thing on every page.
+
+## Since BASIS 64: three rulings, no count change
+
+- **Record 231 (19 December).** The receiver route to P9 is parked until a source clause before P9 names the destination test. P9 stays counted.
+- **Record 234 (20 December).** B06's sentence "A process that keeps no record costs nothing." leaves B06's wording for a note of derived consequences: it follows from the tariff sentence (`APFB06.ReducedBill.zero_bill_of_recordBill_alone`). Call 51 is updated. FOUNDATION_INPUTS is at revision 2026-12-20.1. The sentence was never counted.
+- **Record 235 (20 December).** P10's clause "with one quarter turn shared between them" is restated: "The two members at one place are alike: a quarter turn of both is a half turn of the joint." The pairs, the sums and "nothing more" stay as worded. At one pair of nonzero numbers the two are equivalent (rows 3631, 3632, 3656 and 3657). P10 is restated, not derived, and stays charged once, at the pairing.
+
+Records 232 and 233 are readings (record 115 read of the whole zero-key interval; a reversal read on B01's physical profiles) that change no end.
 
 ## How the count has moved
 

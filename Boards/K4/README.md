@@ -297,6 +297,17 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 - `Theorems.Thm_APFPaper6_two_ways_at_a_place_the_forms_of_K4_and_K5`
 - `Theorems.Thm_APFSib_a_word_cannot_see_a_half_turn_through_every_square_or_a_checkerboard_of_opposite_quarter_turns_and_where_twice_the_links_are_such_a_pattern_every_effect_is_real`
 
+## Open, and narrowed since V1.5
+
+Research rows carried into the tree since V1.5. No end of record imports them, and none changes the count. P10, the ruling of 20 November that two things at a place share one quarter turn, stays charged once, at the pairing.
+
+- **P10 at one pair (rows 3630, 3631, 3656 and 3657).** For a joint additive in each member and valued in the Gaussian integers, two checks at one pair of nonzero numbers, that the two turns agree and that turning both is a half turn, give the shared turn at every pair, with no assumption on how the first turn acts. One check alone does not.
+- **Like members (record 235; rows 3632, 3659 and 3674).** With steps additive, a step turning both members a quarter turn is minus one on every joint on P10's sheet and the unit on the other. A joint beside its turned copy leaves nothing, and that is the only place the sign is seen.
+- **Why P10 is not derived.** The product store and the conjugate store are built from the same two rings: each ring's knock is i, and every test of one ring alone reads alike. They differ only in how the joint takes the second ring's turn, and physics has both (like charges; a charge and its opposite).
+- **Entanglement from sums of pairs (rows 3610, 3611, 3628, 3629, 3639 and 3654).** On P10 read ring by ring, a sum of two pairs is no mixture of pairs. With Gaussian-fifth settings it scores 14/5 on CHSH, where every mixture of pairs scores at most 2 (the Auditor finds the sharp ceiling for these settings is 8/5). The verdict does not need P10's sign.
+- **Locality on sums of pairs (rows 3640 and 3653).** A step acting member by member is a Kronecker product, with additivity of steps assumed. A test that reads as products on pairs is a Kronecker product, by polarization.
+- **Still open:** a native meeting of two members at one place; the native run of the relative test (rows 3675 and 3676: nought then one for like members, nought then nought on the other sheet); one plane at the joint with the first knock acting as i.
+
 ## What this board does not claim
 
 Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
