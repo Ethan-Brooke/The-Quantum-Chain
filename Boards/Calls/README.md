@@ -74,7 +74,7 @@ The same colours mean the same thing on every page.
 
 - **Record 231 (19 December).** The receiver route to P9 is parked until a source clause before P9 names the destination test. P9 stays counted.
 - **Record 234 (20 December).** B06's sentence "A process that keeps no record costs nothing." leaves B06's wording for a note of derived consequences: it follows from the tariff sentence (`APFB06.ReducedBill.zero_bill_of_recordBill_alone`). Call 51 is updated. FOUNDATION_INPUTS is at revision 2026-12-20.1. The sentence was never counted.
-- **Record 235 (20 December).** P10's clause "with one quarter turn shared between them" is restated: "The two members at one place are alike: a quarter turn of both is a half turn of the joint." The pairs, the sums and "nothing more" stay as worded. At one pair of nonzero numbers the two are equivalent (rows 3631, 3632, 3656 and 3657). P10 is restated, not derived, and stays charged once, at the pairing.
+- **Record 235 (20 December).** P10's clause "with one quarter turn shared between them" is restated: "The two members at one place are alike: a quarter turn of both is a half turn of the joint." The pairs, the sums and "nothing more" stay as worded. For a joint additive in each member and valued in the Gaussian integers, the two are equivalent at one pair of nonzero numbers (rows 3631, 3632, 3656 and 3657). P10 is restated, not derived, and stays charged once, at the pairing.
 
 Records 232 and 233 are readings (record 115 read of the whole zero-key interval; a reversal read on B01's physical profiles) that change no end.
 
