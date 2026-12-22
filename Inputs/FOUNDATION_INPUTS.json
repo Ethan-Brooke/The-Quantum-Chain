@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-20.1",
+  "revision": "2026-12-21.1",
   "owner": "Ethan Brooke (author); amendment authority reserved to the author under standing rule2",
   "regeneration": "AUTHORED",
   "check": "Verify source hashes and exact approval/ratification scopes; labels below do not replace source definitions.",
@@ -34,7 +34,31 @@
       "id": "B01",
       "name": "Continuation identity",
       "original_wording": "A physical object is its admissible continuation profile. Physical facts are fixed by that structure.",
-      "authority": "Original proposal 01a07cc0-ecea-7cb1-b603-324af347886c; accepted 01a07cc4-c9aa-75f2-be16-880eb31b22a2"
+      "authority": "Original proposal 01a07cc0-ecea-7cb1-b603-324af347886c; accepted 01a07cc4-c9aa-75f2-be16-880eb31b22a2",
+      "current_wording": "A physical object is its admissible continuation profile. Physical facts are fixed by that structure. Objects no record tells apart are one.",
+      "amendment_20261221": {
+        "status": "A_READING_OF_B01_FOR_RECORDS_COUNTED_AS_A_PREMISE",
+        "id": "P1",
+        "sentence_added": "Objects no record tells apart are one.",
+        "what_changed": "One sentence added after the two of original_wording, which stand unchanged.",
+        "authority": "The author, 2026-12-04 17:41 Pacific, to session EthanBrooke-01WrrBvu: \"Yes, proceed as advised. Do sibs builds too\", to call 7 of that evening's tee-up, \"B01 read for records: objects no record tells apart are one\" (record 109). 2026-12-21 14:50 and 15:00 Pacific, as in author_line.",
+        "charged_at": "The ends of record at one drawing, at a place (K3) and on the grid, as hB01.",
+        "count": "One premise. It was counted from the records before this revision; no count change (record 147).",
+        "source_records": [
+          {
+            "project_path": "claude/RULING_RECORD_record_109_the_ten_calls_on_the_readings_the_chain_rests_on_calls_1_to_8_yes_call_9_held_call_10_the_gate_diff_approved_2026-12-04.md",
+            "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+          },
+          {
+            "project_path": "claude/PROPOSED_DIFF_version_7_FOUNDATION_INPUTS_after_revision_2026-12-20.1_P1_to_P11_P10_in_record_238s_wording_P8_three_directions_in_call_27s_place_for_the_author_not_installed_2026-12-21.md",
+            "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+          },
+          {
+            "project_path": "claude/RULING_RECORD_record_240_yes_the_grid_of_contexts_has_three_directions_and_P10_in_two_sentences_ruled_as_worded_the_revised_inputs_file_drawn_not_installed_2026-12-21_1500.md",
+            "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+          }
+        ]
+      }
     },
     {
       "id": "B02",
@@ -749,15 +773,178 @@
   ],
   "basement_20261126": {
     "status": "AUTHOR_DIRECTED_A_LAYER_BENEATH_THE_COMMITMENTS_NOT_A_SEVENTH_COMMITMENT",
-    "wording": "Beneath the commitments is the calculus of the mark of G. Spencer-Brown's Laws of Form: its arithmetic, its algebra, and its re-entry (Chapter 11). A kept record is a mark that stays drawn. A held state is a mark that re-enters. \"Held\" is said relative to the records the occupant keeps: a state is held on a distinction when every step of its own re-entry is allowed by those records, and the distinction re-enters along it. The potential states of a context are its static forms; its held states are re-entrant forms running through them, and are not potential states. Where the occupant keeps no record of a mark drawn round its own cell, that mark's re-entry crosses it, and keeps no record of any distinction the occupant does record. The held distinctions of the grid are forms of the mark. A hold is the occupant's own step of re-entry. The raw form of the occupant has one orientation, the same in every occupant: it reads its two outputs the same way round. Every ring at a place is held. Where nothing is held, the rule is the same at every place. A record of a family that keeps no record of its members reads the family's ways, and a record of a run of hops reads its hops, only through their oriented multiplicity: marks of one kind drawn side by side add, and a mark drawn beside its reverse leaves nothing. This is not said of the calculus, where a call made again is the call.",
+    "wording": "Beneath the commitments is the calculus of the mark of G. Spencer-Brown's Laws of Form: its arithmetic, its algebra, and its re-entry (Chapter 11). A kept record is a mark that stays drawn. A held state is a mark that re-enters. \"Held\" is said relative to the records the occupant keeps: a state is held on a distinction when every step of its own re-entry is allowed by those records, and the distinction re-enters along it. The potential states of a context are its static forms; its held states are re-entrant forms running through them, and are not potential states. Where the occupant keeps no record of a mark drawn round its own cell, that mark's re-entry crosses it, and keeps no record of any distinction the occupant does record. The held distinctions of the grid are forms of the mark. A hold is the occupant's own step of re-entry. A hold of a context rearranges the listed outputs of its held rings, each turned over or not. It respects the common knock, keeps K1's table, keeps no record in any party of having been taken, has a reverse that is itself a hold, and is reached from doing nothing through holds. The carrier is the raw form of the occupant. The raw form of the occupant has one orientation, the same in every occupant: it reads its two outputs the same way round. A place is the family of contexts at a point. What is held there is held in contexts of marks, and a place's neighbours are the places at the neighbouring points. The point of a place is what its kept marks tell. Every ring at a place is held. Where nothing is held, the rule is the same at every place. A context is held rings. Whatever holds or carries held ways, a context or a link, is read as the number of those ways, a ring's ways being what tells its held states apart. A link read as the number of the ways it carries acts as that number: crossing it multiplies by that number. The grid of contexts has three directions. For a way that keeps no record, on a grid of contexts with three directions: at a place, the way holds one two-part number, read along each of the three axes, and nothing more. At one place, two occupants hold pairs of their two numbers and sums of such pairs, and nothing more. A turn of either of the two is a turn of what their joint holds, the same way round. A record of a family that keeps no record of its members reads the family's ways, and a record of a run of hops reads its hops, only through their oriented multiplicity: marks of one kind drawn side by side add, and a mark drawn beside its reverse leaves nothing. This is not said of the calculus, where a call made again is the call. Some link carries ways two sides of which survive in their oriented multiplicity, in unequal amounts.",
+    "sentences_20261221": {
+      "status": "RULINGS_ALREADY_COUNTED_NOW_SENTENCES_OF_THE_FILE",
+      "what_it_is": "The ten sentences or groups of sentences added to the wording at revision 2026-12-21.1. With P1, beside B01, they are the nine counted premises that stood in the records and not in the file. P4 is counted with P3, and P6 with P5.",
+      "count": "No change. With B01's first sentence, one B06 sentence, the kept-record sentence and oriented multiplicity, they make the 13 premises of BASIS 64, beside the calculus.",
+      "sentences": [
+        {
+          "id": "P2",
+          "sentence": "A hold of a context rearranges the listed outputs of its held rings, each turned over or not. It respects the common knock, keeps K1's table, keeps no record in any party of having been taken, has a reverse that is itself a hold, and is reached from doing nothing through holds.",
+          "stands_after": "\"A hold is the occupant's own step of re-entry.\"",
+          "authors_words": "2026-12-12 23:08 Pacific, \"Adopt\" (record 193, C1).",
+          "charged_at": "Six ends of record, by the heading turn and what rests on it.",
+          "source_records": [
+            {
+              "project_path": "claude/RULING_RECORD_record_193_C1_a_hold_of_a_context_on_its_held_rings_outputs_with_the_common_knock_adopted_not_derived_count_the_Auditors_confirmed_to_this_seat_2026-12-12_2312.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            }
+          ]
+        },
+        {
+          "id": "P11",
+          "sentence": "The carrier is the raw form of the occupant.",
+          "stands_after": "P2, and before the sentence on the raw form's one orientation",
+          "authors_words": "2026-12-10 21:24 Pacific, to Sib: \"The carrier is the raw form of the occupant.\" (record 165; record 227, 2026-12-17 08:08, \"Yes\", splits off how K2 is read).",
+          "charged_at": "The two far ends on n rings.",
+          "source_records": [
+            {
+              "project_path": "claude/RULING_RECORD_the_carrier_is_the_raw_form_of_the_occupant_K2s_readout_algebra_read_on_the_raw_form_records_its_phase_blind_shadow_confirmed_to_this_seat_2026-12-10.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            },
+            {
+              "project_path": "claude/RULING_RECORD_record_227_P11_split_the_carrier_is_the_raw_form_counted_the_2126_K2_reading_disclosed_as_a_statement_reading_BASIS_64_stands_at_13_confirmed_2026-12-17_0812.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            }
+          ]
+        },
+        {
+          "id": "P3",
+          "sentence": "A place is the family of contexts at a point. What is held there is held in contexts of marks, and a place's neighbours are the places at the neighbouring points.",
+          "stands_after": "the sentence on the raw form's one orientation",
+          "authors_words": "2026-12-04 Pacific: 16:37, \"we have to link the place to both as the bridge I think. even if a mrk is in superposition, it still has a spacial relationship with what is around it - ah, so it is the context at a pint on the grid?\"; 16:48, \"2 familt, 1- lets derive the grid\" (record 107).",
+          "charged_at": "The field's end, as h107.",
+          "source_records": [
+            {
+              "project_path": "claude/RULING_RECORD_record_107_a_place_is_the_family_of_contexts_at_a_point_the_bridge_between_the_marks_and_the_grid_and_the_grid_is_to_be_derived_not_ruled_2026-12-04.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            }
+          ]
+        },
+        {
+          "id": "P4",
+          "sentence": "The point of a place is what its kept marks tell.",
+          "stands_after": "P3",
+          "authors_words": "2026-12-14 11:41 Pacific, \"yes\" (record 212).",
+          "charged_at": "Counted with P3.",
+          "source_records": [
+            {
+              "project_path": "claude/RULING_RECORD_record_212_yes_record_107s_point_is_what_a_places_kept_marks_tell_so_places_at_one_point_hold_one_family_confirmed_to_this_seat_2026-12-14_1142.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            }
+          ]
+        },
+        {
+          "id": "P5",
+          "sentence": "A context is held rings. Whatever holds or carries held ways, a context or a link, is read as the number of those ways, a ring's ways being what tells its held states apart.",
+          "stands_after": "\"Where nothing is held, the rule is the same at every place.\"",
+          "authors_words": "2026-12-04 17:41 Pacific, \"Yes, proceed as advised. Do sibs builds too\" (call 8, record 109); 2026-12-09 10:54 Pacific, \"i like it as worded here\" (record 141).",
+          "charged_at": "Eight ends of record.",
+          "source_records": [
+            {
+              "project_path": "claude/RULING_RECORD_record_109_the_ten_calls_on_the_readings_the_chain_rests_on_calls_1_to_8_yes_call_9_held_call_10_the_gate_diff_approved_2026-12-04.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            },
+            {
+              "project_path": "claude/RULING_RECORD_record_141_call_8_restated_so_that_its_reading_is_said_of_whatever_holds_or_carries_held_ways_call_28_its_case_at_links_2026-12-09.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            }
+          ]
+        },
+        {
+          "id": "P6",
+          "sentence": "A link read as the number of the ways it carries acts as that number: crossing it multiplies by that number.",
+          "stands_after": "P5",
+          "authors_words": "2026-12-12 17:22 Pacific, \"Yes I agree With a proceed\" (record 191).",
+          "charged_at": "Counted with P5.",
+          "source_records": [
+            {
+              "project_path": "claude/RULING_RECORD_record_191_a_link_acts_as_the_number_of_the_ways_it_carries_call_8s_own_reading_counted_under_call_8_the_circles_end_with_links_acting_as_their_numbers_W_leaves_at_its_landing_confirmed_to_this_seat_2026-12-12_1724.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            }
+          ]
+        },
+        {
+          "id": "P8",
+          "sentence": "The grid of contexts has three directions.",
+          "stands_after": "P6",
+          "authors_words": "2026-12-21 15:00 Pacific, \"Yes - proceed as advised\" (record 240).",
+          "charged_at": "K4's end, at the places given by three whole numbers.",
+          "in_place_of": "Call 27 (record 120), charged there by mistake (Auditor 247). Call 27 stays on file as a ruling and is not in this file.",
+          "source_records": [
+            {
+              "project_path": "claude/PROPOSED_DIFF_version_7_FOUNDATION_INPUTS_after_revision_2026-12-20.1_P1_to_P11_P10_in_record_238s_wording_P8_three_directions_in_call_27s_place_for_the_author_not_installed_2026-12-21.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            },
+            {
+              "project_path": "claude/RULING_RECORD_record_240_yes_the_grid_of_contexts_has_three_directions_and_P10_in_two_sentences_ruled_as_worded_the_revised_inputs_file_drawn_not_installed_2026-12-21_1500.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            }
+          ]
+        },
+        {
+          "id": "P9",
+          "sentence": "For a way that keeps no record, on a grid of contexts with three directions: at a place, the way holds one two-part number, read along each of the three axes, and nothing more.",
+          "stands_after": "P8",
+          "authors_words": "2026-11-19 13:31 HST, \"I answer yes - please get Google Drive access directly and save this work there\"; affirmed 2026-11-20 15:25 HST, \"Yes - what have we learned here? Plane English version.\"",
+          "charged_at": "K4's and K5's ends, at the relay and the tick.",
+          "source_records": [
+            {
+              "project_path": "claude/RULING_at_a_place_with_three_directions_a_way_holds_one_two_part_number_and_nothing_more_2026-11-19.md",
+              "copy": "Google Drive, the builder's archive folder 1g6qzEMGqayYVujapla6Xt76CBAXtGOXn, file id 1JdTil7bi9oJu9yLvi_3VGWAugQyMiPyx"
+            },
+            {
+              "project_path": "claude/RULING_the_ruling_of_2026-11-19_that_a_way_holds_one_two_part_number_at_a_place_and_nothing_more_stands_2026-11-20.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            }
+          ]
+        },
+        {
+          "id": "P10",
+          "sentence": "At one place, two occupants hold pairs of their two numbers and sums of such pairs, and nothing more. A turn of either of the two is a turn of what their joint holds, the same way round.",
+          "stands_after": "P9",
+          "authors_words": "2026-11-20 00:55 HST, \"Yes\", and then \"But we should derive it\"; 2026-12-21 12:16 Pacific, \"Yes, ruled as advised\" (record 238, item 3); 15:00 Pacific, \"Yes - proceed as advised\" (record 240).",
+          "charged_at": "K4's end, once, at the pairing of the two occupants' numbers.",
+          "direction": "To be derived. If the second sentence is derived, it comes out.",
+          "source_records": [
+            {
+              "project_path": "claude/RULING_two_things_at_a_place_hold_pairs_sums_of_pairs_and_one_quarter_turn_shared_and_it_is_to_be_derived_2026-11-20.md",
+              "copy": "Google Drive, the builder's archive folder 1g6qzEMGqayYVujapla6Xt76CBAXtGOXn, file id 16NQhTgHaCI4HAr8embk71I-H6vI8fa5H, under the shorter name RULING_two_things_at_a_place_hold_pairs_sums_of_pairs_and_one_quarter_turn_shared_2026-11-20.md"
+            },
+            {
+              "project_path": "claude/RULING_RECORD_record_238_as_advised_record_200_read_structurally_the_Big_Bang_line_as_its_account_the_joint_clause_a_reading_at_the_joint_Voids_draft_go_three_held_2026-12-21_1216.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            },
+            {
+              "project_path": "claude/RULING_RECORD_record_240_yes_the_grid_of_contexts_has_three_directions_and_P10_in_two_sentences_ruled_as_worded_the_revised_inputs_file_drawn_not_installed_2026-12-21_1500.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            }
+          ]
+        },
+        {
+          "id": "P7",
+          "sentence": "Some link carries ways two sides of which survive in their oriented multiplicity, in unequal amounts.",
+          "stands_after": "\"This is not said of the calculus, where a call made again is the call.\"",
+          "authors_words": "2026-12-09 14:30 Pacific, \"Confirmed proceed\" (record 143, item 1).",
+          "charged_at": "The circle's end, as hJ3.",
+          "source_records": [
+            {
+              "project_path": "claude/RULING_RECORD_record_143_J3_restated_call_19_read_of_realized_records_and_a_crossing_keeps_the_knock_confirmed_to_this_seat_2026-12-09.md",
+              "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+            }
+          ]
+        }
+      ]
+    },
     "last_sentence": "The scoped form of R2 (the author, 2026-11-28 11:26 Pacific; call 52 of 2026-11-28), in place of the sentence drawn in the proposal of 2026-11-26.1: \"Every context whose occupant leaves a distinction unrecorded has the mark's re-entry as a step that keeps no record beyond those the occupant keeps, and that step crosses some distinction the occupant leaves unrecorded.\"",
     "wording_choices": "As drafted (call 52): held states are not potential states, which keeps B02's declared form, a two-valued reading on potential states, whole; a layer beneath the commitments, not a seventh, so the commitments stay six. The third choice of the proposal, every such context, was said of the sentence the scoped form replaces.",
     "use": "A node that uses it lists it as a dependency, as it does a commitment.",
-    "authority": "Ethan Brooke: 2026-11-25 19:44 Pacific, \"Yes\" (a kept record is a mark that stays drawn); 2026-11-26 20:27 Pacific (a sub-basement of Spencer-Brown's mark), 20:39 Pacific, \"Yes I rule it\" (a held state is a mark that re-enters, with Chapter 11 in the basement), and 20:56 Pacific, \"B\" (held is said relative to the records the occupant keeps); these four as recorded in the first three of source_records. 2026-11-26 21:11 Pacific (calls 1 to 3 of that evening's tee-up); 2026-11-27 21:18 Pacific (call 46: held for one revision); 2026-11-28 11:26 Pacific (R2) and 17:04 Pacific (call 52); these four quoted in author_line. 2026-12-02 (call 79: \"the grids held distinctions are indeed forms of the mark\", ruled to be installed at the next revision); 2026-12-06, Pacific, to session EthanBrooke-01WrrBvu: 09:20, \"i rule that the grids held distinctions are forms of the mark\" (record 122, part 1); 12:12, \"good, proceed as advised on the open calls\" (call 34, way (a)); 12:30, \"install it\". 2026-11-21 10:31 HST: \"a - yes\" (ruling A: where nothing is held, the rule is the same at every place). 2026-12-05 15:53 Pacific: \"yes ands yes\" (call 26, record 120: every ring at a place is held). 2026-12-06 09:20 Pacific, to session EthanBrooke-01WrrBvu: \"I rule that a hold is the occupant's own step of re-entry\" (record 122, part 2). 2026-12-08 21:32 Pacific, to session EthanBrooke-01WrrBvu: \"lets do the occupant diff - thats approved\" (the proposed diff of 2026-12-08 21:14 Pacific, as advised on its three points). 2026-12-09, Pacific, to session EthanBrooke-01WrrBvu: 06:46, \"Seems like maybe we should just add it\" (the oriented-multiplicity sentence of row 517); 07:04, \"Sib likes it. I wonder though if we could improve it so it takes out more calls?\" (the sentence said of records: the second draft of 07:09); 09:31, \"install it\". 2026-12-13, Pacific, to session EthanBrooke-01WrrBvu: 15:54: \"we can have a short sentence on the fixed orientation of the raw form of the occupant added to its def - derive the rest\" (the sentence on the fixed orientation of the occupant's raw form, in place of the reading teed up at 15:52); 16:10: \"yes confirmed\" (wording (B) of the proposed diff of 16:02 Pacific, and its install).",
+    "authority": "Ethan Brooke: 2026-11-25 19:44 Pacific, \"Yes\" (a kept record is a mark that stays drawn); 2026-11-26 20:27 Pacific (a sub-basement of Spencer-Brown's mark), 20:39 Pacific, \"Yes I rule it\" (a held state is a mark that re-enters, with Chapter 11 in the basement), and 20:56 Pacific, \"B\" (held is said relative to the records the occupant keeps); these four as recorded in the first three of source_records. 2026-11-26 21:11 Pacific (calls 1 to 3 of that evening's tee-up); 2026-11-27 21:18 Pacific (call 46: held for one revision); 2026-11-28 11:26 Pacific (R2) and 17:04 Pacific (call 52); these four quoted in author_line. 2026-12-02 (call 79: \"the grids held distinctions are indeed forms of the mark\", ruled to be installed at the next revision); 2026-12-06, Pacific, to session EthanBrooke-01WrrBvu: 09:20, \"i rule that the grids held distinctions are forms of the mark\" (record 122, part 1); 12:12, \"good, proceed as advised on the open calls\" (call 34, way (a)); 12:30, \"install it\". 2026-11-21 10:31 HST: \"a - yes\" (ruling A: where nothing is held, the rule is the same at every place). 2026-12-05 15:53 Pacific: \"yes ands yes\" (call 26, record 120: every ring at a place is held). 2026-12-06 09:20 Pacific, to session EthanBrooke-01WrrBvu: \"I rule that a hold is the occupant's own step of re-entry\" (record 122, part 2). 2026-12-08 21:32 Pacific, to session EthanBrooke-01WrrBvu: \"lets do the occupant diff - thats approved\" (the proposed diff of 2026-12-08 21:14 Pacific, as advised on its three points). 2026-12-09, Pacific, to session EthanBrooke-01WrrBvu: 06:46, \"Seems like maybe we should just add it\" (the oriented-multiplicity sentence of row 517); 07:04, \"Sib likes it. I wonder though if we could improve it so it takes out more calls?\" (the sentence said of records: the second draft of 07:09); 09:31, \"install it\". 2026-12-13, Pacific, to session EthanBrooke-01WrrBvu: 15:54: \"we can have a short sentence on the fixed orientation of the raw form of the occupant added to its def - derive the rest\" (the sentence on the fixed orientation of the occupant's raw form, in place of the reading teed up at 15:52); 16:10: \"yes confirmed\" (wording (B) of the proposed diff of 16:02 Pacific, and its install). 2026-12-21, Pacific, to session EthanBrooke-01WrrBvu: 14:50, \"Yes\" (the inputs restructure taken up, record 239); 15:00, \"Yes - proceed as advised\" (record 240: the sentences P8 and P10 as worded, and the revised file drawn). The nine rulings' own words, with their dates: P1's are in B01's amendment_20261221, and those of the other eight groups in sentences_20261221.",
     "formal_reference": "Def_APFBasement_LawsOfForm_Arithmetic, _Algebra, _Reentry and _Modulator, the archive's definitions re-typed as Foundation definition nodes; Def_APFSib_AHeldStateIsAMarkThatReEnters (ReEnters); Def_APFSib_HeldOnADistinctionRelativeToTheOccupantsRecords (HeldOnD, KeepsWhatIsAllowed, CrossesAt).; Def_APFOriented_OrientedMultiplicityMarksDrawnSideBySideAddAndAMarkBesideItsReverseLeavesNothingACandidateBasementSentence (omult, ReadsOnlyOrientedMultiplicity, runDrawing, hopBack). Drafts.",
     "formal_fidelity_status": "PROPOSED_NOT_CERTIFIED",
-    "consequences_on_file": "Drafts, not certified: a held state has no side and runs as its distinction turned over; a kept side ends holding; a distinction at rest is not held; a free re-entry that crosses holds the occupant; read by the modulator, a held state steps by the quarter turn. Terms of the three sentences added at revision 2026-12-08.1, in the words of session EthanBrooke-01WrrBvu and not the author's: a ring is the modulator of Chapter 11 (Def_APFBasement_LawsOfForm_Modulator); \"the rule\" is what a record does at a place. Terms of the sentence added at revision 2026-12-09.1, in the words of session EthanBrooke-01WrrBvu and not the author's: a way's reverse is the way crossed on both outputs, which is the knock done twice; a hop's reverse is the hop back. Drafts, not certified: with the sentence, the end at one tally holds with no counts one and two at a time and no reversal premise (row 519, statement 2), and so does K3's end at a place (row 519, statement 3); at runs, under ruling A, the sentence gives the grid's end (row 517, statement 7); counts one and two at a time by tables the reverse turns over give the sentence's premise (row 519, statement 4). Terms of the sentence added at revision 2026-12-13.1, in the words of session EthanBrooke-01WrrBvu and not the author's: the orientation is the order in which the occupant reads its two outputs; every reading of the occupant, every table of it, reads them in that order; so its knock is one quarter turn, i and not -i, at every place (record 180; the uniform iTurn and knockAt of the tree). Drafts, not certified: with the sentence, a frame of a side table and a one-tick table read in the one order gives a hand equal to the real part of the loop table's off corner, and a frame with one table's outputs exchanged reverses it (row 1520, statement 2); under the tube form exactly one orientation of the plane turns every counted square by the knock, and under the checkerboard hands none (row 1520, statements 3 and 4); read in the one order, with the loop run in that orientation, every place reads a hand of 2, and run the other way round, minus 2 (rows 1519 and 1520).",
-    "not_asserted": "That the step of re-entry is time. Anything finer than the quarter turn from the basement alone. Shares, chances or Born. That the basement gives the cost of a record (B06) or the selection of B07a and B07b. That every distinction re-enters: one the step leaves at rest is not held. That a ring away from the grid's places is held. That the sentence follows from calling and crossing: calling reads a mark drawn twice as once. That every reading reads only oriented multiplicity: a reading of whether a mark is drawn at all does not. That a record of a family that keeps records of its members reads only oriented multiplicity.",
+    "consequences_on_file": "Drafts, not certified: a held state has no side and runs as its distinction turned over; a kept side ends holding; a distinction at rest is not held; a free re-entry that crosses holds the occupant; read by the modulator, a held state steps by the quarter turn. Terms of the three sentences added at revision 2026-12-08.1, in the words of session EthanBrooke-01WrrBvu and not the author's: a ring is the modulator of Chapter 11 (Def_APFBasement_LawsOfForm_Modulator); \"the rule\" is what a record does at a place. Terms of the sentence added at revision 2026-12-09.1, in the words of session EthanBrooke-01WrrBvu and not the author's: a way's reverse is the way crossed on both outputs, which is the knock done twice; a hop's reverse is the hop back. Drafts, not certified: with the sentence, the end at one tally holds with no counts one and two at a time and no reversal premise (row 519, statement 2), and so does K3's end at a place (row 519, statement 3); at runs, under ruling A, the sentence gives the grid's end (row 517, statement 7); counts one and two at a time by tables the reverse turns over give the sentence's premise (row 519, statement 4). Terms of the sentence added at revision 2026-12-13.1, in the words of session EthanBrooke-01WrrBvu and not the author's: the orientation is the order in which the occupant reads its two outputs; every reading of the occupant, every table of it, reads them in that order; so its knock is one quarter turn, i and not -i, at every place (record 180; the uniform iTurn and knockAt of the tree). Drafts, not certified: with the sentence, a frame of a side table and a one-tick table read in the one order gives a hand equal to the real part of the loop table's off corner, and a frame with one table's outputs exchanged reverses it (row 1520, statement 2); under the tube form exactly one orientation of the plane turns every counted square by the knock, and under the checkerboard hands none (row 1520, statements 3 and 4); read in the one order, with the loop run in that orientation, every place reads a hand of 2, and run the other way round, minus 2 (rows 1519 and 1520). Terms of the sentences added at revision 2026-12-21.1, in the words of session EthanBrooke-01WrrBvu and not the author's: the listed outputs of a ring are its two outputs; the common knock is the knock taken on every ring at once; K1's table is the cost of the records two outputs are both party to; \"in any party\" means every party present when the hold is taken; \"raw\" is the author's usage of 14 and 16 November, superposition, a circle of states and not one state; \"context\" is B04's word, and \"family\" in the place sentence is said of contexts, not of distinctions as in B06's terms; a link is what joins two places and carries held ways; the number of those ways is one whole Gaussian number on each heading; \"in unequal amounts\" means that the two oriented multiplicities are both not nought, and neither equal nor opposite; \"hold pairs\" means that the pair itself is held, so a joint that keeps only part of it does not meet the sentence; \"the same way round\" means as each other, and which way that is, the hand, is not said. Drafts, not certified: on one ring the holds are the four runs of knocks and on two rings the 32 steps, the mirror not among them (rows 454, 936 and 1031); every ring at a place is held follows from the sentences on a context and on a place (row 561); the link's number never comes back (row 550); a quarter turn of both occupants is a half turn of their joint (rows 3656 and 3657).",
+    "not_asserted": "That the step of re-entry is time. Anything finer than the quarter turn from the basement alone. Shares, chances or Born. That the basement gives the cost of a record (B06) or the selection of B07a and B07b. That every distinction re-enters: one the step leaves at rest is not held. That a ring away from the grid's places is held. That the sentence follows from calling and crossing: calling reads a mark drawn twice as once. That every reading reads only oriented multiplicity: a reading of whether a mark is drawn at all does not. That a record of a family that keeps records of its members reads only oriented multiplicity. Of the sentences added at revision 2026-12-21.1: that any of them is derived. That the grid's three directions are derived: the author's direction is to derive the grid (record 107), and row 425 gives exactly three axes only on further premises. That the turn of the joint follows from the one orientation of the raw form: two occupants read in one order can still turn a joint opposite ways (Auditor 247). Which way round, the hand, is meant. Which axis comes next, or the relay and tick law used at the ends, which are supplied. Anything of three occupants at one place, or of two at two places. That the carrier gap is closed or narrowed.",
     "source_records": [
       {
         "project_path": "claude/RULING_a_kept_record_is_a_mark_that_stays_drawn_2026-11-25.md"
@@ -821,6 +1008,62 @@
       {
         "project_path": "claude/PROPOSED_DIFF_FOUNDATION_INPUTS_after_revision_2026-12-09.1_one_short_sentence_the_raw_form_of_the_occupant_has_one_orientation_for_the_author_to_install_not_installed_2026-12-13_1602.md",
         "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/PROPOSED_DIFF_version_7_FOUNDATION_INPUTS_after_revision_2026-12-20.1_P1_to_P11_P10_in_record_238s_wording_P8_three_directions_in_call_27s_place_for_the_author_not_installed_2026-12-21.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_record_239_yes_the_hold_on_the_inputs_restructure_lifted_diff_version_7_drafted_P10_in_record_238s_wording_three_directions_in_call_27s_place_not_installed_2026-12-21_1450.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_record_240_yes_the_grid_of_contexts_has_three_directions_and_P10_in_two_sentences_ruled_as_worded_the_revised_inputs_file_drawn_not_installed_2026-12-21_1500.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_record_238_as_advised_record_200_read_structurally_the_Big_Bang_line_as_its_account_the_joint_clause_a_reading_at_the_joint_Voids_draft_go_three_held_2026-12-21_1216.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_record_107_a_place_is_the_family_of_contexts_at_a_point_the_bridge_between_the_marks_and_the_grid_and_the_grid_is_to_be_derived_not_ruled_2026-12-04.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_record_109_the_ten_calls_on_the_readings_the_chain_rests_on_calls_1_to_8_yes_call_9_held_call_10_the_gate_diff_approved_2026-12-04.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_record_141_call_8_restated_so_that_its_reading_is_said_of_whatever_holds_or_carries_held_ways_call_28_its_case_at_links_2026-12-09.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_record_143_J3_restated_call_19_read_of_realized_records_and_a_crossing_keeps_the_knock_confirmed_to_this_seat_2026-12-09.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_the_carrier_is_the_raw_form_of_the_occupant_K2s_readout_algebra_read_on_the_raw_form_records_its_phase_blind_shadow_confirmed_to_this_seat_2026-12-10.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_record_191_a_link_acts_as_the_number_of_the_ways_it_carries_call_8s_own_reading_counted_under_call_8_the_circles_end_with_links_acting_as_their_numbers_W_leaves_at_its_landing_confirmed_to_this_seat_2026-12-12_1724.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_record_193_C1_a_hold_of_a_context_on_its_held_rings_outputs_with_the_common_knock_adopted_not_derived_count_the_Auditors_confirmed_to_this_seat_2026-12-12_2312.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_RECORD_record_212_yes_record_107s_point_is_what_a_places_kept_marks_tell_so_places_at_one_point_hold_one_family_confirmed_to_this_seat_2026-12-14_1142.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      {
+        "project_path": "claude/RULING_at_a_place_with_three_directions_a_way_holds_one_two_part_number_and_nothing_more_2026-11-19.md",
+        "copy": "Google Drive, the builder's archive folder 1g6qzEMGqayYVujapla6Xt76CBAXtGOXn, file id 1JdTil7bi9oJu9yLvi_3VGWAugQyMiPyx"
+      },
+      {
+        "project_path": "claude/RULING_two_things_at_a_place_hold_pairs_sums_of_pairs_and_one_quarter_turn_shared_and_it_is_to_be_derived_2026-11-20.md",
+        "copy": "Google Drive, the builder's archive folder 1g6qzEMGqayYVujapla6Xt76CBAXtGOXn, file id 16NQhTgHaCI4HAr8embk71I-H6vI8fa5H, under the shorter name RULING_two_things_at_a_place_hold_pairs_sums_of_pairs_and_one_quarter_turn_shared_2026-11-20.md"
       }
     ],
     "lean": [
@@ -1727,6 +1970,46 @@
           "The items held at revision 2026-12-13.1 stay held as listed there."
         ]
       }
+    },
+    {
+      "revision": "2026-12-21.1",
+      "recorded_utc": "2026-12-21T23:54:38Z",
+      "author_line": "Ethan Brooke. For the nine counted premises brought into the file as sentences, P1 beside B01 and P2 to P11 in the basement, revision 2026-12-21.1. 2026-12-21, Pacific, to session EthanBrooke-01WrrBvu: 14:50: \"Yes\". 15:00: \"Yes - proceed as advised\". 15:28: \"Yes\". The author's lines for the earlier revisions are retained in revision_history.",
+      "authority": {
+        "project_path": "claude/PROPOSED_DIFF_version_7_FOUNDATION_INPUTS_after_revision_2026-12-20.1_P1_to_P11_P10_in_record_238s_wording_P8_three_directions_in_call_27s_place_for_the_author_not_installed_2026-12-21.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      "authority_records": [
+        {
+          "project_path": "claude/RULING_RECORD_record_239_yes_the_hold_on_the_inputs_restructure_lifted_diff_version_7_drafted_P10_in_record_238s_wording_three_directions_in_call_27s_place_not_installed_2026-12-21_1450.md",
+          "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+        },
+        {
+          "project_path": "claude/RULING_RECORD_record_240_yes_the_grid_of_contexts_has_three_directions_and_P10_in_two_sentences_ruled_as_worded_the_revised_inputs_file_drawn_not_installed_2026-12-21_1500.md",
+          "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+        }
+      ],
+      "permission_record": {
+        "for_this_drawing": "The author, 2026-12-21, Pacific, to session EthanBrooke-01WrrBvu: 14:50, \"Yes\", to \"Do you want to lift the record 237 hold so I can draft that diff?\"; 15:00, \"Yes - proceed as advised\", to \"Do you rule yes on P10 and P8 as worded above?\". 15:28, \"Yes\", confirming the drafted author line and the install once the Auditor's readback was clean. The readback is Auditor 248 (fd9194c9), which matched the operative text to diff version 7 and asked for three source locators and one pointer, set here. If he meant otherwise, the file is restored from prior_path.",
+        "diff": {
+          "project_path": "claude/PROPOSED_DIFF_version_7_FOUNDATION_INPUTS_after_revision_2026-12-20.1_P1_to_P11_P10_in_record_238s_wording_P8_three_directions_in_call_27s_place_for_the_author_not_installed_2026-12-21.md",
+          "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+        }
+      },
+      "prepared_by": "Claude seat, session EthanBrooke-01WrrBvu (the builder), from diff version 7 of 2026-12-21.",
+      "installed_by": "Claude seat, session EthanBrooke-01WrrBvu (the builder), on the author's explicit word of 2026-12-21 15:28 Pacific, \"Yes\", confirming the drafted author line and the install once the Auditor's readback was clean (Auditor 248), read as lifting standing rule 2 for this one edit, as at 2026-12-20.1; done after his 15:52 Pacific, \"computer up\". Written as a new version of the same Drive file, id 1RhxN7cmYXHHD-ooMxgXbIyKvgkNxgTWh, through Drive's Manage versions page in the built-in browser on the author's computer, mlplebrooke; its bytes checked by hash before and after the upload. Revision 2026-12-20.1 is kept at prior_path, copied on the Drive before the write.",
+      "change": "B01: current_wording and amendment_20261221 are new; original_wording is unchanged and P1 is added after it. Basement: wording gains P2 to P11, every installed sentence unchanged and in the same order; sentences_20261221 is new; authority, consequences_on_file, not_asserted and source_records are added to at their ends. revision, author_line and revision_history updated. No other commitment and no other field is changed. The count does not change.",
+      "prior_revision": "2026-12-20.1",
+      "prior_path": "APF Reference Docs/APF Reconstruction Spine/Old/FOUNDATION_INPUTS_2026-12-20.1.json",
+      "prior_sha256": "25c17bed7bcb5f8a351bc179bb11d3eec610265ecc18d7b12732759b730f8ce3",
+      "prior_author_line": "Ethan Brooke. For B06's sentence on a process that keeps no record, revision 2026-12-20.1. 2026-12-20, Pacific, to session EthanBrooke-01WrrBvu: 07:34: \"Can we do a then update 51?\". 07:38: \"Yes confirmed\". The author's lines for the earlier revisions are retained in revision_history.",
+      "held_for_the_next_revision": {
+        "status": "HELD_FOR_THE_AUTHOR",
+        "what_is_held": [
+          "The author's line that the orientation was fixed by the Big Bang: settled by record 238, item 2. It is kept in that record and stays out of the file.",
+          "The other items held at revision 2026-12-13.1 stay held as listed there."
+        ]
+      }
     }
   ],
   "application_note": "This is a proposed exact replacement for author review under standing rule2. Saving this file does not install it, implement the corrected definitions, prove their consequences or certify the Foundation Ledger. Canonical FOUNDATION_INPUTS.json remains unchanged until the author authorizes/installs the correction.",
@@ -1740,7 +2023,7 @@
       "sha256": "ae697aaa3f1123812ad15adadc0b85ccd99ca965d8118bc7e17efbe56fac63ad"
     }
   ],
-  "author_line": "Ethan Brooke. For B06's sentence on a process that keeps no record, revision 2026-12-20.1. 2026-12-20, Pacific, to session EthanBrooke-01WrrBvu: 07:34: \"Can we do a then update 51?\". 07:38: \"Yes confirmed\". The author's lines for the earlier revisions are retained in revision_history.",
+  "author_line": "Ethan Brooke. For the nine counted premises brought into the file as sentences, P1 beside B01 and P2 to P11 in the basement, revision 2026-12-21.1. 2026-12-21, Pacific, to session EthanBrooke-01WrrBvu: 14:50: \"Yes\". 15:00: \"Yes - proceed as advised\". 15:28: \"Yes\". The author's lines for the earlier revisions are retained in revision_history.",
   "definition_corrections_20261004": {
     "authority": {
       "path": "C:\\Users\\brook\\My Drive\\__APF Library\\APF Reference Docs\\APF Reconstruction Spine\\USER_DIRECTION_Clean_Spine_2026-10-04.md",
