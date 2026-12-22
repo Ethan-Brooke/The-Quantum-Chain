@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-21.1",
+  "revision": "2026-12-21.2",
   "owner": "Ethan Brooke (author); amendment authority reserved to the author under standing rule2",
   "regeneration": "AUTHORED",
   "check": "Verify source hashes and exact approval/ratification scopes; labels below do not replace source definitions.",
@@ -29,6 +29,446 @@
       "role": "Explicit author choice of Audit3 F18 option1: versioned operational occupancy amendment; no old-basis E proof claimed."
     }
   ],
+  "calculus": {
+    "status": "INSTALLED AT REVISION 2026-12-21.2. THE CALCULUS, SHOWN AND NOT COUNTED. THE WORDS WERE DRAWN BY session EthanBrooke-01WrrBvu AND APPROVED BY THE AUTHOR",
+    "what_it_is": "The line \"Beneath the commitments is the calculus of the mark\" of basement_20261126.wording, read as seven lines, each in the place where the reading order first needs it. Each says only what the calculus says. None names an occupant, a record, a distinction, a cost or a place. The sentence of the file that uses a line stands beside it.",
+    "lines": [
+      {
+        "name": "C1",
+        "words": "The calculus of these inputs is that of G. Spencer-Brown's Laws of Form. It has one sign, the mark. A mark has an inside and an outside. Marks stand one inside another or side by side, and what they make is a form. A blank space is a form too.",
+        "part": "arithmetic",
+        "lean": "the definition of Form"
+      },
+      {
+        "name": "C2",
+        "words": "A call made again is the call: marks side by side, however many, have the value of one mark.",
+        "part": "arithmetic, its first axiom",
+        "lean": "a_call_made_again_is_the_call, marks_side_by_side_have_the_value_of_one_mark, no_reading_the_calculus_keeps_counts_marks"
+      },
+      {
+        "name": "C3",
+        "words": "To go from one side of a mark to the other is to cross it. A crossing made again is no crossing: a mark round a mark has the value of no mark. By these two axioms every closed form, one with nothing left open, is marked or unmarked, and none is both.",
+        "part": "arithmetic, its second axiom",
+        "lean": "a_crossing_made_again_is_no_crossing, every_form_is_marked_or_unmarked, no_form_is_both"
+      },
+      {
+        "name": "C4",
+        "words": "A mark may take its own outside for its inside. Then each next side is the crossing of the one before: the mark has no fixed side, and is back after two steps. This is re-entry at its simplest.",
+        "part": "re-entry (Chapter 11)",
+        "lean": "a_mark_that_takes_its_outside_for_its_inside_rests_on_neither_side, a_mark_that_re_enters_is_crossed_at_every_step"
+      },
+      {
+        "name": "C5",
+        "words": "Where sides are left open, the algebra makes two forms equal exactly when they read alike however those sides are taken.",
+        "part": "algebra",
+        "lean": "where_sides_are_left_open_forms_are_equal_exactly_when_they_read_alike"
+      },
+      {
+        "name": "C6",
+        "words": "The modulator is a ring of eight marks, wired as in Chapter 11. Start it settled, and let it settle after each crossing of what it is given: two crossings do not bring it back, and four do. So each crossing is a quarter turn.",
+        "part": "re-entry (Chapter 11)",
+        "lean": "settled_the_ring_turns_a_quarter_at_each_crossing; the wiring is row 451"
+      },
+      {
+        "name": "C7",
+        "words": "Marks side by side stand in no order: their value does not say which was drawn first.",
+        "part": "arithmetic",
+        "lean": "marks_side_by_side_stand_in_no_order, no_reading_the_calculus_keeps_tells_which_was_drawn_first"
+      }
+    ],
+    "note_on_C2": "C2 is equality of values. The bill counts the distinct records a whole process keeps: one record kept twice is paid once, and two records of one value are paid twice (Auditor 250).",
+    "lean_file": [
+      {
+        "row": 3767,
+        "module": "Definitions.Def_APFCalculus_ARowOfMarksTheRingOfEightMarksAndItsTurnWhenWhatItIsGivenIsCrossed",
+        "sha256": "e5dc079d4a37197290d74ff581a94816c718051ab769eb72cc70ec1ade610f91"
+      },
+      {
+        "row": 3768,
+        "module": "Theorems.Thm_APFCalculus_the_calculus_of_the_inputs_in_seven_lines_from_the_Laws_of_Form_definitions_alone_and_no_reading_it_keeps_counts_marks_or_tells_which_was_drawn_first",
+        "sha256": "624c8a7a73f704b829e3d6ebd524d33c2caa9d600b8c39dca89368a58bab9d18"
+      }
+    ],
+    "lean_standing": "Research rows of The-Quantum-Chain (pass 867), checked by Auditor 250. Not certified.",
+    "count": "No change. The calculus is language and is not an input (record 146)."
+  },
+  "reading_order": {
+    "status": "READING_ORDER_WITH_B06_LAST_SENTENCE_IN_DERIVED_CONSEQUENCES",
+    "what_it_is": "The occupant first, then the world it stands in, with the calculus woven in. Each commitment or basement entry governs its wording. The former B06.10 is read alongside the zero-cost consequence.",
+    "how_a_sentence_is_named": "B06.5 is the fifth sentence of B06's effective wording. M.8 is the eighth sentence of basement_20261126.wording. C3 is the third line of calculus. A sentence ends at a full stop followed by a space and a capital letter or an opening quotation mark, except in \"G. Spencer-Brown\". Each name is followed by its opening words, so that a change of wording shows here.",
+    "M.1": "The first sentence of basement_20261126.wording is read as C1 to C7, each in its place.",
+    "titles": "The titles are session EthanBrooke-01WrrBvu's and not the author's. They say nothing of the world and are not premises.",
+    "sections": [
+      {
+        "title": "1. The occupant",
+        "sentences": [
+          {
+            "name": "B01.1",
+            "opens": "A physical object"
+          },
+          {
+            "name": "B01.2",
+            "opens": "Physical facts are"
+          },
+          {
+            "name": "B01.3",
+            "opens": "Objects no record",
+            "id": "P1"
+          },
+          {
+            "name": "B02.1",
+            "opens": "A distinction is"
+          },
+          {
+            "name": "B02.2",
+            "opens": "Every combination of"
+          },
+          {
+            "name": "B04.1",
+            "opens": "Each physical context"
+          },
+          {
+            "name": "B06.1",
+            "opens": "The world is"
+          },
+          {
+            "name": "B06.2",
+            "opens": "For at least"
+          },
+          {
+            "name": "B06.3",
+            "opens": "In addition to"
+          },
+          {
+            "name": "B06.4",
+            "opens": "The original full"
+          }
+        ]
+      },
+      {
+        "title": "2. What it records",
+        "sentences": [
+          {
+            "name": "C1",
+            "opens": "The calculus of"
+          },
+          {
+            "name": "M.2",
+            "opens": "A kept record",
+            "note": "basement_20261126.stays_drawn_record_246"
+          },
+          {
+            "name": "C2",
+            "opens": "A call made"
+          },
+          {
+            "name": "B06.5",
+            "opens": "To draw a"
+          },
+          {
+            "name": "B06.6",
+            "opens": "Every record a"
+          },
+          {
+            "name": "B06.8",
+            "opens": "In every context"
+          },
+          {
+            "name": "B06.9",
+            "opens": "The occupant draws"
+          }
+        ]
+      },
+      {
+        "title": "3. What that costs, and what is realized",
+        "sentences": [
+          {
+            "name": "B06.7",
+            "opens": "Every process pays"
+          },
+          {
+            "name": "B07a.1",
+            "opens": "Realization is the"
+          },
+          {
+            "name": "B07b.1",
+            "opens": "The admissibility cost"
+          }
+        ],
+        "derived_consequences": [
+          "B06.derived_consequences_20261220",
+          "B06.derived_consequences_20261221"
+        ]
+      },
+      {
+        "title": "4. What it holds",
+        "sentences": [
+          {
+            "name": "C3",
+            "opens": "To go from"
+          },
+          {
+            "name": "C4",
+            "opens": "A mark may"
+          },
+          {
+            "name": "M.3",
+            "opens": "A held state"
+          },
+          {
+            "name": "M.4",
+            "opens": "\"Held\" is said"
+          },
+          {
+            "name": "C5",
+            "opens": "Where sides are"
+          },
+          {
+            "name": "M.5",
+            "opens": "The potential states"
+          },
+          {
+            "name": "M.6",
+            "opens": "Where the occupant"
+          }
+        ]
+      },
+      {
+        "title": "5. What it holds, read as numbers",
+        "sentences": [
+          {
+            "name": "C6",
+            "opens": "The modulator is"
+          },
+          {
+            "name": "C7",
+            "opens": "Marks side by"
+          },
+          {
+            "name": "M.18",
+            "opens": "A context is",
+            "id": "P5"
+          },
+          {
+            "name": "M.19",
+            "opens": "Whatever holds or",
+            "id": "P5"
+          },
+          {
+            "name": "M.20",
+            "opens": "A link read",
+            "id": "P6"
+          },
+          {
+            "name": "M.25",
+            "opens": "A record of"
+          },
+          {
+            "name": "M.26",
+            "opens": "This is not"
+          }
+        ]
+      },
+      {
+        "title": "6. Its own steps",
+        "sentences": [
+          {
+            "name": "M.8",
+            "opens": "A hold is"
+          },
+          {
+            "name": "M.9",
+            "opens": "A hold of",
+            "id": "P2"
+          },
+          {
+            "name": "M.10",
+            "opens": "It respects the",
+            "id": "P2"
+          },
+          {
+            "name": "M.11",
+            "opens": "The carrier is",
+            "id": "P11"
+          },
+          {
+            "name": "M.12",
+            "opens": "The raw form"
+          }
+        ]
+      },
+      {
+        "title": "7. The world: places, the grid and links",
+        "sentences": [
+          {
+            "name": "M.13",
+            "opens": "A place is",
+            "id": "P3"
+          },
+          {
+            "name": "M.14",
+            "opens": "What is held",
+            "id": "P3"
+          },
+          {
+            "name": "M.15",
+            "opens": "The point of",
+            "id": "P4"
+          },
+          {
+            "name": "M.16",
+            "opens": "Every ring at"
+          },
+          {
+            "name": "M.17",
+            "opens": "Where nothing is"
+          },
+          {
+            "name": "M.21",
+            "opens": "The grid of",
+            "id": "P8"
+          },
+          {
+            "name": "M.7",
+            "opens": "The held distinctions"
+          },
+          {
+            "name": "M.22",
+            "opens": "For a way",
+            "id": "P9"
+          },
+          {
+            "name": "M.27",
+            "opens": "Some link carries",
+            "id": "P7"
+          }
+        ]
+      },
+      {
+        "title": "8. Two occupants at one place",
+        "sentences": [
+          {
+            "name": "M.23",
+            "opens": "At one place,",
+            "id": "P10"
+          },
+          {
+            "name": "M.24",
+            "opens": "A turn of",
+            "id": "P10"
+          }
+        ]
+      }
+    ],
+    "keep_together": [
+      {
+        "sentences": [
+          "B01.1",
+          "B01.2"
+        ],
+        "why": "\"that structure\""
+      },
+      {
+        "sentences": [
+          "B01.2",
+          "B01.3"
+        ],
+        "why": "P1 reads B01, and was put beside it"
+      },
+      {
+        "sentences": [
+          "B02.1",
+          "B02.2"
+        ],
+        "why": "\"held\" here means that some potential state lies on every side, not re-entry"
+      },
+      {
+        "sentences": [
+          "B06.8",
+          "B06.9"
+        ],
+        "why": "the file's terms: \"the empty part is the sentence before\""
+      },
+      {
+        "sentences": [
+          "B06.1",
+          "B06.2"
+        ],
+        "why": "\"actually instantiated\""
+      },
+      {
+        "sentences": [
+          "B06.2",
+          "B06.3"
+        ],
+        "why": "S, Gamma"
+      },
+      {
+        "sentences": [
+          "B06.3",
+          "B06.4"
+        ],
+        "why": "\"The original\""
+      },
+      {
+        "sentences": [
+          "M.9",
+          "M.10"
+        ],
+        "why": "\"It\""
+      },
+      {
+        "sentences": [
+          "M.13",
+          "M.14"
+        ],
+        "why": "\"there\""
+      },
+      {
+        "sentences": [
+          "M.18",
+          "M.19"
+        ],
+        "why": "P5 is one group"
+      },
+      {
+        "sentences": [
+          "M.19",
+          "M.20"
+        ],
+        "why": "P6 is counted with P5"
+      },
+      {
+        "sentences": [
+          "M.25",
+          "M.26"
+        ],
+        "why": "\"This\""
+      },
+      {
+        "sentences": [
+          "M.23",
+          "M.24"
+        ],
+        "why": "\"the two\""
+      },
+      {
+        "sentences": [
+          "M.8",
+          "M.9"
+        ],
+        "why": "P2 leans on the hold sentence"
+      },
+      {
+        "sentences": [
+          "M.11",
+          "M.12"
+        ],
+        "why": "the raw form"
+      }
+    ],
+    "count": "No change: 13 and the calculus. The eight about the occupant or its records fall in sections 1 to 6, the five about the world in sections 7 and 8."
+  },
   "commitments": [
     {
       "id": "B01",
@@ -154,7 +594,7 @@
       "name": "Occupancy",
       "original_wording": "The world is instantiated: distinctions are actually drawn, including irreducibly joint distinctions.",
       "authority": "Same original proposal and acceptance",
-      "current_wording": "The world is instantiated: distinctions are actually drawn, including irreducibly joint distinctions. For at least one actually instantiated irreducibly joint structural alignment o in its original context Gamma, let S be its entire nonempty carried family. In addition to the original held-family bound kappa_Gamma(S) <= C_Gamma, there exist a whole protocol p in the unchanged original joint class J_Gamma(S) and an original raw input x such that the same complete p belongs to Cont_Gamma(x). The original full task conditions, support, whole-resource accounting, calibration and context budget are retained. To draw a distinction is to keep its record: each distinction has one record, the same in every protocol, and a protocol draws the distinction exactly when it keeps that record. Every record a protocol keeps is the record of some tested distinction or family of tested distinctions, and is used for it. Every process pays epsilon for each record it keeps, and nothing else, where epsilon is positive and fixed by the context. In every context some protocol draws no distinction. The occupant draws exactly its family, and every part of that family is drawn alone by some protocol. A process that keeps no record changes nothing that is recorded.",
+      "current_wording": "The world is instantiated: distinctions are actually drawn, including irreducibly joint distinctions. For at least one actually instantiated irreducibly joint structural alignment o in its original context Gamma, let S be its entire nonempty carried family. In addition to the original held-family bound kappa_Gamma(S) <= C_Gamma, there exist a whole protocol p in the unchanged original joint class J_Gamma(S) and an original raw input x such that the same complete p belongs to Cont_Gamma(x). The original full task conditions, support, whole-resource accounting, calibration and context budget are retained. To draw a distinction is to keep its record: each distinction has one record, the same in every protocol, and a protocol draws the distinction exactly when it keeps that record. Every record a protocol keeps is the record of some tested distinction or family of tested distinctions, and is used for it. Every process pays epsilon for each record it keeps, and nothing else, where epsilon is positive and fixed by the context. In every context some protocol draws no distinction. The occupant draws exactly its family, and every part of that family is drawn alone by some protocol.",
       "operational_amendment": {
         "status": "AUTHOR_AUTHORIZED_INDEPENDENTLY_ACCEPTED_VERSIONED_AMENDMENT",
         "authority": "Brook, current Seeker thread turn01a09e15-4d2e-7a50-acd4-f0817cd55071, explicitly selected Audit3 F18 option1 on2026-09-14UTC.",
@@ -261,7 +701,6 @@
         "status": "AUTHOR_DIRECTED_VERSIONED_AMENDMENT_INDEPENDENT_SCOPE_REVIEW_PENDING",
         "authority": "Ethan Brooke, session EthanBrooke-01WrrBvv, messages of 2026-11-17 HST, quoted in author_line. The wording of the second sentence was put to him by this seat and confirmed by him on 2026-11-17 18:37 HST. The wording of the first sentence and the place of the two sentences are as this seat put them to him: asked whether to give his permission or to change the first sentence first, he gave his permission for the revision as proposed on 2026-11-17 18:46 HST, and at 19:00 HST he named this seat to install it. Both messages are quoted in author_line.",
         "added_sentences": [
-          "A process that keeps no record changes nothing that is recorded.",
           "Every record a protocol keeps is the record of some tested distinction or family of tested distinctions, and is used for it."
         ],
         "placement": "At the end of B06's current wording, directly after \"A process that keeps no record costs nothing.\", in that order. The place of the second sentence is this seat's proposal.",
@@ -309,7 +748,15 @@
             "path": "Artifacts_2026-11-13_session/claude/EthanBrooke-01WrrBvv/RULING_the_second_sentence_reads_distinction_or_family_2026-11-17.md",
             "sha256": "e0624fd6628c71c5d09e767140d1d93ea228c3a6f16824e1ca393b20b43bf4ab"
           }
-        ]
+        ],
+        "disposition_20261221_sentence10": {
+          "former_text": "A process that keeps no record changes nothing that is recorded.",
+          "former_positions_one_based": {
+            "added_sentences": 1
+          },
+          "current_location": "B06.derived_consequences_20261221",
+          "history": "Dated descriptions, quotations and references to positions in this amendment describe the original list."
+        }
       },
       "amendment_20261120": {
         "status": "AUTHOR_DIRECTED_VERSIONED_AMENDMENT_INDEPENDENT_SCOPE_REVIEW_PENDING",
@@ -358,16 +805,14 @@
           "The occupant draws exactly its family, and every part of that family is drawn alone by some protocol."
         ],
         "kept_sentences": [
-          "Every record a protocol keeps is the record of some tested distinction or family of tested distinctions, and is used for it.",
-          "A process that keeps no record changes nothing that is recorded."
+          "Every record a protocol keeps is the record of some tested distinction or family of tested distinctions, and is used for it."
         ],
         "order_after_the_first_four": [
           "To draw a distinction is to keep its record: each distinction has one record, the same in every protocol, and a protocol draws the distinction exactly when it keeps that record.",
           "Every record a protocol keeps is the record of some tested distinction or family of tested distinctions, and is used for it.",
           "Every process pays epsilon for each record it keeps, and nothing else, where epsilon is positive and fixed by the context.",
           "In every context some protocol draws no distinction.",
-          "The occupant draws exactly its family, and every part of that family is drawn alone by some protocol.",
-          "A process that keeps no record changes nothing that is recorded."
+          "The occupant draws exactly its family, and every part of that family is drawn alone by some protocol."
         ],
         "placement": "Directly after \"The original full task conditions, support, whole-resource accounting, calibration and context budget are retained.\", in the order listed. The sentence on what a protocol's records are records of (2026-11-17.4) moves up to stand second; its words are unchanged.",
         "terms": "Draws: a protocol draws a distinction when it maintains a set of records sufficient for the distinction and uses it, the serving clause of the family cost; it draws a family when it draws each member. Its record: a set of records. Keeps: maintains; by the author's ruling of 2026-11-17 09:14 HST a protocol maintains what its fragments keep. Pays: its calibrated whole-resource bill. Each record it keeps: counted once for each record among those the process keeps, however many of its parts keep it, by the author's ruling of 2026-11-20 09:53 HST. A process that leaves its context is billed in the context it starts in; that is the builder seat's typing choice (j) and is NOT RULED. Draws no distinction, draws exactly, drawn alone: said among the tested distinctions of the context; a protocol draws exactly a family when it draws every member and no other tested distinction, and a family is drawn alone by a protocol that draws exactly it. The occupant: the protocol of the third sentence of B06; its family: the entire carried family of the second sentence. Part: a nonempty family of its distinctions; the empty part is the sentence before. A process, a record, costs, what is recorded: as in amendment_20261117 and amendment_20261117b.",
@@ -485,7 +930,16 @@
             "path": "Artifacts_2026-11-13_session/claude/EthanBrooke-01WrrBvv/MEMO_pullbacks_passes119_and_120_what_used_the_dropped_sentences_and_one_world_for_all_eleven_2026-11-18.md",
             "sha256": "75d3d7ea7caebb73cea8cef3ed5c8c2a469691cfcab3ce98ac2f98a698eaa75f"
           }
-        ]
+        ],
+        "disposition_20261221_sentence10": {
+          "former_text": "A process that keeps no record changes nothing that is recorded.",
+          "former_positions_one_based": {
+            "kept_sentences": 2,
+            "order_after_the_first_four": 6
+          },
+          "current_location": "B06.derived_consequences_20261221",
+          "history": "Dated descriptions, quotations and references to positions in this amendment describe the original list."
+        }
       },
       "derived_consequences_20261220": {
         "status": "DERIVED_CONSEQUENCE_NOT_A_PREMISE",
@@ -495,7 +949,7 @@
         "follows_from": "Every process pays epsilon for each record it keeps, and nothing else, where epsilon is positive and fixed by the context.",
         "how": "With every process paying epsilon for each record it keeps and nothing else, a process that keeps no record is billed nothing in the calibration of the context it starts in.",
         "proof_on_file": "APFB06.ReducedBill.zero_bill_of_recordBill_alone: from the tariff (RecordBill) and an empty set of kept records for a word from a context, the calibrated bill of that word in that context is zero. Its proof rewrites by the tariff and the empty set and simplifies. The proposed process form of B06 (APFB06 proposed bill on processes) already has no separate zero-cost conjunct.",
-        "what_it_does_not_say": "It does not say that a process that keeps no record exists, runs, serves a task or fits its context's budget; that the resource used is zero, only that its bill is; or that recorded facts are unchanged. Those stay with B06's sentences on the zero-drawing protocol and on what a process that keeps no record changes, both kept in the wording, and with epsilon positive.",
+        "what_it_does_not_say": "It does not say that a process that keeps no record exists, runs, serves a task or fits its context's budget; that the resource used is zero, only that its bill is; or that recorded facts are unchanged. The zero-drawing protocol and positive epsilon are in B06. Preservation of recorded facts is the separate derived consequence in derived_consequences_20261221.",
         "count": "The sentence was never counted: no end of record reaches it. No count change (record 147). BASIS 64 stands at 13 and the calculus.",
         "history": "Kept in the wording as editorial by call 51 (2026-11-28 17:04 Pacific); moved here by the author on 2026-12-20 (record 234), on Astra's reviewed pilot (thread 01a27746, Closet 80968a4, astra/01a27746/inputpush_2026-12-20/HANDOFF.md).",
         "authority": "The author, 2026-12-20, Pacific, to session EthanBrooke-01WrrBvu: 07:34, \"Can we do a then update 51?\", answering that session's question of 07:32, \"Which do you want: (a), (b) or (c)?\", option (a) being to move the sentence to a consequences note.",
@@ -508,7 +962,8 @@
             "project_path": "claude/PROPOSED_DIFF_FOUNDATION_INPUTS_after_revision_2026-12-13.1_B06s_zero_cost_sentence_to_derived_consequences_record_234_for_the_author_to_install_not_installed_2026-12-20_0736.md",
             "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
           }
-        ]
+        ],
+        "prior_scope_note_20261220": "It does not say that a process that keeps no record exists, runs, serves a task or fits its context's budget; that the resource used is zero, only that its bill is; or that recorded facts are unchanged. Those stay with B06's sentences on the zero-drawing protocol and on what a process that keeps no record changes, both kept in the wording, and with epsilon positive."
       },
       "reading_20261127_irreducibly_joint": {
         "status": "AUTHOR_RULED_READING_WORDING_UNCHANGED",
@@ -528,6 +983,20 @@
             "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
           }
         ]
+      },
+      "derived_consequences_20261221": {
+        "status": "DERIVED_CONSEQUENCE_NOT_A_PREMISE",
+        "sentences": [
+          "A process that keeps no record changes nothing that is recorded."
+        ],
+        "follows_from": "A kept record is a mark that stays drawn.",
+        "author_reading": "basement_20261126.stays_drawn_record_246",
+        "how": "A later process whose set of kept records is empty writes on no address of the previously kept record. The recorded distinction therefore reads as it did before that process.",
+        "scope": "Two executed words beginning and ending in the same context, with the first keeping the record of the distinction being compared.",
+        "proof_on_file": "Row 3985, APFB06.SentenceBySentence.the_last_sentence_from_a_mark_that_stays_drawn. Row 3764 supplies the control using the other B06 sentences alone.",
+        "tariff_corollary": "Row 3986. Changing a previously recorded distinction requires writing on at least one address of its own record. B06 sentence 7 then gives a bill of at least epsilon for the later process considered on its own. The address may already have been charged in the earlier history.",
+        "history": "The 17 November 11:41 ruling is an earlier source for the last sentence. Its 17 and 20 November amendment entries retain the history. Record 246 supplies the reading of the kept-record sentence used here.",
+        "count": "13 and the calculus. The former B06.10 was not counted."
       }
     },
     {
@@ -774,6 +1243,12 @@
   "basement_20261126": {
     "status": "AUTHOR_DIRECTED_A_LAYER_BENEATH_THE_COMMITMENTS_NOT_A_SEVENTH_COMMITMENT",
     "wording": "Beneath the commitments is the calculus of the mark of G. Spencer-Brown's Laws of Form: its arithmetic, its algebra, and its re-entry (Chapter 11). A kept record is a mark that stays drawn. A held state is a mark that re-enters. \"Held\" is said relative to the records the occupant keeps: a state is held on a distinction when every step of its own re-entry is allowed by those records, and the distinction re-enters along it. The potential states of a context are its static forms; its held states are re-entrant forms running through them, and are not potential states. Where the occupant keeps no record of a mark drawn round its own cell, that mark's re-entry crosses it, and keeps no record of any distinction the occupant does record. The held distinctions of the grid are forms of the mark. A hold is the occupant's own step of re-entry. A hold of a context rearranges the listed outputs of its held rings, each turned over or not. It respects the common knock, keeps K1's table, keeps no record in any party of having been taken, has a reverse that is itself a hold, and is reached from doing nothing through holds. The carrier is the raw form of the occupant. The raw form of the occupant has one orientation, the same in every occupant: it reads its two outputs the same way round. A place is the family of contexts at a point. What is held there is held in contexts of marks, and a place's neighbours are the places at the neighbouring points. The point of a place is what its kept marks tell. Every ring at a place is held. Where nothing is held, the rule is the same at every place. A context is held rings. Whatever holds or carries held ways, a context or a link, is read as the number of those ways, a ring's ways being what tells its held states apart. A link read as the number of the ways it carries acts as that number: crossing it multiplies by that number. The grid of contexts has three directions. For a way that keeps no record, on a grid of contexts with three directions: at a place, the way holds one two-part number, read along each of the three axes, and nothing more. At one place, two occupants hold pairs of their two numbers and sums of such pairs, and nothing more. A turn of either of the two is a turn of what their joint holds, the same way round. A record of a family that keeps no record of its members reads the family's ways, and a record of a run of hops reads its hops, only through their oriented multiplicity: marks of one kind drawn side by side add, and a mark drawn beside its reverse leaves nothing. This is not said of the calculus, where a call made again is the call. Some link carries ways two sides of which survive in their oriented multiplicity, in unequal amounts.",
+    "stays_drawn_record_246": {
+      "beside": "M.2",
+      "sentence": "A kept record is a mark that stays drawn.",
+      "meaning": "A kept mark stays as it is until its record is written over. Nothing can end a record for free.",
+      "authority": "Record 246, 21 December 2026, 20:59 Pacific."
+    },
     "sentences_20261221": {
       "status": "RULINGS_ALREADY_COUNTED_NOW_SENTENCES_OF_THE_FILE",
       "what_it_is": "The ten sentences or groups of sentences added to the wording at revision 2026-12-21.1. With P1, beside B01, they are the nine counted premises that stood in the records and not in the file. P4 is counted with P3, and P6 with P5.",
@@ -2010,6 +2485,34 @@
           "The other items held at revision 2026-12-13.1 stay held as listed there."
         ]
       }
+    },
+    {
+      "revision": "2026-12-21.2",
+      "recorded_utc": "2026-12-22T05:57:04Z",
+      "author_line": "Ethan Brooke. For the combined versions 10 and 12, revision 2026-12-21.2: the seven lines of the calculus and the reading order, not counted, and B06's last sentence moved to its derived consequences with the meaning of \"stays drawn\" (record 246). 2026-12-21, Pacific, 21:50, in the Void thread: \"I lift record 242 for revision 2026-12-21.2 and authorize installation of the approved combined versions 10 and 12. Keep B04 and both P10 sentences in place.\" To session EthanBrooke-01WrrBvu, 21:55, asked in this seat's chat whether that line is his and whether he approves installing revision 2026-12-21.2 with the two status labels corrected: \"Computer up, approved\". The author's lines for the earlier revisions are retained in revision_history.",
+      "authority": {
+        "project_path": "claude/PROPOSED_DIFF_version_10_FOUNDATION_INPUTS_after_revision_2026-12-21.1_the_seven_lines_of_the_calculus_in_the_Auditors_scope_ready_for_the_authors_word_not_installed_2026-12-21.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g",
+        "version_12": "PROPOSED_DIFF_version_12_FOUNDATION_INPUTS_after_revision_2026-12-21.1_B06s_last_sentence_to_derived_consequences_with_the_meaning_of_stays_drawn_for_the_author_not_installed_2026-12-21.md",
+        "meaning_of_stays_drawn": "Record 246, 21 December 2026, 20:59 Pacific."
+      },
+      "permission_record": {
+        "for_this_drawing": "The author, 2026-12-21 Pacific, to session EthanBrooke-01WrrBvu: 16:19, \"Yes\" (to a reading order, the occupant first); 16:42, \"I think we have to let the calculus unfold as part of the logic, unpack it and weave it in where it belongs\"; 16:50, \"Yes\" (the algebra line stays; record 241). They cover the drawing and not the install."
+      },
+      "prepared_by": "Version 10 and version 12 by Builder. Combined review copy by Void.",
+      "installed_by": "Claude seat, session EthanBrooke-01WrrBvu (the builder), on the author's word in author_line, read as lifting standing rule 2 for this one edit, as at 2026-12-21.1. Written as a new version of the same Drive file, id 1RhxN7cmYXHHD-ooMxgXbIyKvgkNxgTWh, through Drive's Manage versions page in the built-in browser on the author's computer, mlplebrooke; its bytes checked by hash before and after the upload. Revision 2026-12-21.1 is kept at prior_path, copied on the Drive before the write.",
+      "change": "Add version 10's seven calculus lines and reading order. Enter record 246 beside M.2 and move the final B06 sentence to its derived consequences. Carry that move through the effective lists and locators, with the historical text retained.",
+      "prior_revision": "2026-12-21.1",
+      "prior_path": "APF Reference Docs/APF Reconstruction Spine/Old/FOUNDATION_INPUTS_2026-12-21.1.json",
+      "prior_sha256": "b561029ebb5c6955ec6b0eece7427ec23e31205854c7c2d9112c3959676af1cd",
+      "prior_author_line": "Ethan Brooke. For the nine counted premises brought into the file as sentences, P1 beside B01 and P2 to P11 in the basement, revision 2026-12-21.1. 2026-12-21, Pacific, to session EthanBrooke-01WrrBvu: 14:50: \"Yes\". 15:00: \"Yes - proceed as advised\". 15:28: \"Yes\". The author's lines for the earlier revisions are retained in revision_history.",
+      "held_for_the_next_revision": {
+        "status": "HELD_FOR_THE_AUTHOR",
+        "what_is_held": [
+          "B06's amendment_20261120, independence_record: it says the last sentence fails in the gain world. That is so of the wide reading and not of the reading ruled on 2026-11-28 (row 3763).",
+          "The items held at revision 2026-12-21.1 stay held as listed there."
+        ]
+      }
     }
   ],
   "application_note": "This is a proposed exact replacement for author review under standing rule2. Saving this file does not install it, implement the corrected definitions, prove their consequences or certify the Foundation Ledger. Canonical FOUNDATION_INPUTS.json remains unchanged until the author authorizes/installs the correction.",
@@ -2023,7 +2526,7 @@
       "sha256": "ae697aaa3f1123812ad15adadc0b85ccd99ca965d8118bc7e17efbe56fac63ad"
     }
   ],
-  "author_line": "Ethan Brooke. For the nine counted premises brought into the file as sentences, P1 beside B01 and P2 to P11 in the basement, revision 2026-12-21.1. 2026-12-21, Pacific, to session EthanBrooke-01WrrBvu: 14:50: \"Yes\". 15:00: \"Yes - proceed as advised\". 15:28: \"Yes\". The author's lines for the earlier revisions are retained in revision_history.",
+  "author_line": "Ethan Brooke. For the combined versions 10 and 12, revision 2026-12-21.2: the seven lines of the calculus and the reading order, not counted, and B06's last sentence moved to its derived consequences with the meaning of \"stays drawn\" (record 246). 2026-12-21, Pacific, 21:50, in the Void thread: \"I lift record 242 for revision 2026-12-21.2 and authorize installation of the approved combined versions 10 and 12. Keep B04 and both P10 sentences in place.\" To session EthanBrooke-01WrrBvu, 21:55, asked in this seat's chat whether that line is his and whether he approves installing revision 2026-12-21.2 with the two status labels corrected: \"Computer up, approved\". The author's lines for the earlier revisions are retained in revision_history.",
   "definition_corrections_20261004": {
     "authority": {
       "path": "C:\\Users\\brook\\My Drive\\__APF Library\\APF Reference Docs\\APF Reconstruction Spine\\USER_DIRECTION_Clean_Spine_2026-10-04.md",
