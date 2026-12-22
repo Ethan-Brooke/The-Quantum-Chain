@@ -4,9 +4,9 @@ The inputs file this tree is read against.
 
 | | |
 |---|---|
-| Revision | 2026-12-21.2 |
-| sha256 | `5b16227164a70fe3964e1ae45bff6b51c66a37e7a5b2c2941e1e7171f45c27fc` |
-| Bytes | 280,686 |
+| Revision | 2026-12-21.3 |
+| sha256 | `2a130f8d5b05eca6c018f6fc0b162a8387da690febf7ae807aec0bf17222be87` |
+| Bytes | 285,429 |
 
 - **The canonical copy** is on the author's shared Google Drive: `APF Reference Docs/APF Reconstruction Spine/FOUNDATION_INPUTS.json`. The file here is a byte-for-byte copy; `SHA256SUMS` checks it.
 - **Only the author edits it.** A revision enters only with his line in the file (record 175). Each earlier revision, with its author's line, is listed in the file's own `revision_history`.

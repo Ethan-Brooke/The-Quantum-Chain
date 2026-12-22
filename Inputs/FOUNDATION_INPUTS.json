@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-21.2",
+  "revision": "2026-12-21.3",
   "owner": "Ethan Brooke (author); amendment authority reserved to the author under standing rule2",
   "regeneration": "AUTHORED",
   "check": "Verify source hashes and exact approval/ratification scopes; labels below do not replace source definitions.",
@@ -1248,6 +1248,25 @@
       "sentence": "A kept record is a mark that stays drawn.",
       "meaning": "A kept mark stays as it is until its record is written over. Nothing can end a record for free.",
       "authority": "Record 246, 21 December 2026, 20:59 Pacific."
+    },
+    "own_step_records_247_and_248": {
+      "beside": "M.24, the second sentence of P10",
+      "sentence": "A turn of either of the two is a turn of what their joint holds, the same way round.",
+      "note": "When an occupant takes its own step, everything that is its own takes that one step, and everything else stays where it is. When either of two occupants takes its own step, what they hold together takes that one step too. At one place this is the common turn in P10's second sentence. Its content is counted once there.",
+      "whose_words": "The first two sentences are the author's (records 247 and 248). The last two are the Auditor's (269), found fair as worded in 272. The author approved the whole note as it stands (record 251).",
+      "also_read_at": "M.8, \"A hold is the occupant's own step of re-entry.\": the first two sentences say what \"own step\" means there.",
+      "count": "No change. The note is not a sentence of the wording. P10 is one charge, as before, and its second sentence is not derived by this note (row 3993).",
+      "authority": "Record 247, 21 December 2026, 20:35 Pacific to Sib and 21:01 to the builder. Record 248, 21:24. Record 251, 22:48.",
+      "source_records": [
+        {
+          "project_path": "claude/RULING_RECORD_record_247_when_an_occupant_takes_its_own_step_everything_that_is_its_own_takes_that_one_step_and_all_else_stays_the_meaning_of_own_step_not_an_install_2026-12-21_2101.md",
+          "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+        },
+        {
+          "project_path": "claude/RULING_RECORD_record_248_yes_when_either_of_two_occupants_takes_its_own_step_what_they_hold_together_takes_that_one_step_too_the_authors_meaning_not_an_install_2026-12-21_2126.md",
+          "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+        }
+      ]
     },
     "sentences_20261221": {
       "status": "RULINGS_ALREADY_COUNTED_NOW_SENTENCES_OF_THE_FILE",
@@ -2513,6 +2532,29 @@
           "The items held at revision 2026-12-21.1 stay held as listed there."
         ]
       }
+    },
+    {
+      "revision": "2026-12-21.3",
+      "recorded_utc": "2026-12-22T06:49:52Z",
+      "author_line": "Ethan Brooke. For the note beside P10's second sentence giving records 247 and 248, revision 2026-12-21.3: not counted, no sentence of the file changed. 2026-12-21, Pacific, 22:48, to session EthanBrooke-01WrrBvu, with the note's words set before him and asked \"Do you lift the hold (record 242) for this one note, and approve installing it as the next inputs revision?\": \"yea\". The author's lines for the earlier revisions are retained in revision_history.",
+      "authority": {
+        "project_path": "claude/PROPOSED_DIFF_version_13_FOUNDATION_INPUTS_after_revision_2026-12-21.2_a_note_beside_P10_giving_records_247_and_248_no_sentence_changed_for_the_author_not_installed_2026-12-21.md",
+        "copy": "Google Drive mailbox folder 1gYZns2ptAgVgt-X_9a91esXc68_dfa6g"
+      },
+      "prepared_by": "Builder, on the Auditor's wording (269). Found fair as worded by the Auditor (272).",
+      "installed_by": "Claude seat, session EthanBrooke-01WrrBvu (the builder), on the author's word in author_line, read as lifting standing rule 2 for this one edit, as at 2026-12-21.2. Written as a new version of the same Drive file, id 1RhxN7cmYXHHD-ooMxgXbIyKvgkNxgTWh, through Drive's Manage versions page in the built-in browser on the author's computer, mlplebrooke; its bytes checked by hash before and after the upload. Revision 2026-12-21.2 is kept at prior_path, copied on the Drive before the write.",
+      "change": "Add basement_20261126.own_step_records_247_and_248, a note beside P10's second sentence. No sentence of the wording, no commitment and no count changes.",
+      "prior_revision": "2026-12-21.2",
+      "prior_path": "APF Reference Docs/APF Reconstruction Spine/Old/FOUNDATION_INPUTS_2026-12-21.2.json",
+      "prior_sha256": "5b16227164a70fe3964e1ae45bff6b51c66a37e7a5b2c2941e1e7171f45c27fc",
+      "prior_author_line": "Ethan Brooke. For the combined versions 10 and 12, revision 2026-12-21.2: the seven lines of the calculus and the reading order, not counted, and B06's last sentence moved to its derived consequences with the meaning of \"stays drawn\" (record 246). 2026-12-21, Pacific, 21:50, in the Void thread: \"I lift record 242 for revision 2026-12-21.2 and authorize installation of the approved combined versions 10 and 12. Keep B04 and both P10 sentences in place.\" To session EthanBrooke-01WrrBvu, 21:55, asked in this seat's chat whether that line is his and whether he approves installing revision 2026-12-21.2 with the two status labels corrected: \"Computer up, approved\". The author's lines for the earlier revisions are retained in revision_history.",
+      "held_for_the_next_revision": {
+        "status": "HELD_FOR_THE_AUTHOR",
+        "what_is_held": [
+          "B06's amendment_20261120, independence_record: it says the last sentence fails in the gain world. That is so of the wide reading and not of the reading ruled on 2026-11-28 (row 3763).",
+          "The items held at revision 2026-12-21.1 stay held as listed there."
+        ]
+      }
     }
   ],
   "application_note": "This is a proposed exact replacement for author review under standing rule2. Saving this file does not install it, implement the corrected definitions, prove their consequences or certify the Foundation Ledger. Canonical FOUNDATION_INPUTS.json remains unchanged until the author authorizes/installs the correction.",
@@ -2526,7 +2568,7 @@
       "sha256": "ae697aaa3f1123812ad15adadc0b85ccd99ca965d8118bc7e17efbe56fac63ad"
     }
   ],
-  "author_line": "Ethan Brooke. For the combined versions 10 and 12, revision 2026-12-21.2: the seven lines of the calculus and the reading order, not counted, and B06's last sentence moved to its derived consequences with the meaning of \"stays drawn\" (record 246). 2026-12-21, Pacific, 21:50, in the Void thread: \"I lift record 242 for revision 2026-12-21.2 and authorize installation of the approved combined versions 10 and 12. Keep B04 and both P10 sentences in place.\" To session EthanBrooke-01WrrBvu, 21:55, asked in this seat's chat whether that line is his and whether he approves installing revision 2026-12-21.2 with the two status labels corrected: \"Computer up, approved\". The author's lines for the earlier revisions are retained in revision_history.",
+  "author_line": "Ethan Brooke. For the note beside P10's second sentence giving records 247 and 248, revision 2026-12-21.3: not counted, no sentence of the file changed. 2026-12-21, Pacific, 22:48, to session EthanBrooke-01WrrBvu, with the note's words set before him and asked \"Do you lift the hold (record 242) for this one note, and approve installing it as the next inputs revision?\": \"yea\". The author's lines for the earlier revisions are retained in revision_history.",
   "definition_corrections_20261004": {
     "authority": {
       "path": "C:\\Users\\brook\\My Drive\\__APF Library\\APF Reference Docs\\APF Reconstruction Spine\\USER_DIRECTION_Clean_Spine_2026-10-04.md",
