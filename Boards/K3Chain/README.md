@@ -2,7 +2,7 @@
 
 K3 asks for a **quarter turn**: an element $J$ of the readout algebra that commutes with everything and squares to $-1$. That is exactly what makes a real algebra of observables complex. The K3 chain builds such a $J$ from below. It starts from Spencer-Brown's *Laws of Form*, where a held state is a mark that re-enters itself. Through a circuit whose two outputs step by a quarter turn, it reaches the common knock, which no count can see and which squares to $-1$. Then a purely algebraic step, the descent, turns that element into the algebra's complex structure.
 
-> **Status.** The descent and the modulator are proved in Lean outright: the descent for any rings, the modulator on Spencer-Brown's circuit. The chain from the sentence to the complex unit is proved on seven named hypotheses, met in the supplied world on the author's rulings (records 86 to 89, 98 to 118). K3 is reached **for one site's algebra**. **At BASIS 64 (16 December 2026, release V1.5) four of the chain's ends of record bear on this board:** row 814, whose four ends, on families with no member repeated, are one drawing, the members' sum, K3's end at a place and the field; the grid, as the places reached by runs that can be made, with record 108 read in the edge form (row 1572, records 219 and 220); the circle, with each link acting as its number (row 933); and, under record 193, that ring knocks and heading turns give every complex map on a context's rings (row 752). They stand on the inputs listed on [the Calls page](../Calls). The boxes and cards below are the chain as it stood on 8 December, and every theorem in them stays in the tree. The algebra of several sites, and an arbitrary fragment, are not covered. Nothing here is derived from the six inputs.
+> **Status.** The descent and the modulator are proved in Lean outright: the descent for any rings, the modulator on Spencer-Brown's circuit. The chain from the sentence to the complex unit is proved on seven named hypotheses, met in the supplied world on the author's rulings (records 86 to 89, 98 to 118). K3 is reached **for one site's algebra**. **At BASIS 64 (16 December 2026, release V1.5) four of the chain's ends of record bear on this board:** row 814, whose four ends, on families with no member repeated, are one drawing, the members' sum, K3's end at a place and the field; the grid, as the places reached by runs that can be made, with record 108 read in the edge form (row 1572, records 219 and 220); the circle, with each link acting as its number (row 933); and, under record 193, that ring knocks and heading turns give every complex map on a context's rings (row 752). They stand on the inputs listed on [the Calls page](../Calls). The boxes and cards below are the chain as it stood on 8 December, and every theorem in them stays in the tree. **At BASIS 71 (22 December 2026, release V1.7) K3 has one more end, on one fragment of held rings of the rebuilt occupant** (row 4208): clauses 13 to 24 together, for any number of rings from two. The circle there is the group of settled families of loops, and one run only comes near a given turn. The author ruled K3 discharged there and only there (record 256); the scope is on [the Calls page](../Calls). The algebra of several sites, and an arbitrary fragment, are not covered. Nothing here is derived from the six inputs.
 
 ## The chain on this page
 
@@ -35,6 +35,8 @@ flowchart TD
     CHAIN --> ENDS
     K3P -.-> OPEN
     ENDS -.-> E64
+    E71["<b>K3 on one fragment of held rings, BASIS 71</b><br/>clauses 13 to 24 together; the settled families<br/>of loops of one ring are the circle (row 4208)"]
+    E64 -.-> E71
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
     classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
@@ -42,7 +44,7 @@ flowchart TD
     classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
     class MOD,RING,WAVE,ARMS,CENT,DESC proved;
-    class CHAIN,K3P,ENDS,E64 onrulings;
+    class CHAIN,K3P,ENDS,E64,E71 onrulings;
     class BASE,RUL,REC rulings;
     class OPEN open;
     subgraph KEY["Key"]
@@ -352,4 +354,4 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 
 ## What this board does not claim
 
-Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings. Nothing is claimed of them for an arbitrary fragment.

@@ -13,9 +13,10 @@ Author: Ethan Brooke ([ORCID 0009-0001-2261-4682](https://orcid.org/0009-0001-22
 ## Status, read before anything else
 
 - **Every theorem is proved as stated, with no sorry,** on Lean's standard axioms (propext, Classical.choice, Quot.sound) or fewer. Each board's audit (below) shows this for every theorem in its chain.
-- **The chain is proved in a supplied world,** on the author's rulings, readings and inputs. At the builder's BASIS version 64 (16 December 2026), 13 inputs and the calculus stand behind the chain's ends of record: four sentences of FOUNDATION_INPUTS and 9 of the author's calls, readings and records. Five statement readings are disclosed and not counted, and one item is open (the relay's law and the tick law, supplied). Three of the ends are also proved on the original occupant.
-- **Nothing here is derived from the six inputs** (FOUNDATION_INPUTS, revision 2026-12-20.1).
-- **What this repository does not claim:** that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. Nor that K1 to K5, or any of their clauses, is discharged.
+- **The chain is proved in a supplied world,** on the author's rulings, readings and inputs. At the builder's BASIS version 71 (22 December 2026), 13 inputs and the calculus stand behind the chain's ends of record: four sentences of FOUNDATION_INPUTS' commitments and basement, and 9 of the author's calls, readings and records, which the inputs file also states as the premises P1 to P11. Eighteen statement readings are disclosed and not counted, and one item is open (the relay's law and the tick law at the older K4 and K5 ends, supplied). Three of the ends are also proved on the original occupant.
+- **K1 to K5 are discharged on one fragment, and only there.** On one fragment of held rings of the rebuilt occupant, each of Paper 5's K1 to K5 is proved, and the author ruled each discharged in the scope the Auditor gave (records 253, 255, 256, 257 and 258). The six items of Paper 5's closing theorem are proved together on the same fragment, on four readings (record 259). Its item (iv) is about shares of whole bills. That an answer comes with a chance, or that its chance is its share, is not proved. The scopes are on [the Calls page](Boards/Calls).
+- **Nothing here is derived from the six inputs** (FOUNDATION_INPUTS, revision 2026-12-21.3).
+- **What this repository does not claim:** that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. Nor that K1 to K5 are discharged for an arbitrary fragment, or anywhere outside those five scopes.
 
 Each file's header carries its own `status`, `source` and `statement`. They say what was proved, on what, and what was not.
 
@@ -38,7 +39,7 @@ Paper 5 sets out what a quantum theory has to supply, in five stages and a targe
 
 ```mermaid
 flowchart TD
-    IN["<b>The six inputs</b><br/>FOUNDATION_INPUTS 2026-12-20.1<br/>with the Laws of Form basement"]
+    IN["<b>The six inputs</b><br/>FOUNDATION_INPUTS 2026-12-21.3<br/>with the Laws of Form basement"]
     K1["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K1 · the score</a></b><br/>a bilinear form on pairs of outcomes<br/><i>clauses 1–3</i>"]
     K2["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K2 · the readout algebra</a></b><br/>words modulo a congruence:<br/>the algebra of observables<br/><i>clauses 4–12</i>"]
     K3["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>K3 · the quarter turn</a></b><br/>a central J with J² = −1:<br/>the algebra is complex<br/><i>clauses 13–24</i>"]
@@ -51,7 +52,8 @@ flowchart TD
     K3C["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>The K3 chain</a></b><br/>from the re-entering mark<br/>to the complex unit"]
     ASM["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The assembly theorem</a></b><br/>in the tube-form world, from the mark<br/>to the far end as ruled, at every<br/>situation, no open condition"]
     FEW["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The far end, in the tube-form world</a></b><br/>effects, states and the trace rule<br/>p = tr(ρE): met"]
-    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>13 inputs and the calculus</a></b><br/>behind the chain's ends of record<br/>(BASIS 64)"]
+    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>13 inputs and the calculus</a></b><br/>behind the chain's ends of record<br/>(BASIS 71)"]
+    HR["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>One fragment of held rings</a></b><br/>K1 to K5 each discharged there by ruling;<br/>Paper 5's six closing items together, with a<br/>share of whole bills in place of a chance"]
 
     GAP["<b>The derivation from the six inputs</b><br/>not done: nothing in the chain<br/>is derived from the inputs yet"]
     IN -.- GAP -.- K1
@@ -62,6 +64,8 @@ flowchart TD
     WR -. "picks this world" .-> W
     CALLS --> WR
     CALLS --> K3C
+    CALLS --> HR
+    HR -. "on this one fragment only" .-> K5
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
     classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
@@ -70,7 +74,7 @@ flowchart TD
     classDef target fill:#ffffff,stroke:#666,stroke-width:2px,stroke-dasharray:5 4,color:#222;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
     class K1,K2,K3,W,ASM,FEW proved;
-    class K3C,WR onrulings;
+    class K3C,WR,HR onrulings;
     class CALLS rulings;
     class K4,K5,GAP,FEG open;
     class IN inputs;
@@ -97,13 +101,13 @@ flowchart TD
 
 The same colours mean the same thing on every page.
 
-**Read it this way.** On the left is Paper 5's chain for an arbitrary fragment of the world. K1, K2 and K3 are proved, K3 for one site's algebra. K4, K5 and the route to the far end are not typed for an arbitrary fragment. On the author's rulings, the Calls board carries ends of record for K4 and K5 on two whole Gaussian numbers per heading, and for the far end on the occupant's fragment on n rings (BASIS 64); the route from K4 and K5 to the far end is not typed. On the right is the tube-form world. There every stage is met, and the assembly theorem reaches the far end with no open condition; those are complete proofs about that one model. That this model is the world of record (W-04) stands on the author's records 134 to 138. Each part of the chain has a page, in the same format: a diagram, then theorem cards with every symbol defined. The pages are [K1 and K2](Boards/K1K2), [the K3 chain](Boards/K3Chain), [K4](Boards/K4), [the map to the far end](Boards/Map) and [the calls](Boards/Calls).
+**Read it this way.** On the left is Paper 5's chain for an arbitrary fragment of the world. K1, K2 and K3 are proved, K3 for one site's algebra. K4, K5 and the route to the far end are not typed for an arbitrary fragment. On the author's rulings, the Calls board carries ends of record for K4 and K5 on two whole Gaussian numbers per heading, and for the far end on the occupant's fragment on n rings; the route from those two to the far end is not typed. From BASIS 65 to 71 it has also gained K1 to K5, each on one fragment of held rings, and Paper 5's six closing items together on that fragment, with a share of whole bills in place of an outcome probability. On the right is the tube-form world. There every stage is met, and the assembly theorem reaches the far end with no open condition; those are complete proofs about that one model. That this model is the world of record (W-04) stands on the author's records 134 to 138. Each part of the chain has a page, in the same format: a diagram, then theorem cards with every symbol defined. The pages are [K1 and K2](Boards/K1K2), [the K3 chain](Boards/K3Chain), [K4](Boards/K4), [the map to the far end](Boards/Map) and [the calls](Boards/Calls).
 
 ## Layout
 
 | Folder | What | Lean files |
 |---|---|---|
-| `Chain/Definitions`, `Chain/Theorems` | The tree: every definition and theorem file of the chain, once | 4,658 |
+| `Chain/Definitions`, `Chain/Theorems` | The tree: every definition and theorem file of the chain, once | 5,402 |
 | `Boards/` | One folder for each of the five whiteboards the work is mapped on. Each has an entry file, its file list with sha256, an axiom audit and a README | 5 boards |
 | `Checks/` | Check files and libraries: the Seeker's ports and check libraries, the *Laws of Form* series, and frame, knock, tube and way-round checks. They are checks of the chain, not part of it | 597 |
 
@@ -115,7 +119,7 @@ The same colours mean the same thing on every page.
 | [`Boards/K1K2`](Boards/K1K2) | K1 and K2: the score and the readout algebra | 107 | 485 |
 | [`Boards/K3Chain`](Boards/K3Chain) | The K3 chain: from the sentence to the complex unit | 67 | 707 |
 | [`Boards/K4`](Boards/K4) | K4: two systems together (clauses 25 to 28) | 24 | 377 |
-| [`Boards/Calls`](Boards/Calls) | The calls: the inputs behind the chain's ends of record (BASIS 64) | 34 | 485 |
+| [`Boards/Calls`](Boards/Calls) | The calls: the inputs behind the chain's ends of record (BASIS 71) | 40 | 619 |
 
 Lean builds one copy of each module, so the boards share the one tree in `Chain/`. A board's "tree" is its entry file and everything that file imports. `FILES.txt` in each board lists that tree.
 

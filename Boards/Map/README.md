@@ -2,7 +2,7 @@
 
 The far end is what a quantum theory finally delivers. Its **effects** are positive operators below the identity. Its **states** are density matrices. Its **trace rule** reads the weight of an effect on a state as $\operatorname{tr}(\rho E)$. Paper 5 calls a fragment of the world **sound** when it can be written this way. This page shows how the chain reaches that target. In the tube-form world it does so completely, at every situation. For an arbitrary fragment it is reached only through a final step that changes the form, not the content.
 
-> **Status.** In the tube-form world the assembly theorem is proved with no hypothesis: the far end as ruled holds at every situation. That this world is the world of record rests on records 134 to 138. For any fragment, two conditional theorems are proved: the trace-duality step, and the observation that the sound form needs no complex theory. **At BASIS 64 (16 December 2026, release V1.5) K5 and the far end have ends of record:** the K5 end on two whole Gaussian numbers per heading (row 2277, record 221); the far end on the occupant's fragment on n rings, by clause 11 and trace duality (row 2287, record 224); and its item (vi), the occupant's runs as the fragment's processes, each acting by one Kraus operator (row 2291, record 225). Its states are rank-one, so state saturation holds only at one ring. They stand on the inputs listed on [the Calls page](../Calls). The route from the K4 and K5 ends to the far end is not typed. The route from K1 through K5 to the far end, for an arbitrary fragment, is not typed. Nothing here is derived from the six inputs, and nothing here says a weight is a probability.
+> **Status.** In the tube-form world the assembly theorem is proved with no hypothesis: the far end as ruled holds at every situation. That this world is the world of record rests on records 134 to 138. For any fragment, two conditional theorems are proved: the trace-duality step, and the observation that the sound form needs no complex theory. **At BASIS 64 (16 December 2026, release V1.5) K5 and the far end have ends of record:** the K5 end on two whole Gaussian numbers per heading (row 2277, record 221); the far end on the occupant's fragment on n rings, by clause 11 and trace duality (row 2287, record 224); and its item (vi), the occupant's runs as the fragment's processes, each acting by one Kraus operator (row 2291, record 225). Its states are rank-one, so state saturation holds only at one ring. They stand on the inputs listed on [the Calls page](../Calls). **At BASIS 71 (22 December 2026, release V1.7) two more ends stand on one fragment of held rings of the rebuilt occupant:** K5's clauses 29 to 32 for each member beside the other member of its context (row 4321), which the author ruled discharged there and only there (record 258); and the six items of Paper 5's closing theorem together on that fragment (row 4344, record 259), with a share of whole bills in item (iv) in place of an outcome probability. States, measurements and channels are approached there as near as asked. The scopes are on [the Calls page](../Calls). The route from the older K4 and K5 ends to the far end on n rings is not typed. The route from K1 through K5 to the far end, for an arbitrary fragment, is not typed. Nothing here is derived from the six inputs, and nothing here says a weight is a probability.
 
 ## The chain on this page
 
@@ -34,6 +34,11 @@ flowchart TD
     E5 -.-> GAP
     GAP -.-> EF
     TD --> EF
+    E71["<b>K5 on one fragment of held rings, BASIS 71</b><br/>each member beside the other member<br/>of its context (row 4321)"]
+    CT["<b>The closing theorem on that fragment, BASIS 71</b><br/>Paper 5's six items together; item (iv) as a share<br/>of whole bills, not a chance (row 4344)"]
+    CH["<b>That an answer comes with a chance,<br/>and that a share is one</b>"]
+    E71 --> CT
+    CT -.-> CH
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
     classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
@@ -41,9 +46,9 @@ flowchart TD
     classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
     class W,BR,KR,R4,ASM,FEW,TD,REAL proved;
-    class WR,E5,EF onrulings;
+    class WR,E5,EF,E71,CT onrulings;
     class RUL rulings;
-    class ROUTE,GAP open;
+    class ROUTE,GAP,CH open;
     subgraph KEY["Key"]
         direction LR
         k1["Proved in Lean"]:::proved
@@ -161,7 +166,7 @@ A companion theorem shows the sound form needs no complex theory: a representati
 
 **Not done (red):** the route from K1 to K5 that would supply these hypotheses for an arbitrary fragment.
 
-**What this page does not claim:** that Born's rule is derived, that the rulings follow from the six inputs, or that K1 to K5 are discharged for an arbitrary fragment.
+**What this page does not claim:** that Born's rule is derived, that the rulings follow from the six inputs, or that K1 to K5 are discharged for an arbitrary fragment. They are discharged only on one fragment of held rings, in the scopes of records 253, 255, 256, 257 and 258.
 
 ## Axiom audit
 
@@ -208,15 +213,25 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 - `Theorems.Thm_APFTarget_the_full_finite_quantum_model_meets_the_sound_target_and_the_saturation_K_and_a_fragment_of_one_state_and_one_effect_meets_the_sound_target_and_not_the_saturation_K`
 - `Theorems.Thm_APFTarget_the_literal_saturation_K_gives_the_gaussian_rational_reading_which_gives_the_closure_reading_and_a_fragment_of_one_state_and_one_effect_fails_the_closure_reading`
 
-## Open, and narrowed since V1.5
+## Open, and narrowed from V1.5 to V1.6
 
-Research rows carried into the tree since V1.5, on the Seeker's original served trial and its K2 representation. No end of record imports them, and none changes the count. The open item on this page they bear on is reading a weight as a probability.
+Research rows carried into the tree with V1.6, on the Seeker's original served trial and its K2 representation. No end of record imports them, and none changes the count. The open item on this page they bear on is reading a weight as a probability.
 
 - **One exclusion and short lists (the Seeker's 313, rows 3571 and 3590 to 3608).** With each effect weighted alike on every measurement of at most three outcomes, one exclusion fixes the prepared state's score.
 - **Two blocked controls fix a yes-or-no question (the Seeker's 315, rows 3633 to 3638 and 3642 to 3652).** After a repeatable stage the two successor effects are equal, and the aligned preparation reads 1/2, 1/4, 1/4. Every split a, 1 − a passes all paid feasibility checks; only a = 1/2 agrees with the next reading after a certain first outcome.
 - **A certain first outcome (the Seeker's 316, rows 3658 and 3660 to 3673).** With one weight for each later effect across lists of up to three later outcomes, normalization, positivity and three blocked native controls give the ordinary reading after a certain first outcome, and the product rule at every successful paid input.
 - **Still open:** why one weight serves an effect across lists. A list-dependent rival keeps every support and total, yet gives one question 3/4 on a two-outcome list and 1/2 on a three-outcome list, and the native direct screens alone form only two-outcome lists.
 
+## Open, and narrowed since V1.6
+
+The open item on this page is now sharper. On the fragment of held rings a share of whole bills obeys the trace rule (row 4344). **What is not given by any input is that an answer comes with a chance, and that its chance is its share.** The rows below are research, with no ruling and no change to the count.
+
+- **The only numbers there can be (rows 4359, 4362 and 4391).** Numbers given to questions, or to the records of one apparatus, that meet stated conditions are the shares. The conditions are hypotheses.
+- **Why a condition is needed.** No rule that goes by later shares and by names alone settles which answer comes (row 4393).
+- **How often, from marks (rows 4397 to 4410).** Finitely many marks that run by themselves come round, so each answer read off them comes a fixed fraction of the time. One offered rule, on the list of a trial's own completed runs, makes that fraction the share. The rule is a reading, and is not ruled.
+- **Controls beside it.** One trial's marks, run over and over, miss some string of answers (row 4404). By the offered rule an answer of share nought can still be the first to come (row 4416).
+- **With every record kept, trials in a row are one trial (row 4420).** Over all the comings of its account the answers scatter as independent trials do. That the one record we have is a typical one is not shown.
+
 ## What this board does not claim
 
-Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings. Nothing is claimed of them for an arbitrary fragment.

@@ -83,6 +83,7 @@ def page(pid, label, base):
     if not cards_src:
         cards_src = ""
         extra = section(src, "## How the count has moved", ["## Axiom audit"])
+        since = section(src, "## Since V1.6: K1 to K5 on one fragment, and the closing theorem", ["## How the count has moved"])
     else:
         extra = ""
     pieces = re.split(r"^### ", cards_src, flags=re.M)
@@ -99,6 +100,7 @@ def page(pid, label, base):
         setting = re.sub(r"^Symbols follow.*$", "", setting, flags=re.M)
         setting = re.sub(r"^> ?", "", setting, flags=re.M)
         h.append(f'<div class="setting"><h3>The setting</h3>{md(setting, base)}</div>')
+    if extra and since: h.append(md("## Since V1.6: K1 to K5 on one fragment, and the closing theorem\n\n" + since, base))
     if extra: h.append(md("## How the count has moved\n" + extra, base))
     pre = re.sub(r"^Symbols follow.*$", "", pre, flags=re.M)
     if pre.strip(): h.append(md(pre, base))

@@ -2,7 +2,7 @@
 
 **K1** asks for a score on pairs of outcomes: a number for how a test and a preparation go together, which turns out to be an inner product. **K2** asks that the tests themselves form an algebra of observables, with words of tests taken modulo what no score can tell apart. Together they give the Hilbert-space metric and the algebra it acts on, before anything is complex. K3 supplies the complex structure.
 
-> **Status.** K1's score and K2's quotient are proved in Lean for **any fragment**, with their hypotheses named. What K1's count *is* comes down to the author's records 110 to 112. Those force K1's table up to one sentence, "an output is party to no record but its own", which is neither ruled nor derived. On 8 December K2's end was row 456, resting on record 122. **At BASIS 64 (16 December 2026, release V1.5), K1's and K2's ends of record are stated on tallies over the Gaussian integers** (record 183a): K1's score, read from the tallies' numbers, meets K1's three hypotheses (row 920); K2's ends carry clause 5 (row 2283, record 223) and are read on S's raw form (row 923). They stand on the inputs listed on [the Calls page](../Calls). The boxes and cards below are the route as it stood on 8 December, and every theorem in them stays in the tree. In the tube-form world, K1 and K2 are met and the readout is realised as matrices. Nothing here is derived from the six inputs.
+> **Status.** K1's score and K2's quotient are proved in Lean for **any fragment**, with their hypotheses named. What K1's count *is* comes down to the author's records 110 to 112. Those force K1's table up to one sentence, "an output is party to no record but its own", which is neither ruled nor derived. On 8 December K2's end was row 456, resting on record 122. **At BASIS 64 (16 December 2026, release V1.5), K1's and K2's ends of record are stated on tallies over the Gaussian integers** (record 183a): K1's score, read from the tallies' numbers, meets K1's three hypotheses (row 920); K2's ends carry clause 5 (row 2283, record 223) and are read on S's raw form (row 923). They stand on the inputs listed on [the Calls page](../Calls). The boxes and cards below are the route as it stood on 8 December, and every theorem in them stays in the tree. **At BASIS 71 (22 December 2026, release V1.7), K1 and K2 each have one more end, on one fragment of held rings of the rebuilt occupant** (rows 4127 and 4157), and the author ruled each discharged there and only there (records 253 and 255). Their scope is on [the Calls page](../Calls). In the tube-form world, K1 and K2 are met and the readout is realised as matrices. Nothing here is derived from the six inputs.
 
 ## The chain on this page
 
@@ -35,6 +35,8 @@ flowchart TD
     E64["<b>K1's and K2's ends of record, BASIS 64</b><br/>on tallies over the Gaussian integers:<br/>K1's score meets its three hypotheses (row 920);<br/>K2's ends with clause 5 (row 2283),<br/>and read on S's raw form (row 923)"]
     T386 -.-> E64
     K2E -.-> E64
+    E71["<b>K1 and K2 on one fragment of held rings, BASIS 71</b><br/>K1's classes are the original objects, each score<br/>read from bills (row 4127); K2's clauses together,<br/>with a fixed reference (row 4157)"]
+    E64 -.-> E71
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
     classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
@@ -42,7 +44,7 @@ flowchart TD
     classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
     class K1S,K2Q,RQ,T416,OW proved;
-    class T386,K2E,E64 onrulings;
+    class T386,K2E,E64,E71 onrulings;
     class R110,R122,HYP rulings;
     class OWN,ADJ,CNT open;
     subgraph KEY["Key"]
@@ -287,4 +289,4 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 
 ## What this board does not claim
 
-Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings. Nothing is claimed of them for an arbitrary fragment.

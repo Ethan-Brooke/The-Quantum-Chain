@@ -2,7 +2,7 @@
 
 Every proof in this repository is complete, but the chain's **ends** rest on premises. Some are inputs. The rest are the author's rulings and readings, each recorded with its time and its words. This page lists the ones that stand behind the chain's ends of record now, grouped by what they are about, and records which have left. An item leaves when a theorem under the same end supplies it, when it is a repeat of another item, or when no file under the ends uses it.
 
-> **Status.** At the builder's BASIS version 64 (16 December 2026), **13 inputs and the calculus** stand behind the ends, read as one list (record 148). Four are sentences of FOUNDATION_INPUTS: B01, B06 and two of the basement's (oriented multiplicity, said of records; a kept record is a mark that stays drawn). The other 9 are the author's calls, readings and records. The calculus, Laws of Form, is shown and not counted. Five statement readings are disclosed and not counted (record 222): each says how a clause of Paper 5's targets is to be read. One item is open: at the K4 and K5 ends, the relay's specific law and the tick law are supplied model choices. Shown and not counted: the grid end's two domain premises and record 219's edge equality. None of the 9 is derived from the six inputs, which are FOUNDATION_INPUTS' six commitments: B01, B02, B04, B06, B07a and B07b. Two of the six, B01 and B06, are on the list. FOUNDATION_INPUTS is at revision 2026-12-20.1; its sentence that the occupant's raw form has one orientation is used by no end of record. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved and the record premise exactly D-OM (rows 538, 540). Since BASIS 58: record 108 is off the open list (record 219, BASIS 59); the K4 and K5 ends joined (record 221, BASIS 60); statement readings are reported apart (record 222, BASIS 61); K2's end on tallies carries clause 5 (record 223, BASIS 62); and the far end on n rings and its item (vi) joined (records 224 and 225, BASIS 63 and 64).
+> **Status.** At the builder's BASIS version 71 (22 December 2026), **13 inputs and the calculus** stand behind the ends, read as one list (record 148). The number has not moved since BASIS 63. Four are sentences of FOUNDATION_INPUTS' commitments and basement: B01, B06 and two of the basement's (oriented multiplicity, said of records; a kept record is a mark that stays drawn). The other 9 are the author's calls, readings and records. Since revision 2026-12-21.1 (record 240) these nine also stand in FOUNDATION_INPUTS as the sentences P1 to P11, where P4 is counted with P3 and P6 with P5. Each is marked there as a premise: writing them into the file derives none of them. The calculus, Laws of Form, is shown and not counted. Eighteen statement readings are disclosed and not counted (record 222): each says how a clause of Paper 5's targets is to be read. One item is open: at the older K4 and K5 ends (rows 2272 and 2277), the relay's specific law and the tick law are supplied model choices. Shown and not counted: the grid end's two domain premises and record 219's edge equality. None of the 9 is derived from the six inputs, which are FOUNDATION_INPUTS' six commitments: B01, B02, B04, B06, B07a and B07b. Two of the six, B01 and B06, are on the list. FOUNDATION_INPUTS is at revision 2026-12-21.3; its sentence that the occupant's raw form has one orientation is used by no end of record. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved and the record premise exactly D-OM (rows 538, 540). **Since V1.6, six ends have joined, on one fragment of held rings of the rebuilt occupant:** K1 to K5, each discharged there by the author's ruling, and Paper 5's closing theorem with a share of whole bills in place of an outcome probability (records 253 to 259, BASIS 65 to 71). The section "Since V1.6" below gives each one's scope.
 
 ## The chain on this page
 
@@ -13,9 +13,9 @@ flowchart TD
     G3["<b>The occupant</b> · 3<br/>call 8 (record 141), with call 28 (record 171),<br/>call 1 by theorem (row 881) and a link acting<br/>as its number (record 191) under it; record 107;<br/>record 165: the carrier is the raw form of the occupant"]
     G4["<b>Sum</b> · 1<br/>call 30 as J3 (record 143): both sides<br/>survive, in unequal amounts"]
     G6["<b>Holds</b> · 1<br/>record 193: a hold of a context rearranges<br/>the listed outputs of its held rings,<br/>each turned over or not (C1)"]
-    G7["<b>Two ways at a place</b> · 3<br/>call 27: the corner turn about an axis square to both;<br/>19 Nov 13:31: one two-part number at a place;<br/>20 Nov 00:55: two things at a place, one quarter turn<br/>shared (charged once, at the pairing);<br/>its turn restated by record 235: like members"]
+    G7["<b>Two ways at a place</b> · 3<br/>P8, in call 27's place: the grid of contexts<br/>has three directions (record 240);<br/>19 Nov 13:31: one two-part number at a place;<br/>20 Nov 00:55: two things at a place, one quarter turn<br/>shared, the same way round (P10, record 240;<br/>charged once, at the pairing)"]
     CALC["<b>The calculus</b><br/>Laws of Form: shown, not counted"]
-    READ["<b>Statement readings</b> · 5, disclosed, not counted<br/>call 37, record 218 (K5); record 207 (K4);<br/>Sib 550's fragment and Sib 551's runs (the far end)"]
+    READ["<b>Statement readings</b> · 18, disclosed, not counted<br/>5 at the older K4, K5 and far ends;<br/>13 at the six ends on held rings"]
     subgraph ENDS["The chain's ends of record"]
         E1["one drawing, the members' sum, K3's end at a place<br/>and the field: families with no member repeated (row 814)"]
         E2["the grid: the places runs that can be made reach<br/>(row 1572, record 219)"]
@@ -24,6 +24,8 @@ flowchart TD
         E5["K1's and K2's ends on tallies, K2's with clause 5<br/>(rows 2283, 923, 920)"]
         E6["K4 at a pair of places and K5, on two whole<br/>Gaussian numbers per heading (rows 2272, 2277)"]
         E7["the far end on n rings, and item (vi): the runs<br/>as the fragment's processes (rows 2287, 2291)"]
+        E8["K1 to K5, each on one fragment of held rings<br/>of the rebuilt occupant (rows 4127, 4157, 4208, 4273, 4321)"]
+        E9["the closing theorem's six items together on it, item (iv)<br/>as a share of whole bills, not a chance (row 4344)"]
     end
     OPENR["<b>The relay's law and the tick law</b><br/>supplied model choices: open,<br/>at the K4 and K5 ends"]
     G1 --> ENDS
@@ -41,7 +43,7 @@ flowchart TD
     classDef rulings fill:#fff3c4,stroke:#b38600,stroke-width:2px,color:#3a2e00;
     classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
-    class E1,E2,E3,E4,E5,E6,E7 onrulings;
+    class E1,E2,E3,E4,E5,E6,E7,E8,E9 onrulings;
     class G2,G3,G4,G6,G7,READ rulings;
     class G1,CALC inputs;
     class OPENR open;
@@ -70,13 +72,40 @@ The four ends of row 814 are asked of families with no member repeated; with eve
 
 The same colours mean the same thing on every page.
 
-## Since BASIS 64: three rulings, no count change
+## Since BASIS 64, to V1.6: three rulings, no count change
 
 - **Record 231 (19 December).** The receiver route to P9 is parked until a source clause before P9 names the destination test. P9 stays counted.
-- **Record 234 (20 December).** B06's sentence "A process that keeps no record costs nothing." leaves B06's wording for a note of derived consequences: it follows from the tariff sentence (`APFB06.ReducedBill.zero_bill_of_recordBill_alone`). Call 51 is updated. FOUNDATION_INPUTS is at revision 2026-12-20.1. The sentence was never counted.
+- **Record 234 (20 December).** B06's sentence "A process that keeps no record costs nothing." leaves B06's wording for a note of derived consequences: it follows from the tariff sentence (`APFB06.ReducedBill.zero_bill_of_recordBill_alone`). Call 51 is updated. FOUNDATION_INPUTS went to revision 2026-12-20.1. The sentence was never counted.
 - **Record 235 (20 December).** P10's clause "with one quarter turn shared between them" is restated: "The two members at one place are alike: a quarter turn of both is a half turn of the joint." The pairs, the sums and "nothing more" stay as worded. As laws over all pairs, the shared turn and the half turn of the joint are equivalent. For a pairing of Gaussian integers, additive in each member and valued in Gaussian integers, the two checks together at any one pair of nonzero inputs suffice to establish the law everywhere. Either check alone can fail to establish it (rows 3656–3657). P10 is restated, not derived, and stays charged once, at the pairing.
 
 Records 232 and 233 are readings (record 115 read of the whole zero-key interval; a reversal read on B01's physical profiles) that change no end.
+
+## Since V1.6: K1 to K5 on one fragment, and the closing theorem
+
+Between 21 and 22 December 2026 the occupant's context was rebuilt on held rings drawn in the original marks, as record 250 asks: the occupant holds every distinction its context can make, with none left out. On that rebuilt occupant there is one fragment on which each of Paper 5's K1 to K5 is proved, and the author ruled each discharged in the scope the Auditor gave. **"Discharged" is his word, and it holds only in these scopes.** The setting is a fixed fragment of held rings with listed and calibrated outputs, two or more rings read against ring 0, with capacity for the whole drawing at each width.
+
+| Stage | Row | Record | What is proved, and its scope |
+|---|---|---|---|
+| K1, the score | 4127 | 253 | one completed ordered score. Its classes are the original objects, and each score is read from the bills of completed protocols. It adds over families merged side by side, exchanges the two roles, and is nought against itself only for nothing |
+| K2, the readout algebra | 4157 | 255 | clauses 4 to 12 together, with a fixed reference as part of each question |
+| K3, the quarter turn | 4208 | 256 | clauses 13 to 24. The circle is the group of settled families of loops, told apart by their completed scores; one run only comes near a given turn |
+| K4, two systems | 4273 | 257 | clauses 25 to 28 for two members of one context of m times n held rings. Two occupants at one place are not covered: that is P10, which stays counted |
+| K5, complete positivity | 4321 | 258 | clauses 29 to 32 for each member beside the other member of its context. Bills are counted over fresh launches, and no observed frequency is read |
+| The closing theorem | 4344 | 259 | the six items of Paper 5's Theorem 38.1 together on this fragment |
+
+**The closing theorem's four readings** (record 259, the author's approval of 22 December):
+1. Item (iv) is about shares of whole bills. Paper 5 speaks there of "every actual outcome probability", and that is not claimed.
+2. A state is families of preparations kept apart, each weighted by what it pays. Not every physical mixture is said to be one.
+3. Two systems means two members of one context.
+4. States, measurements and channels are approached as near as asked, and not reached.
+
+It is proved on this fragment directly. It is not a proof of Paper 5's general theorem from its premises S1 to S6.
+
+**Nothing comes in and nothing leaves.** The six ends use the same 13 inputs, and none of them uses the pairing where P10 is charged. The older ends stay. The header of each of these files was written before the rulings, and says that the row discharges no obligation; the rulings are in the records.
+
+**Research, with no ruling.** Rows 4356 to 4420 ask what a chance, or a how often, would have to be on this fragment. On stated conditions the only numbers there can be are the shares. That an answer comes with a chance is in no input, the conditions are hypotheses, and the Born rule is not derived. Controls on these rows are in the tree beside them: for example, by one offered rule an answer whose share is nought can still be the first to come (row 4416).
+
+**P10 is still open.** That two occupants at one place share one turn is ruled in two sentences (record 240), with the direction to derive it. Many rows of this release bear on it, and none derives it.
 
 ## How the count has moved
 
@@ -120,7 +149,14 @@ From BASIS 32 the count is made by the builder's count tool, by clauses, and inp
 | 16 Dec | BASIS 61 | 12 inputs and the calculus | premises and statement readings are reported apart (record 222): call 37, record 218 and record 207 say how a clause of a target is read, and are disclosed, not counted |
 | 16 Dec | BASIS 62 | 12 inputs and the calculus | K2's ends on tallies with clause 5 (row 2283) stand where row 918's stood (record 223). The relay's law and the tick law are shown open, as supplied model choices. Nothing leaves |
 | 16 Dec | BASIS 63 | 13 inputs and the calculus | the far end on n rings joins the ends of record (record 224, row 2287). Record 165 comes back; the fragment's typing is a statement reading |
-| 16 Dec | BASIS 64 | **13 inputs and the calculus** | item (vi) on n rings joins the ends of record (record 225, row 2291). Nothing comes in; the runs as processes are a statement reading |
+| 16 Dec | BASIS 64 | 13 inputs and the calculus | item (vi) on n rings joins the ends of record (record 225, row 2291). Nothing comes in; the runs as processes are a statement reading |
+| 21 Dec | BASIS 64 | 13 inputs and the calculus | the nine calls are written into FOUNDATION_INPUTS as P1 to P11 (revision 2026-12-21.1, record 240). P8, "The grid of contexts has three directions.", stands where call 27 was charged, one for one. Nothing leaves |
+| 22 Dec | BASIS 65 | 13 inputs and the calculus | K1 on the fragment of held rings joins the ends of record (record 253, row 4127). Nothing comes in |
+| 22 Dec | BASIS 66 | 13 inputs and the calculus | K2 on the same fragment joins (record 255, row 4157). Nothing comes in |
+| 22 Dec | BASIS 68 | 13 inputs and the calculus | K3 on the same fragment joins (record 256, row 4208). Nothing comes in. BASIS 67 was a trial's label |
+| 22 Dec | BASIS 69 | 13 inputs and the calculus | K4 on the same fragment joins, for two members of one context (record 257, row 4273). Nothing comes in |
+| 22 Dec | BASIS 70 | 13 inputs and the calculus | K5 on the same fragment joins (record 258, row 4321). Nothing comes in |
+| 22 Dec | BASIS 71 | **13 inputs and the calculus** | the closing theorem on the same fragment joins, on four readings (record 259, row 4344). Nothing comes in |
 
 An item that leaves is not withdrawn. It stays of record as the author's ruling; it is only no longer *behind the ends*.
 
@@ -130,11 +166,11 @@ Shown for the ends as they stood at BASIS 35. Every end with hypotheses has a wo
 
 ## The rule for counting
 
-A ruling named in a note of a file under the ends is counted when it gives the meaning of a definition the ends use, or when it grounds a premise an end leaves open. It is not counted when the premise it grounded is supplied by a theorem under the same end (record 125). `FILES.txt` in this folder lists the 485 files in this board's import closure, the ends and the kept entries. The count itself is made from the ends' own inventory by the builder's count tool, with the overlays of record (the BASIS 64 count bundle).
+A ruling named in a note of a file under the ends is counted when it gives the meaning of a definition the ends use, or when it grounds a premise an end leaves open. It is not counted when the premise it grounded is supplied by a theorem under the same end (record 125). `FILES.txt` in this folder lists the 619 files in this board's import closure, the ends and the kept entries. The count itself is made from the ends' own inventory by the builder's count tool, with the overlays of record (the BASIS 71 count bundle).
 
 ## The ends
 
-At BASIS 64 the ends of record are fifteen theorems in eleven files:
+At BASIS 71 the ends of record are twenty-one theorems in seventeen files:
 - row 814: one drawing, the members' sum, K3's end at a place and the field, on families with no member repeated;
 - row 1572: the grid, on the places that runs that can be made reach (record 219);
 - row 933: the circle, with each link acting as its number;
@@ -142,7 +178,9 @@ At BASIS 64 the ends of record are fifteen theorems in eleven files:
 - rows 2283 and 923: K2's ends on tallies with clause 5, and read on S's raw form;
 - row 920: K1's end on tallies;
 - rows 2272 and 2277: the K4 end at a pair of places and the K5 end, on two whole Gaussian numbers per heading;
-- rows 2287 and 2291: the far end on n rings, and item (vi), the runs as the fragment's processes.
+- rows 2287 and 2291: the far end on n rings, and item (vi), the runs as the fragment's processes;
+- rows 4127, 4157, 4208, 4273 and 4321: K1 to K5, each on one fragment of held rings of the rebuilt occupant;
+- row 4344: the closing theorem's six items together on that fragment, with a share of whole bills in item (iv).
 
 All are imported by this board's `Board.lean`. With them are kept the ends of earlier BASIS versions they replace, row 877 (the grid without ruling A), row 918 (K2's ends on tallies), row 880 (the circle, with walking back the mirror) and rows 745 to 751 (K2's readout on n rings), and the forms they stand beside:
 - rows 562, 528, 561, 529 and 550, the ends of BASIS 44;
@@ -155,19 +193,19 @@ All are imported by this board's `Board.lean`. With them are kept the ends of ea
 
 Older forms of the ends stay on [the K3 chain](../K3Chain).
 
-**What this page does not claim:** that any of the 9 calls, readings and records follows from the six inputs, or that the count cannot change. Records 191 and 193 are a reading and an adoption, not derivations. The 00:55 ruling is charged once, with the author's direction to derive it. The far end's states are rank-one; the reading of its fragment and of its runs makes no claim that they exhaust the physical states, instruments or processes. On the original occupant the record premise is exactly D-OM on the family map (rows 538, 540); where it has been tested since is in the builder's ledger.
+**What this page does not claim:** that any of the 9 calls, readings and records follows from the six inputs, or that the count cannot change. Records 191 and 193 are a reading and an adoption, not derivations. The 00:55 ruling is charged once, with the author's direction to derive it. The far end's states are rank-one; the reading of its fragment and of its runs makes no claim that they exhaust the physical states, instruments or processes. On the original occupant the record premise is exactly D-OM on the family map (rows 538, 540); where it has been tested since is in the builder's ledger. On the fragment of held rings, a share of whole bills is not said to be a chance, and nothing is said of an arbitrary fragment.
 
 ## Axiom audit
 
 ```
-modules: 485; theorems audited: 4950
+modules: 619; theorems audited: 5946
 7 on [Classical.choice, Quot.sound]
-3189 on [Classical.choice, Quot.sound, propext]
-42 on [Quot.sound]
-441 on [Quot.sound, propext]
-531 on [propext]
+4044 on [Classical.choice, Quot.sound, propext]
+54 on [Quot.sound]
+499 on [Quot.sound, propext]
+546 on [propext]
 18 on [Classical.choice]
-722 on []
+778 on []
 outside the standard three: 0 []
 ```
 
@@ -209,6 +247,12 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 - `Theorems.Thm_APFSib_the_K2_ends_on_tallies_with_clause_5_beside_them_offered_in_place_of_row_918s_end`
 - `Theorems.Thm_APFSib_the_far_end_at_the_ends_of_record_the_occupants_fragment_on_n_rings_has_the_far_ends_sound_form_by_clause_11_and_trace_duality_and_its_effects_and_measurements_are_saturated`
 - `Theorems.Thm_APFSib_the_far_ends_item_vi_at_the_ends_of_record_each_run_acts_on_the_occupants_densities_by_one_kraus_operator_and_the_K5_ends_relay_only_up_to_the_scale_two`
+- `Theorems.Thm_APFBuilder_on_every_occupant_of_B06_in_held_rings_K1s_classes_are_the_original_objects_and_each_score_is_the_bill_of_a_protocol_that_draws_what_two_objects_have_alike`
+- `Theorems.Thm_APFSib_K2_on_the_rebuilt_occupant_with_each_question_carrying_its_own_fixed_reference_so_what_is_returned_is_of_the_merged_classes`
+- `Theorems.Thm_APFSib_K3_with_the_circle_exact_on_the_rebuilt_occupant_the_settled_families_of_loops_of_one_ring_are_SO2_and_the_other_clauses_together`
+- `Theorems.Thm_APFSib_K4_on_the_rebuilt_occupant_its_four_clauses_together_for_two_members_of_one_context_of_held_rings_read_against_ring_0`
+- `Theorems.Thm_APFSib_K5_on_the_rebuilt_occupant_its_four_clauses_together_for_every_event_of_the_fragment_on_a_member_beside_a_reference_of_the_occupants_own_rings`
+- `Theorems.Thm_APFSib_the_closing_theorem_on_the_rebuilt_occupant_Paper_5s_six_items_together_on_members_of_every_number_of_rings_with_the_share_of_whole_bills_as_the_trace_rule`
 
 ## Gauge content, plainly
 
@@ -223,4 +267,4 @@ What the tree carries of gauge form is abelian, and no more.
 
 ## What this board does not claim
 
-Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings. Nothing is claimed of them for an arbitrary fragment.

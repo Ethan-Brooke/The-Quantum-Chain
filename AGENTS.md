@@ -15,7 +15,8 @@ The Lean 4 tree of the quantum chain of the Admissibility Physics Framework (APF
    - the chain is proved in a supplied world, on the author's rulings, readings and inputs;
    - nothing is derived from the six inputs (FOUNDATION_INPUTS);
    - no claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived;
-   - no claim that K1 to K5, or any of their clauses, is discharged.
+   - K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings; no claim is made of them for an arbitrary fragment;
+   - the closing theorem's item (iv) is about shares of whole bills; no claim that a share is a chance.
 
    A theorem's scope is what its header's `statement` says, on the hypotheses named there. Do not generalize it.
 
@@ -44,7 +45,7 @@ Read `status` and `statement`, where present, before citing any theorem.
 | `Boards/<Board>/Board.lean` | a board's entry modules; its chain is everything that file imports |
 | `Boards/<Board>/FILES.txt` | that chain, with sha256 (`[entry]` marks entry modules) |
 | `Boards/<Board>/Audit.lean`, `Audit.out` | the axiom audit of the chain, and its output |
-| `Boards/Calls` | the rulings, readings and inputs behind the chain's seven ends, with the count's history |
+| `Boards/Calls` | the rulings, readings and inputs behind the chain's ends of record, with the count's history |
 | `Checks/` | check libraries; they check the chain and are not part of it |
 | `NOTATION.md` | one symbol, one meaning, with the Lean name for each |
 | `index.json` | every module under the boards, its theorems and their axioms |

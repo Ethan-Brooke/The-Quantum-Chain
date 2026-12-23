@@ -2,7 +2,7 @@
 
 K4 asks that two systems join into one, each keeping its own complex unit. Its clause 27 says more: both embeddings must send $i$ to **the same** quarter turn. In the one world of record, this becomes a question about the lattice gauge field the world's steps run through. Which arrangement of plaquette fluxes lets every place see a complex unit, at the least cost, with the same $i$ everywhere? The answer typed here is the **tube form**: a quarter flux quantum through one plaquette of every $2\times2$ cell, the same at every height.
 
-> **Status.** Every theorem below is proved in Lean on the standard axioms. The route to the tube form rests on the author's records 134 to 136 and 138 and on calls 49 to 53. They concern the carrying of a way, the target at a place, every place alike, A2's price of one record per loop, and that capacity saturation is A1. On those rulings the tube form (W-04) is derived rather than supplied. Nothing here is derived from the six inputs. **At BASIS 64 (16 December 2026, release V1.5) K4 has an end of record:** the K4 end at a pair of places, stated on two whole Gaussian numbers per heading (row 2272, record 221). It stands on the inputs listed on [the Calls page](../Calls), and at that end the relay's law and the tick law are supplied model choices, shown there as open. The boxes and cards below are the route to the tube form as it stood on 8 December, and every theorem in them stays in the tree. For an arbitrary fragment, K4 and the gluing theorem are not typed.
+> **Status.** Every theorem below is proved in Lean on the standard axioms. The route to the tube form rests on the author's records 134 to 136 and 138 and on calls 49 to 53. They concern the carrying of a way, the target at a place, every place alike, A2's price of one record per loop, and that capacity saturation is A1. On those rulings the tube form (W-04) is derived rather than supplied. Nothing here is derived from the six inputs. **At BASIS 64 (16 December 2026, release V1.5) K4 has an end of record:** the K4 end at a pair of places, stated on two whole Gaussian numbers per heading (row 2272, record 221). It stands on the inputs listed on [the Calls page](../Calls), and at that end the relay's law and the tick law are supplied model choices, shown there as open. The boxes and cards below are the route to the tube form as it stood on 8 December, and every theorem in them stays in the tree. **At BASIS 71 (22 December 2026, release V1.7) K4 has one more end, on one fragment of held rings of the rebuilt occupant** (row 4273): clauses 25 to 28 together, for two members of one context of m times n held rings. The author ruled K4 discharged there and only there (record 257); the scope is on [the Calls page](../Calls). It says nothing of two occupants at one place. That is P10, which stays counted. For an arbitrary fragment, K4 and the gluing theorem are not typed.
 
 ## The chain on this page
 
@@ -33,6 +33,9 @@ flowchart TD
     SUP["<b>The relay's law and the tick law</b><br/>supplied model choices: open"]
     TF -.-> E64
     SUP -.- E64
+    E71["<b>K4 on one fragment of held rings, BASIS 71</b><br/>two members of one context: clauses 25 to 28<br/>together (row 4273)"]
+    P10["<b>P10 · two occupants at one place</b><br/>one turn shared, the same way round:<br/>ruled, counted, not derived (record 240)"]
+    P10 --> E64
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
     classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
@@ -41,7 +44,8 @@ flowchart TD
     classDef target fill:#ffffff,stroke:#666,stroke-width:2px,stroke-dasharray:5 4,color:#222;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
     class R492,R493,R497,R501,R503 proved;
-    class R495,R500,R499,R504,TF,E64 onrulings;
+    class R495,R500,R499,R504,TF,E64,E71 onrulings;
+    class P10 rulings;
     class SUP open;
     class CK proved;
     style CK stroke-dasharray:5 4
@@ -297,9 +301,9 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 - `Theorems.Thm_APFPaper6_two_ways_at_a_place_the_forms_of_K4_and_K5`
 - `Theorems.Thm_APFSib_a_word_cannot_see_a_half_turn_through_every_square_or_a_checkerboard_of_opposite_quarter_turns_and_where_twice_the_links_are_such_a_pattern_every_effect_is_real`
 
-## Open, and narrowed since V1.5
+## Open, and narrowed from V1.5 to V1.6
 
-Research rows carried into the tree since V1.5. No end of record imports them, and none changes the count. P10, the ruling of 20 November that two things at a place share one quarter turn, stays charged once, at the pairing.
+Research rows carried into the tree with V1.6. No end of record imports them, and none changes the count. P10, the ruling of 20 November that two things at a place share one quarter turn, stays charged once, at the pairing.
 
 - **P10 at one pair (rows 3630, 3631, 3656 and 3657).** For a joint additive in each member and valued in the Gaussian integers, two checks at one pair of nonzero numbers, that the two turns agree and that turning both is a half turn, give the shared turn at every pair, with no assumption on how the first turn acts. One check alone does not.
 - **Like members (record 235; rows 3632, 3659 and 3674).** With steps additive, a step turning both members a quarter turn is minus one on every joint on P10's sheet and the unit on the other. On P10's sheet a joint beside its turned copy leaves nothing, and for the predictor and B01 that is the only place the sign is seen. On the other sheet the sum doubles. On a raw block the sum survives for the raw pair of any two nonzero members, and vanishes exactly where the two single knocks already agree (Auditors 231 and 233; Seeker 317).
@@ -308,6 +312,16 @@ Research rows carried into the tree since V1.5. No end of record imports them, a
 - **Locality on sums of pairs (rows 3640 and 3653).** A step acting member by member is a Kronecker product, with additivity of steps assumed. A test that reads as products on pairs is a Kronecker product, by polarization.
 - **Still open:** a native meeting of two members at one place; the native run of the relative test (rows 3675 and 3676: nought then one for like members, nought then nought on the other sheet); one plane at the joint with the first knock acting as i.
 
+## Open, and narrowed since V1.6
+
+Most of the research rows of this release bear on P10. **None derives it, and it stays charged once, at the pairing.** It is now worded in two sentences (record 240): "At one place, two occupants hold pairs of their two numbers and sums of such pairs, and nothing more. A turn of either of the two is a turn of what their joint holds, the same way round."
+
+- **It comes down to one yes or no.** For a joint read additively onto one plane, with each member's knock acting by a fixed map, the two turns are equal or opposite. Equal gives the product, and opposite gives the conjugate.
+- **No fact of one ring chooses.** Both ways are built from the same rings, at the same price. No word of the grid's steps refuses either.
+- **What the author's meanings give.** On his meaning of an occupant's "own step" (records 247 and 248), a turn of either is a turn of what the two hold. The Auditor classes that as a case of the same premise, so it is moved and not removed.
+- **Two members of one context share the turn by theorem** (row 4273). That two occupants at one place are two members of one context is a restatement of P10, and is not ruled.
+- **What a native trial shows** (Void and the Seeker, rows 4053 to 4355). On the original two-ring occupant, a paid test can tell the two directions apart, and the original service does not oblige the joint to forget the difference.
+
 ## What this board does not claim
 
-Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. No claim that K1 to K5, or any of their clauses, is discharged.
+Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings. Nothing is claimed of them for an arbitrary fragment.

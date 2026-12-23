@@ -1,12 +1,14 @@
 /-
 Board Calls: imports the end modules of this whiteboard. `lake build Boards.Calls.Board` builds exactly its chain.
-The ends of record at the builder's BASIS version 64 (16 December 2026), fifteen theorems in eleven files: row 814 (four
+The ends of record at the builder's BASIS version 71 (22 December 2026), twenty-one theorems in seventeen files: row 814 (four
 ends on families with no member repeated: one drawing, the members' sum, K3's end at a place, and the field), row 1572
 (the grid's end with an edge, record 219), row 933 (the circle's end with each link acting as its number, record 191),
 row 752 (the exchange of two rings is their heading turn then the first knocked twice, and the knocks and heading turns
 generate every complex map), row 2283 (K2's ends on tallies with clause 5, record 223), row 923 (K2's ends read on S's
 raw form), row 920 (K1's end on tallies), rows 2272 and 2277 (the K4 and K5 ends on two whole Gaussian numbers per
-heading, record 221), row 2287 (the far end on n rings, record 224) and row 2291 (item (vi) on n rings, record 225).
+heading, record 221), row 2287 (the far end on n rings, record 224), row 2291 (item (vi) on n rings, record 225), and,
+on one fragment of held rings of the rebuilt occupant, rows 4127, 4157, 4208, 4273 and 4321 (K1 to K5, records 253 and
+255 to 258) and row 4344 (the closing theorem, with a share of whole bills in item (iv), record 259).
 With them, kept as entries, the ends of earlier BASIS versions they replace and the forms they stand beside: row 877
 (the grid without ruling A), row 918 (K2's ends on tallies), row 880 (the circle with the knock respected and walking
 back the mirror), rows 745 to 751 (K2's readout on n rings), row 562 (one tally and K3's end in the installed sentence's
@@ -50,3 +52,9 @@ import Theorems.Thm_APFSib_the_K5_end_restated_on_two_whole_gaussian_numbers_per
 import Theorems.Thm_APFSib_the_K2_ends_on_tallies_with_clause_5_beside_them_offered_in_place_of_row_918s_end
 import Theorems.Thm_APFSib_the_far_end_at_the_ends_of_record_the_occupants_fragment_on_n_rings_has_the_far_ends_sound_form_by_clause_11_and_trace_duality_and_its_effects_and_measurements_are_saturated
 import Theorems.Thm_APFSib_the_far_ends_item_vi_at_the_ends_of_record_each_run_acts_on_the_occupants_densities_by_one_kraus_operator_and_the_K5_ends_relay_only_up_to_the_scale_two
+import Theorems.Thm_APFBuilder_on_every_occupant_of_B06_in_held_rings_K1s_classes_are_the_original_objects_and_each_score_is_the_bill_of_a_protocol_that_draws_what_two_objects_have_alike
+import Theorems.Thm_APFSib_K2_on_the_rebuilt_occupant_with_each_question_carrying_its_own_fixed_reference_so_what_is_returned_is_of_the_merged_classes
+import Theorems.Thm_APFSib_K3_with_the_circle_exact_on_the_rebuilt_occupant_the_settled_families_of_loops_of_one_ring_are_SO2_and_the_other_clauses_together
+import Theorems.Thm_APFSib_K4_on_the_rebuilt_occupant_its_four_clauses_together_for_two_members_of_one_context_of_held_rings_read_against_ring_0
+import Theorems.Thm_APFSib_K5_on_the_rebuilt_occupant_its_four_clauses_together_for_every_event_of_the_fragment_on_a_member_beside_a_reference_of_the_occupants_own_rings
+import Theorems.Thm_APFSib_the_closing_theorem_on_the_rebuilt_occupant_Paper_5s_six_items_together_on_members_of_every_number_of_rings_with_the_share_of_whole_bills_as_the_trace_rule
