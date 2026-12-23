@@ -13,7 +13,7 @@ This folder is the master tree of record of the APF Foundation Ledger, with the 
 | `MODULES.tsv` | every module: its family, its rows, and where the 2 December index sort placed it |
 | `RECORDS.tsv` | the author's ruling records, in two numbering series: **N**, the November index (1 to 137, 2026-11-20), and **R**, the ruling-record pages from 2 December on (96 onward; 196 at 13 December). The two series reuse 96 to 137 for different rulings, so cite a record with its series (for example R 161). |
 
-**Pins.** Lean 4.33.1. Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The header `inputs_revision` is `2026-11-28.1`, the gate policy's pinned revision. The commit id of this repository is the pin for new work.
+**Pins.** Lean 4.33.1. Mathlib `0df444a360eaa60ab8c11dca51a86af692955474`. The header `inputs_revision` of a new file is `2026-12-21.3`, the gate policy's pinned revision since 22 December 2026 (record 261). Files up to row 4457 keep the revision they name. The commit id of this repository is the pin for new work.
 
 **Build.** `lake exe cache get` (Mathlib's prebuilt files), then `lake build`, or `lake build <Module>` for one module and what it imports. A full `lake build` of this branch completes with no error (8,177 jobs, 22 December 2026). Toolchain in `lean-toolchain`; Mathlib pinned in `lakefile.toml` and `lake-manifest.json`. The object hashes in `INVENTORY.tsv` are from plain `lean -o` builds on the builder's box; objects built by Lake differ in bytes (Lake passes its own options), not in content.
 
