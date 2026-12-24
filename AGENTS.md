@@ -13,7 +13,8 @@ The Lean 4 tree of the quantum chain of the Admissibility Physics Framework (APF
 3. **The chain's definitions live in `Chain/Definitions/`.** Some theorem files also define the small worlds, models and counterexamples their own theorems use; those definitions are local to that file's results.
 4. **Keep the claims as they are stated.** Anything you write about this repository (READMEs, the site, release notes, summaries) must keep its limits:
    - the chain is proved in a supplied world, on the author's rulings, readings and inputs;
-   - nothing is derived from the six inputs (FOUNDATION_INPUTS);
+   - the two premises behind the ends, B06 and record 193, are taken as given and not derived;
+   - say what the ends stand on, by name. Do not speak of the inputs as a set with a number (the author, 24 December 2026);
    - no claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived;
    - K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings; no claim is made of them for an arbitrary fragment;
    - since BASIS 79 those ends are said of one example, drawn in Spencer-Brown's modulators (record 278); no claim that every context or link has that form;

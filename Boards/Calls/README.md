@@ -59,7 +59,7 @@ flowchart TD
 | 🟦 | blue | **Proved in Lean, standing on the author's rulings**: the proof is complete, but what it shows holds because of rulings and readings the count behind the ends lists. |
 | 🟨 | yellow | **The author's rulings, readings and inputs**, taken as given. These are what the chain stands on. |
 | 🟥 | red | **Not yet done**: not typed in Lean for an arbitrary fragment, or not derived. |
-| 🟪 | purple | **The inputs** (FOUNDATION_INPUTS): its six commitments, B01, B02, B04, B06, B07a and B07b, and its basement. Nothing in the chain is derived from the six yet. |
+| 🟪 | purple | **An input**: a sentence of FOUNDATION_INPUTS, taken as given. One is counted, B06. The calculus is shown in the same colour and not counted. |
 
 The same colours mean the same thing on every page.
 
@@ -100,7 +100,7 @@ It is proved on this fragment directly. It is not a proof of Paper 5's general t
 
 ## Since V1.7: from 13 to 2 in two days
 
-Between 23 and 24 December 2026 the count fell from 13 to 2. Nothing was derived from the six inputs. What happened is narrower and easier to check: each older end that needed an item was either retired, or replaced by an end that does not need it. The count fell mostly by narrowing the setting and replacing earlier results. In some cases a proof supplied what had been assumed: call 7's three ends are proved on held rings (record 268), and Paper 5's carrier is proved to be made of the occupant's raw forms (record 274). Most replacements say less than the end they replaced, and the author approved each narrower scope in the words the Auditor gave. Each count was verified by the Auditor before it became the count of record.
+Between 23 and 24 December 2026 the count fell from 13 to 2. That is mostly not a derivation. What happened is narrower and easier to check: each older end that needed an item was either retired, or replaced by an end that does not need it. The count fell mostly by narrowing the setting and replacing earlier results. In some cases a proof supplied what had been assumed: call 7's three ends are proved on held rings (record 268), and Paper 5's carrier is proved to be made of the occupant's raw forms (record 274). Most replacements say less than the end they replaced, and the author approved each narrower scope in the words the Auditor gave. Each count was verified by the Auditor before it became the count of record.
 
 | BASIS | Count | What changed | What left the count | Record |
 |---|---|---|---|---|
@@ -247,7 +247,7 @@ All are imported by this board's `Board.lean`. With them are kept the ends of ea
 
 Older forms of the ends stay on [the K3 chain](../K3Chain).
 
-**What this page does not claim:** that any counted item, or any item that has left the count, follows from the six inputs, or that the count cannot change. Records 191 and 193 are a reading and an adoption, not derivations. The 00:55 ruling (P10) left the count with the older K4 end; it is not derived. The far end's states are rank-one; the reading of its fragment and of its runs makes no claim that they exhaust the physical states, instruments or processes. On the original occupant the record premise is exactly D-OM on the family map (rows 538, 540); where it has been tested since is in the builder's ledger. On the example drawn in modulators, a share of whole bills is not said to be a chance, and nothing is said of an arbitrary fragment.
+**What this page does not claim:** that either counted item is derived, that an item which left the count was derived (unless its step above says that a proof supplied it), or that the count cannot change. Records 191 and 193 are a reading and an adoption, not derivations. The 00:55 ruling (P10) left the count with the older K4 end; it is not derived. The far end's states are rank-one; the reading of its fragment and of its runs makes no claim that they exhaust the physical states, instruments or processes. On the original occupant the record premise is exactly D-OM on the family map (rows 538, 540); where it has been tested since is in the builder's ledger. On the example drawn in modulators, a share of whole bills is not said to be a chance, and nothing is said of an arbitrary fragment.
 
 ## Axiom audit
 
@@ -331,9 +331,9 @@ What the tree carries of gauge form is abelian, and no more. The first point bel
 - **A change of frame is local and abelian.** Each place is knocked its own number of times, and each link is turned by the difference of the counts at its ends. A field in step stays in step (rows 423 and 424), and a loop's number is unchanged (row 541).
 - **Flux closure.** For quarter-turn links, the loop counts leaving a unit cube add to nought (row 490). It is checked on the supplied tube form, a world of record for the check, not a stage the chain has reached.
 - **The ring algebra is not a gauge group.** The knocks and heading turns of n held rings generate every complex map on them (row 752). That algebra does not commute, but it acts on the rings of one context. No link carries it.
-- **Not in the tree:** a non-abelian gauge group on links; a link carrying a value that does not commute; any dynamics of a gauge field (no action, no field equation); any derivation of a gauge symmetry from the six inputs.
+- **Not in the tree:** a non-abelian gauge group on links; a link carrying a value that does not commute; any dynamics of a gauge field (no action, no field equation); any derivation of a gauge symmetry from the premises.
 - **What the ends of record reach:** the circle's end on links drawn in modulators (row 5616), and the complex maps on rings (row 752). Rows 421 to 424, 490 and 541 are in the tree, but no end of record imports them.
 
 ## What this board does not claim
 
-Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings. Nothing is claimed of them for an arbitrary fragment, and nothing says that every context or link has the form of the example.
+Everything here is proved in a supplied world, on the author's rulings and readings, which are taken as given and not derived. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings. Nothing is claimed of them for an arbitrary fragment, and nothing says that every context or link has the form of the example.

@@ -45,7 +45,7 @@ The chain is not yet a derivation of quantum mechanics, and this page should not
 - **The chain is proved in a supplied world,** on the author's rulings, readings and inputs. At the builder's BASIS version 79 (24 December 2026), 2 inputs and the calculus stand behind the chain's twenty ends of record: B06 and record 193. Twenty-nine statement readings are disclosed and not counted, and no item is open. At release V1.7 the number was 13; [the Calls page](Boards/Calls) gives each step and what it gave up.
 - **K1 to K5 are discharged on one fragment, and only there.** On one fragment of held rings of the rebuilt occupant, each of Paper 5's K1 to K5 is proved, and the author ruled each discharged in the scope the Auditor gave (records 253, 255, 256, 257 and 258). The six items of Paper 5's closing theorem are proved together on the same fragment, on four readings (record 259). Its item (iv) is about shares of whole bills. That an answer comes with a chance, or that its chance is its share, is not proved. The scopes are on [the Calls page](Boards/Calls). Since V1.7 these ends are restated: K1 and K3 in forms, K2 with its carrier said, and K4, K5 and the closing theorem with the rule for what follows a kept record left open, all with a family scored by its members' own scores added up, and all said of the one example drawn in modulators ([row 5615](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFSib_K1_to_K5_and_the_closing_theorem_hold_on_the_occupant_whose_rings_are_Spencer_Browns_modulators_started_settled_side_by_side.lean), record 278). The discharges name the earlier rows, which stay in the tree.
 - **The tree is the master's to row 5617.** Release V1.8 adds rows 4421 to 5617, the new ends among them, carried byte for byte. Most of the added rows are research rows: they stand under no end. The working tree goes on, row by row, on the [`master-ledger`](https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/master-ledger) branch. The Calls board imports every end of record; the other four boards' file lists and audits are those of V1.7, and come out the same on this tree.
-- **Nothing here is derived from the six inputs** (FOUNDATION_INPUTS, revision 2026-12-21.3).
+- **The two premises are taken as given.** B06 is a sentence of FOUNDATION_INPUTS (revision 2026-12-21.3), and record 193 is the author's ruling. Neither is derived. Nor do the ends follow from the two alone: the calculus, the twenty-nine readings and the choice of the example stand beside them.
 - **What this repository does not claim:** that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. Nor that K1 to K5 are discharged for an arbitrary fragment, or anywhere outside those five scopes. Nor that two systems prepared apart compose as quantum theory says: that has been outside the claim since record 266.
 
 Each file's header carries its own `status`, `source` and `statement`. They say what was proved, on what, and what was not.
@@ -58,65 +58,66 @@ What the tree carries of gauge form is abelian, and no more. The first point bel
 - **A change of frame is local and abelian.** Each place is knocked its own number of times, and each link is turned by the difference of the counts at its ends. A field in step stays in step (rows 423 and 424), and a loop's number is unchanged (row 541).
 - **Flux closure.** For quarter-turn links, the loop counts leaving a unit cube add to nought (row 490). It is checked on the supplied tube form, a world of record for the check, not a stage the chain has reached.
 - **The ring algebra is not a gauge group.** The knocks and heading turns of n held rings generate every complex map on them (row 752). That algebra does not commute, but it acts on the rings of one context. No link carries it.
-- **Not in the tree:** a non-abelian gauge group on links; a link carrying a value that does not commute; any dynamics of a gauge field (no action, no field equation); any derivation of a gauge symmetry from the six inputs.
+- **Not in the tree:** a non-abelian gauge group on links; a link carrying a value that does not commute; any dynamics of a gauge field (no action, no field equation); any derivation of a gauge symmetry from the premises.
 - **What the ends of record reach:** the circle's end on links drawn in modulators (row 5616), and the complex maps on rings (row 752). Rows 421 to 424, 490 and 541 are in the tree, but no end of record imports them.
 
 ## The chain
 
-Paper 5 sets out what a quantum theory has to supply, in five stages and a target. Each stage is a set of clauses, K1 to K5, and the target is the "far end": effects, states and the trace rule. The diagram shows how each stage stands in this repository. An arrow means "rests on". A dashed arrow is a reading, or holds only in the one world. A dashed line with no arrowhead joins things that the chain does not yet connect: the six inputs sit at the top, and the red box between them and K1 is the step that has not been done.
+Paper 5 sets out what a quantum theory has to supply, in five stages and a target. Each stage is a set of clauses, K1 to K5, and the target is the "far end": effects, states and the trace rule. The diagram shows how each stage stands in this repository. An arrow leads from what is used to what is shown. At the top is what is taken as given. Below it is the one example, where all five stages and the closing theorem are proved together. Then come the same stages for any fragment of the world, and the older tube-form world. A dashed arrow is a reading, or holds only for one site. A dashed line with no arrowhead marks a step that has not been done.
 
 **Go to a stage:** [K1 · K2](Boards/K1K2) · [K3 chain](Boards/K3Chain) · [K4](Boards/K4) · [K5 and the far end](Boards/Map) · [The calls](Boards/Calls)
 
 ```mermaid
 flowchart TD
-    IN["<b>The six inputs</b><br/>FOUNDATION_INPUTS 2026-12-21.3<br/>with the Laws of Form basement"]
-    K1["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K1 · the score</a></b><br/>a bilinear form on pairs of outcomes<br/><i>clauses 1–3</i>"]
-    K2["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K2 · the readout algebra</a></b><br/>words modulo a congruence:<br/>the algebra of observables<br/><i>clauses 4–12</i>"]
-    K3["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>K3 · the quarter turn</a></b><br/>a central J with J² = −1:<br/>the algebra is complex<br/><i>clauses 13–24</i>"]
-    K4["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4'>K4 · two systems together</a></b><br/>the tensor product, both factors<br/>sharing one i<br/><i>clauses 25–28</i>"]
-    K5["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>K5 · the Choi corner</a></b><br/>complete positivity, through<br/>the Choi–Jamiołkowski map<br/><i>clauses 29–32</i>"]
-    FEG["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The far end, for any fragment</a></b><br/>effects, states and the trace rule<br/>p = tr(ρE): the route through<br/>K4 and K5 is not typed"]
+    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>Two premises and one calculus</a></b><br/>B06 · record 193 · Laws of Form<br/>behind the chain's ends of record (BASIS 79)"]
 
-    WR["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4'>The world of record (W-04)</a></b><br/>the tube form is the world,<br/>derived on records 134–138"]
-    W["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4'>The tube-form world</a></b><br/>a cubic lattice with ℤ₄ gauge links,<br/>a quarter flux quantum through one<br/>plaquette in each 2×2 cell"]
-    K3C["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>The K3 chain</a></b><br/>from the re-entering mark<br/>to the complex unit"]
-    ASM["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The assembly theorem</a></b><br/>in the tube-form world, from the mark<br/>to the far end as ruled, at every<br/>situation, no open condition"]
-    FEW["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The far end, in the tube-form world</a></b><br/>effects, states and the trace rule<br/>p = tr(ρE): met"]
-    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>2 inputs and the calculus</a></b><br/>behind the chain's ends of record<br/>(BASIS 79)"]
-    HR["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>One fragment of held rings</a></b><br/>K1 to K5 each discharged there by ruling;<br/>now said of one example drawn in modulators, with<br/>Paper 5's six closing items together, and a<br/>share of whole bills in place of a chance"]
+    subgraph ONE["On one example, drawn in Spencer-Brown's modulators"]
+        direction LR
+        E1["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K1 · the score</a></b>"]
+        E2["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K2 · the readout<br/>algebra</a></b>"]
+        E3["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>K3 · the quarter<br/>turn</a></b>"]
+        E4["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4'>K4 · two members<br/>of one context</a></b>"]
+        E5["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>K5 · the Choi<br/>corner</a></b>"]
+        E6["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The closing theorem</a></b><br/>states, effects and processes, with<br/>the trace form as a share of whole bills"]
+        E1 --> E2 --> E3 --> E4 --> E5 --> E6
+    end
 
-    GAP["<b>The derivation from the six inputs</b><br/>not done: nothing in the chain<br/>is derived from the inputs yet"]
-    IN -.- GAP -.- K1
-    K1 --> K2 --> K3 --> K4 --> K5 --> FEG
-    K3C -. "for one site's algebra only" .-> K3
-    W --> ASM --> FEW
-    K3C -. "meet at the complex unit" .-> ASM
-    WR -. "picks this world" .-> W
-    CALLS --> WR
-    CALLS --> K3C
-    CALLS --> HR
-    HR -. "on this one fragment only" .-> K5
+    subgraph ANY["For any fragment of the world"]
+        direction LR
+        K1["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K1 · the score</a></b><br/>a bilinear form on<br/>pairs of outcomes"]
+        K2["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K1K2'>K2 · the readout<br/>algebra</a></b><br/>words modulo<br/>a congruence"]
+        K3["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>K3 · the quarter<br/>turn</a></b><br/>J² = −1, for one<br/>site's algebra"]
+        K4["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4'>K4 · two systems<br/>together</a></b><br/>the tensor product"]
+        K5["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>K5 · the Choi<br/>corner</a></b><br/>complete positivity"]
+        FEG["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The far end</a></b><br/>effects, states and<br/>the trace rule"]
+        K1 --> K2 --> K3 -.- K4 -.- K5 -.- FEG
+    end
+
+    subgraph TUBE["In the tube-form world, an older model"]
+        direction LR
+        WR["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4'>The world of record (W-04)</a></b><br/>on records 134–138"]
+        W["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K4'>The tube-form world</a></b><br/>a cubic lattice with<br/>ℤ₄ gauge links"]
+        K3C["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>The K3 chain</a></b><br/>from the re-entering mark<br/>to the complex unit"]
+        ASM["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The assembly theorem</a></b><br/>from the mark to the far end<br/>as ruled, at every situation"]
+        WR -. "picks this world" .-> W --> ASM
+        K3C -. "meet at the complex unit" .-> ASM
+    end
+
+    BORN["<b>Probability</b><br/>that an answer comes with a chance,<br/>and that its chance is its share"]
+
+    CALLS --> ONE
+    ONE -.- |"not done"| BORN
+    ONE -.- |"not done: from the one example<br/>to any fragment"| ANY
+    ANY ~~~ TUBE
 
     classDef proved fill:#d9f2d9,stroke:#2e7d32,stroke-width:2px,color:#0b2e0b;
     classDef onrulings fill:#d6e6fb,stroke:#1f5fa8,stroke-width:2px,color:#0b1f3a;
     classDef rulings fill:#fff3c4,stroke:#b38600,stroke-width:2px,color:#3a2e00;
     classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
-    classDef target fill:#ffffff,stroke:#666,stroke-width:2px,stroke-dasharray:5 4,color:#222;
-    classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
-    class K1,K2,K3,W,ASM,FEW proved;
-    class K3C,WR,HR onrulings;
+    class K1,K2,K3,W,ASM proved;
+    class E1,E2,E3,E4,E5,E6,K3C,WR onrulings;
     class CALLS rulings;
-    class K4,K5,GAP,FEG open;
-    class IN inputs;
-    subgraph KEY["Key"]
-        direction LR
-        k1["Proved in Lean"]:::proved
-        k2["Proved on the author's rulings"]:::onrulings
-        k3["Rulings, readings, inputs taken as given"]:::rulings
-        k4["Not yet typed"]:::open
-        k6["The six inputs"]:::inputs
-    end
-    KEY ~~~ IN
+    class K4,K5,FEG,BORN open;
 ```
 
 **Go to a stage:** [K1 · K2](Boards/K1K2) · [K3 chain](Boards/K3Chain) · [K4](Boards/K4) · [K5 and the far end](Boards/Map) · [The calls](Boards/Calls)
@@ -127,11 +128,10 @@ flowchart TD
 | 🟦 | blue | **Proved in Lean, standing on the author's rulings**: the proof is complete, but what it shows holds because of rulings and readings the count behind the ends lists. |
 | 🟨 | yellow | **The author's rulings, readings and inputs**, taken as given. These are what the chain stands on. |
 | 🟥 | red | **Not yet done**: not typed in Lean for an arbitrary fragment, or not derived. |
-| 🟪 | purple | **The six inputs** (FOUNDATION_INPUTS). Nothing in the chain is derived from them yet. |
 
 The same colours mean the same thing on every page.
 
-**Read it this way.** On the left is Paper 5's chain for an arbitrary fragment of the world. K1, K2 and K3 are proved, K3 for one site's algebra. K4, K5 and the route to the far end are not typed for an arbitrary fragment. On the author's rulings, the Calls board carries twenty ends of record. The main ones are K1 to K5 and Paper 5's six closing items, proved together on one example drawn in Spencer-Brown's modulators, with a share of whole bills in place of an outcome probability. Beside them stand the far end on the occupant's fragment on n rings, and older ends on tallies. The older K4 end on two Gaussian numbers per heading was retired on 23 December, and the older K5 end is restated on two held rings. On the right is the tube-form world. There every stage is met, and the assembly theorem reaches the far end with no open condition; those are complete proofs about that one model. That this model is the world of record (W-04) stands on the author's records 134 to 138. Each part of the chain has a page, in the same format: a diagram, then theorem cards with every symbol defined. The pages are [K1 and K2](Boards/K1K2), [the K3 chain](Boards/K3Chain), [K4](Boards/K4), [the map to the far end](Boards/Map) and [the calls](Boards/Calls).
+**Read it this way.** The second band is Paper 5's chain for an arbitrary fragment of the world. K1, K2 and K3 are proved, K3 for one site's algebra. K4, K5 and the route to the far end are not typed for an arbitrary fragment. On the author's rulings, the Calls board carries twenty ends of record. The main ones are K1 to K5 and Paper 5's six closing items, proved together on one example drawn in Spencer-Brown's modulators, with a share of whole bills in place of an outcome probability. Beside them stand the far end on the occupant's fragment on n rings, and older ends on tallies. The older K4 end on two Gaussian numbers per heading was retired on 23 December, and the older K5 end is restated on two held rings. The third band is the tube-form world, an older model. There every stage is met, and the assembly theorem reaches the far end with no open condition; those are complete proofs about that one model. That this model is the world of record (W-04) stands on the author's records 134 to 138. Each part of the chain has a page, in the same format: a diagram, then theorem cards with every symbol defined. The pages are [K1 and K2](Boards/K1K2), [the K3 chain](Boards/K3Chain), [K4](Boards/K4), [the map to the far end](Boards/Map) and [the calls](Boards/Calls).
 
 ## Layout
 
