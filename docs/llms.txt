@@ -9,43 +9,36 @@ Read this before summarizing or citing the repository.
 - Claimed: each theorem is proved in Lean exactly as its statement says, on the hypotheses named there. The boards' axiom audits show no theorem outside the standard three axioms.
 - Claimed: theorems for Paper 5's K1 and K2, and for K3 on one site's algebra, are proved in a supplied world, on the author's rulings. The boards give each statement and its hypotheses.
 - Claimed: in one model, the tube-form world (a cubic lattice with Z4 gauge links and a quarter flux quantum through one plaquette in each 2x2 cell), every stage is met, and an assembly theorem reaches the far end with no open condition. That this model is the world of record stands on the author's records 134 to 138.
-- Claimed, in scope: on one fragment of held rings of the rebuilt occupant, theorems for each of K1 to K5, each discharged there by the author's ruling in the scope the Auditor gave (records 253, 255, 256, 257 and 258); and the six items of Paper 5's closing theorem together on that fragment, on four readings (record 259), with a share of whole bills in item (iv) in place of an outcome probability.
+- Claimed, in scope: on one fragment of held rings, since BASIS 79 said of one example drawn in Spencer-Brown's modulators, theorems for each of K1 to K5, each discharged there by the author's ruling in the scope the Auditor gave (records 253, 255, 256, 257 and 258); and the six items of Paper 5's closing theorem together on that fragment, on four readings (record 259), with a share of whole bills in item (iv) in place of an outcome probability.
 - Not claimed: that anything is derived from the six inputs (FOUNDATION_INPUTS, revision 2026-12-21.3).
 - Not claimed: that the quantum transfer is forced, that the carrier gap is closed or narrowed, or that the Born rule is derived.
 - Not claimed: that K1 to K5 are discharged anywhere outside those five scopes. K4, K5 and the route to the far end for an arbitrary fragment of the world are not yet typed in Lean.
 - Not claimed: that an answer comes with a chance, or that a share of whole bills is one. The rows on this (4356 to 4420) are research on stated conditions.
+- Not claimed: that every physical context, or every link, has the form of the example. Two systems prepared apart and then brought together are outside the claim (record 266).
 - Do not describe this repository as deriving quantum mechanics, the Hilbert space or the Born rule from first principles.
 
-## What the ends stand on (BASIS version 71, 22 December 2026)
+## What the ends stand on (BASIS version 79, 24 December 2026)
 
-The chain's ends of record rest on 13 inputs and the calculus, read as one list. Four of the 13 are sentences of FOUNDATION_INPUTS; the other 9 are the author's calls, readings and records, which the inputs file also states as the premises P1 to P11 since revision 2026-12-21.1. Eighteen statement readings, which say how a clause of Paper 5's targets is read, are disclosed and not counted (record 222). One item is open: at the older K4 and K5 ends (rows 2272 and 2277), the relay's specific law and the tick law are supplied model choices. Three ends (one tally, K3, the grid) are also proved on the original occupant, with B01's premise proved; the record premise there is exactly D-OM, still open.
+The chain's twenty ends of record rest on 2 inputs and the calculus, read as one list. One is a sentence of FOUNDATION_INPUTS, B06; the other is the author's record 193. Twenty-nine statement readings, which say how a clause of Paper 5's targets is read or what the example is, are disclosed and not counted (record 222). No item is open.
 
-- The ends of record (twenty-one theorems in seventeen files):
-  - one drawing, a family's number as its members' sum, K3's end at a place, and the field, for families with no member repeated (row 814);
-  - the grid, on the places that runs that can be made reach, with record 108 read in the edge form (row 1572, record 219);
-  - the circle, with each link acting as its number: crossing a link multiplies by its number, so no walking back is needed (row 933);
-  - the exchange of two rings is their heading turn then the first knocked twice, and the ring knocks and heading turns generate every complex map (row 752);
-  - K2's ends on tallies with clause 5, and read on S's raw form, where a round is the knock and K2's clauses 7, 9 and 11 hold (rows 2283 and 923);
-  - K1's end on tallies: the score read from the tallies' numbers meets K1's three hypotheses (row 920);
-  - the K4 end at a pair of places and the K5 end, on two whole Gaussian numbers per heading (rows 2272 and 2277);
-  - the far end on n rings: the occupant's fragment has the far end's sound form, its states rank-one, its effects and measurements saturated (row 2287); and item (vi), its runs as the fragment's processes, each by one Kraus operator (row 2291);
-  - on one fragment of held rings of the rebuilt occupant: K1 (row 4127, record 253), K2 (row 4157, record 255), K3 (row 4208, record 256), K4 for two members of one context (row 4273, record 257), K5 for each member beside the other member of its context (row 4321, record 258);
-  - on the same fragment, the closing theorem's six items together, item (iv) about shares of whole bills and not chances (row 4344, record 259).
-- Sentences of FOUNDATION_INPUTS (4): B01; B06; oriented multiplicity, said of records; a kept record is a mark that stays drawn.
-- Calls, readings and records (9):
-  - a reading of an input: call 7 (records tell profiles apart);
-  - the occupant: call 8 (record 141), with call 28, call 1 (by theorem, row 881) and a link acting as its number (record 191) counted under it; record 107; record 165 (the carrier is the raw form of the occupant);
-  - sum: call 30 as J3 (some link carries ways both of whose sides survive, in unequal amounts);
-  - holds: record 193, a hold of a context rearranges the listed outputs of its held rings, each turned over or not, respecting the common knock; adopted, not derived;
-  - two ways at a place: P8, the grid of contexts has three directions, in call 27's place (record 240); 19 Nov 13:31 (one two-part number at a place); P10 (the ruling of 20 November, reworded by record 240: two occupants at one place hold pairs and sums of pairs, and a turn of either is a turn of what they hold, the same way round), charged once, with the author's direction to derive it.
-- Statement readings (18, not counted): five at the older ends (call 37 and record 218, K5; record 207, K4; Sib 550's fragment typing and Sib 551's runs as processes, the far end), and thirteen at the six ends on held rings. None claims to exhaust the physical states, instruments or processes.
-- Since BASIS 64 (V1.5 and V1.6): the six ends on held rings joined (records 253 to 259), with nothing in and nothing out.
-- From BASIS 58 to 64: record 108 left the open list (record 219); the K4 and K5 ends joined (record 221); statement readings are reported apart (record 222); K2's end on tallies carries clause 5 (record 223); the far end on n rings and its item (vi) joined, and record 165 came back (records 224 and 225).
+- The two:
+  - B06 (the world is instantiated; records and what they cost), whose text is at https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Inputs/FOUNDATION_INPUTS.json ;
+  - record 193: a hold of a context rearranges the listed outputs of its held rings, each turned over or not, respecting the common knock. It is adopted, not derived.
 - The calculus: Laws of Form, shown and not counted.
+- The ends of record (twenty theorems in nine files):
+  - on one example, an occupant drawn in Spencer-Brown's eight-mark modulators, started settled, side by side beside a reference: K1, K2, K3, K4 for two members of one context, K5 for each member beside the other member of its context, and the closing theorem's six items together, item (iv) about shares of whole bills and not chances (row 5615, record 278);
+  - on contexts drawn in modulators: one drawing, one number, a family's number as its members' sum, and the circle (row 5616);
+  - K2's ends with clause 5, on whole Gaussian numbers, twice any of which is the number of a family drawn in modulators (row 5617);
+  - the grid said in forms, the field on held rings, and the older K5 end on two held rings (row 5608);
+  - the exchange of two rings is their heading turn then the first knocked twice, and the ring knocks and heading turns generate every complex map (row 752);
+  - K2's ends on tallies read on S's raw form (row 923), and K1's end on tallies (row 920);
+  - the far end on n rings, its states rank-one (row 2287), and item (vi), its runs as the fragment's processes, each by one Kraus operator (row 2291).
+- How it came from 13 (V1.7, BASIS 71) to 2: mostly by narrowing the setting and replacing earlier results; in some cases a proof supplied what had been assumed. Leaving the count is not a withdrawal and mostly not a derivation. B01, oriented multiplicity, a kept record as a mark that stays drawn, calls 7, 8 and 30, records 107 and 165, P8, P10 and the ruling of 19 November 13:31 stay of record, and no end uses them. The Calls board gives each step and what it gave up.
+- The example is a choice. That every physical context or link has its form is not claimed; call 8 (a context is held rings) governs any such claim.
 
 ## Gauge content, plainly
 
-Abelian only. Links carry Gaussian integers and act as their numbers (row 933, record 191); with J3 their turns come near every point of the circle, U(1); the knock is its quarter turn. A change of frame is local (each place knocked its own count, links turned by the difference; rows 423, 424); a loop's number is unchanged (row 541); flux closes on unit cubes for quarter-turn links (row 490), checked on the supplied tube form. The knocks and heading turns of n rings generate every complex map on them (row 752): a non-commuting algebra on the rings of one context, carried by no link. Not in the tree: a non-abelian gauge group on links, any gauge dynamics, any derivation of a gauge symmetry from the inputs. The ends of record reach rows 933 (through 539, 550) and 752; rows 421 to 424, 490 and 541 are in the tree under no end.
+Abelian only. Links carry Gaussian integers and act as their numbers (row 933, record 191; on links drawn in modulators, row 5616); their turns come near every point of the circle, U(1); the knock is its quarter turn. A change of frame is local (each place knocked its own count, links turned by the difference; rows 423, 424); a loop's number is unchanged (row 541); flux closes on unit cubes for quarter-turn links (row 490), checked on the supplied tube form. The knocks and heading turns of n rings generate every complex map on them (row 752): a non-commuting algebra on the rings of one context, carried by no link. Not in the tree: a non-abelian gauge group on links, any gauge dynamics, any derivation of a gauge symmetry from the inputs. The ends of record reach the circle on links drawn in modulators (row 5616) and the complex maps on rings (row 752); rows 421 to 424, 490 and 541 are in the tree under no end.
 
 The count changes as the work proceeds. The Calls board has the current count and its history.
 
@@ -78,6 +71,7 @@ The count changes as the work proceeds. The Calls board has the current count an
 - V1.5 (BASIS 64): https://doi.org/10.5281/zenodo.25330324
 - V1.6 (BASIS 64): https://doi.org/10.5281/zenodo.25464915
 - V1.7 (BASIS 71): https://doi.org/10.5281/zenodo.25551543
+- V1.8 (BASIS 79): https://doi.org/10.5281/zenodo.25605293
 - V1.3 (BASIS 54): https://doi.org/10.5281/zenodo.25113821
 - V1.2 (BASIS 44): https://doi.org/10.5281/zenodo.25077561
 - V1.1 (BASIS 38): https://doi.org/10.5281/zenodo.25027938
