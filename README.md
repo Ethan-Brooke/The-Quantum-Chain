@@ -31,7 +31,7 @@ The chain follows Paper 5 of the Admissibility Physics Framework (APF), which se
 4. A hold of a context rearranges the outputs of its held rings, each turned over or not (record 193).
 5. The carrier is the raw form of the occupant (record 165).
 
-The calculus is Spencer-Brown's *Laws of Form*. It is the language the premises are written in, and it is shown beside the count and not counted. Counts of four and of three are being prepared and are not yet of record.
+The calculus is Spencer-Brown's *Laws of Form*. It is the language the premises are written in, and it is shown beside the count and not counted. A count of four is prepared and with the Auditor (BASIS 77), and is not yet of record.
 
 ### What is not shown
 
@@ -40,7 +40,7 @@ The chain is not yet a derivation of quantum mechanics, and this page should not
 - **Probability.** The closing theorem gives the trace rule's form as a share of whole bills: what a question is paid, out of what all its answers are paid. That an answer comes with a chance, and that its chance is its share, is not proved. **The Born rule is not derived.**
 - **Generality.** The proofs are of one fragment of held rings. Paper 5's stages for an arbitrary fragment of the world, and its closing theorem from its own premises, are not proved.
 - **Systems prepared apart.** "Two systems" here are two members of one context. Two things prepared separately and then brought together are outside the claim.
-- **The premises, and how the count fell.** Three of the five are the author's rulings, recorded with his words and the time. The count fell by narrowing what the ends say, not by deriving what left: each older end was retired or replaced by one that claims less and needs less. Twenty-five further readings say how a clause of Paper 5 is taken on this fragment. They are disclosed with the count, audited for faithfulness, and not counted.
+- **The premises, and how the count fell.** Three of the five are the author's rulings, recorded with his words and the time. The count fell mostly by narrowing what the ends say: an older end was retired, or replaced by one that claims less and needs less. One item is different. Call 7, "objects no record tells apart are one", left because the three ends that used it are now proved on held rings, in a narrower scope. Twenty-five further readings say how a clause of Paper 5 is taken on this fragment. They are disclosed with the count, audited for faithfulness, and not counted.
 
 ## Status, read before anything else
 
