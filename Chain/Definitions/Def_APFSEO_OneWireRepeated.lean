@@ -1,0 +1,68 @@
+/-
+name: APFSEO_OneWireRepeated
+title: One wire repeated
+inputs_revision: 2026-12-21.3
+mathlib_rev: 0df444a360eaa60ab8c11dca51a86af692955474
+source: APF SEO, "Does a crossing have to wait for the previous one to finish?" (Closet apf-seo/mobius-completion-20261222), 22 December 2026; research, carried under record 196 and
+ on the author's word to the builder of 23 December, 13:15, "Put the seo studies on the tree, it's ok if they are public". Definitions are placed apart
+ from theorems. No statement is changed.
+status: definitions only.
+statement: in words.
+ Defined here: repeatWire. No step number is given to it.
+note: Definitions of the research file named in the source line, unchanged. No lane. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived.
+This row discharges no obligation. K1 to K5 are discharged only in the scopes of records 253, 255, 256, 257 and 258.
+The closing theorem is an end only in the scope of record 259.
+-/
+import Definitions.Def_APFSEO_AWireThatFindsOutWhetherARingIsSettledAndThenCrossesOrGoesARound
+import Definitions.Def_APFSEO_TheListOfTwelveMovesWithTwoEarlyCrossings
+import Theorems.Thm_APFSEO_One_wire_that_reads_five_cells_of_each_ring_and_then_either_crosses_or_goes_a_round_makes_both_rings_take_a_knock_in_every_five_uses_with_no_count_given
+import Theorems.Thm_APFSEO_After_a_paid_service_a_list_of_twelve_free_wires_that_crosses_the_second_rings_input_early_takes_it_one_quarter_turn_back_and_at_that_crossing_the_next_change_is_not_fixed
+
+set_option autoImplicit false
+
+namespace CompletionStudy
+
+open LawsOfForm APFPaper1.Continuation APFOne
+
+open APFMark.Inside (Wire twoModulators runWire sideAt readsCell firstOf secondOf knockSecondWire)
+
+open APFOne.OccupiedFlight (charge charge_append)
+
+open Seeker.Domain089 (context89 afterService89 serveThenSettle89)
+
+open Seeker.Dispatch (Room keys)
+
+open Seeker.Contact (Memory)
+
+open APFPaper5.K1.SideAndRing (held)
+
+open APFOne.TurnWriter
+
+open APFOne.FirstPairRecord (start)
+
+open APFOne.TicksBeforePair (site)
+
+open Seeker.Pair083 (named83)
+
+open Seeker.Price086 (bill86)
+
+open Seeker.Knock132 Seeker.Sheet222 Seeker.Self232 Seeker.Keep233 Seeker.Meet317
+
+open APFBuilder.OccupantRebuilt (ringsOf ofMarks)
+
+open RawRotation (PairState)
+
+open WireCheck (tracks raw raw_out)
+
+open ReentryStudy OwnMotion ServedStudy
+
+open APFPaper5.K1.SideAndRing (knock)
+
+open APFOne.TheFamilyOnTheRing (a_held_ring_knocked_is_held_and_its_two_outputs_turn_a_quarter)
+
+variable {C : NNReal} {hr : Respects C} {x s : Room} {w : Local}
+
+/-- Repeat a single state-dependent wire. No step index is fed to either ring. -/
+def repeatWire (n : ℕ) := List.replicate n chooseBoth
+
+end CompletionStudy

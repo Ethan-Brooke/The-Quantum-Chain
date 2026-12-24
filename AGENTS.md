@@ -16,6 +16,7 @@ The Lean 4 tree of the quantum chain of the Admissibility Physics Framework (APF
    - nothing is derived from the six inputs (FOUNDATION_INPUTS);
    - no claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived;
    - K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings; no claim is made of them for an arbitrary fragment;
+   - since BASIS 79 those ends are said of one example, drawn in Spencer-Brown's modulators (record 278); no claim that every context or link has that form;
    - the closing theorem's item (iv) is about shares of whole bills; no claim that a share is a chance.
 
    A theorem's scope is what its header's `statement` says, on the hypotheses named there. Do not generalize it.

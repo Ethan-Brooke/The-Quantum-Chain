@@ -1,21 +1,21 @@
 /-
 Board Calls: imports the end modules of this whiteboard. `lake build Boards.Calls.Board` builds exactly its chain.
-The ends of record at the builder's BASIS version 71 (22 December 2026), twenty-one theorems in seventeen files: row 814 (four
-ends on families with no member repeated: one drawing, the members' sum, K3's end at a place, and the field), row 1572
-(the grid's end with an edge, record 219), row 933 (the circle's end with each link acting as its number, record 191),
-row 752 (the exchange of two rings is their heading turn then the first knocked twice, and the knocks and heading turns
-generate every complex map), row 2283 (K2's ends on tallies with clause 5, record 223), row 923 (K2's ends read on S's
-raw form), row 920 (K1's end on tallies), rows 2272 and 2277 (the K4 and K5 ends on two whole Gaussian numbers per
-heading, record 221), row 2287 (the far end on n rings, record 224), row 2291 (item (vi) on n rings, record 225), and,
-on one fragment of held rings of the rebuilt occupant, rows 4127, 4157, 4208, 4273 and 4321 (K1 to K5, records 253 and
-255 to 258) and row 4344 (the closing theorem, with a share of whole bills in item (iv), record 259).
-With them, kept as entries, the ends of earlier BASIS versions they replace and the forms they stand beside: row 877
-(the grid without ruling A), row 918 (K2's ends on tallies), row 880 (the circle with the knock respected and walking
-back the mirror), rows 745 to 751 (K2's readout on n rings), row 562 (one tally and K3's end in the installed sentence's
-own scope), row 528 (the members' sum), row 561 (the field without call 26), row 529 (the grid on the places the runs
-reach), row 550 (the circle under record 143), row 559 (K2 under record 145) and row 532 (K2 in the scope of 16
-November 19:24); row 530 (worlds and need); rows 538 and 540 (one tally, K3 and the grid on the original occupant); row
-541 (gauge: loops and frames); row 542 (a family is a superposition); and row 881 (call 1 by theorem, record 178).
+The ends of record at the builder's BASIS version 79 (24 December 2026), twenty theorems in nine files: row 5615 (K1 to
+K5 and the closing theorem on the occupant drawn in Spencer-Brown's modulators, record 278), row 5616 (one drawing, one
+number, a family's number as its members' sum, and the circle, on contexts drawn in modulators), row 5617 (K2's ends with
+clause 5, on numbers of families drawn in modulators), row 5608 (the grid in forms, the field on held rings, and the older
+K5 end on two held rings), row 752 (the exchange of two rings is their heading turn then the first knocked twice, and the
+knocks and heading turns generate every complex map), row 923 (K2's ends read on S's raw form), row 920 (K1's end on
+tallies), and rows 2287 and 2291 (the far end on n rings, and its item (vi)).
+With them, kept as entries, the ends of earlier BASIS versions they replace and the forms they stand beside. Of BASIS 72
+to 78: rows 5401, 5449, 5497, 5520, 5521, 5579, 5581, 5603, 5606, 5607 and 5609. Of BASIS 71 and before: rows 814, 1572,
+933, 2283, 2272 and 2277, and on held rings rows 4127, 4157, 4208, 4273, 4321 and 4344; row 877 (the grid without ruling
+A), row 918 (K2's ends on tallies), row 880 (the circle with the knock respected and walking back the mirror), rows 745 to
+751 (K2's readout on n rings), row 562 (one tally and K3's end in the installed sentence's own scope), row 528 (the
+members' sum), row 561 (the field without call 26), row 529 (the grid on the places the runs reach), row 550 (the circle
+under record 143), row 559 (K2 under record 145) and row 532 (K2 in the scope of 16 November 19:24); row 530 (worlds and
+need); rows 538 and 540 (one tally, K3 and the grid on the original occupant); row 541 (gauge: loops and frames); row 542
+(a family is a superposition); and row 881 (call 1 by theorem, record 178).
 See README.md in this folder for the files and their sha256.
 -/
 import Theorems.Thm_APFOccupant_the_ends_at_a_place_and_at_the_field_hold_for_contexts_of_any_number_of_held_rings_so_no_end_needs_two
@@ -58,3 +58,18 @@ import Theorems.Thm_APFSib_K3_with_the_circle_exact_on_the_rebuilt_occupant_the_
 import Theorems.Thm_APFSib_K4_on_the_rebuilt_occupant_its_four_clauses_together_for_two_members_of_one_context_of_held_rings_read_against_ring_0
 import Theorems.Thm_APFSib_K5_on_the_rebuilt_occupant_its_four_clauses_together_for_every_event_of_the_fragment_on_a_member_beside_a_reference_of_the_occupants_own_rings
 import Theorems.Thm_APFSib_the_closing_theorem_on_the_rebuilt_occupant_Paper_5s_six_items_together_on_members_of_every_number_of_rings_with_the_share_of_whole_bills_as_the_trace_rule
+import Theorems.Thm_APFBuilder_On_held_rings_the_ends_of_the_circle_and_the_field_and_the_older_K5_end_hold_with_no_premise_on_links_or_places_or_axes_and_three_questions_settle_what_two_rings_hold
+import Theorems.Thm_APFBuilder_On_the_questions_that_may_be_asked_families_of_one_number_are_one_object_the_places_runs_of_hops_reach_on_held_rings_are_the_grid_and_none_is_paid_less_than_nought
+import Theorems.Thm_APFBuilder_K2_to_K5_and_the_closing_theorem_are_proved_on_the_rebuilt_occupant_with_the_rule_for_what_follows_a_kept_record_left_open_and_the_five_on_the_tree_are_had_from_them
+import Theorems.Thm_APFBuilder_With_each_mark_by_a_side_of_its_own_and_sides_unnamed_two_families_are_one_form_exactly_when_all_questions_are_paid_alike_so_one_drawing_one_number_and_the_grid_follow
+import Theorems.Thm_APFBuilder_K3_with_the_circle_exact_holds_with_its_same_object_said_in_forms_a_run_walked_back_and_all_rings_knocked_once_being_one_form_with_the_start_by_the_algebra_of_the_mark
+import Theorems.Thm_APFBuilder_K1_on_every_occupant_of_B06_in_held_rings_said_of_the_forms_the_rings_draw_holds_with_no_premise_about_objects_two_states_being_one_object_just_when_their_forms_are_one
+import Theorems.Thm_APFBuilder_The_carrier_Paper_5_builds_from_K1s_score_alone_is_made_of_raw_forms_of_the_occupant_and_is_all_the_vectors_each_form_tells_its_whole_paid_future_and_K2_is_said_on_it
+import Theorems.Thm_APFBuilder_With_the_added_up_score_K1_holds_on_every_occupant_of_B06_in_held_rings_said_of_the_forms_the_rings_draw_and_families_are_told_by_their_joint_counts
+import Theorems.Thm_APFBuilder_With_the_added_up_score_K2_K4_K5_and_the_closing_theorem_hold_with_the_rule_for_what_follows_a_kept_record_left_open
+import Theorems.Thm_APFBuilder_With_the_added_up_score_K3_holds_in_forms_with_the_circle_exact_and_at_any_numbers_the_two_ended_score_is_the_bills_and_no_more
+import Theorems.Thm_APFBuilder_With_the_added_up_score_one_drawing_one_number_and_the_grid_hold_in_forms_and_so_do_the_fields_end_and_the_older_K5_end_on_two_held_rings
+import Theorems.Thm_APFBuilder_With_the_added_up_score_Paper_5s_carrier_is_made_of_the_occupants_raw_forms_and_K2_holds_with_that_carrier_said_and_with_families_said_in_forms
+import Theorems.Thm_APFSib_K1_to_K5_and_the_closing_theorem_hold_on_the_occupant_whose_rings_are_Spencer_Browns_modulators_started_settled_side_by_side
+import Theorems.Thm_APFSib_One_drawing_one_number_a_familys_number_and_the_circles_end_are_said_of_contexts_drawn_in_modulators
+import Theorems.Thm_APFSib_The_K2_ends_on_whole_Gaussian_numbers_and_twice_any_of_them_is_the_number_of_a_family_drawn_in_modulators

@@ -2,30 +2,28 @@
 
 Every proof in this repository is complete, but the chain's **ends** rest on premises. Some are inputs. The rest are the author's rulings and readings, each recorded with its time and its words. This page lists the ones that stand behind the chain's ends of record now, grouped by what they are about, and records which have left. An item leaves when a theorem under the same end supplies it, when it is a repeat of another item, or when no file under the ends uses it.
 
-> **Status.** At the builder's BASIS version 78 (23 December 2026, after release V1.7), **3 inputs and the calculus** stand behind the chain's twenty ends of record: call 8 (a context is held rings), record 193 (what a hold of a context does), and B06. At release V1.7, one day earlier, the number was 13. Ten items left on 23 December. The count fell mostly by narrowing the setting and replacing earlier results; in some cases a proof supplied what had been assumed. Each step was made in a scope the Auditor gave and the author approved, and each count became of record only when the Auditor had verified it (records 266 to 269, 272, 274 and 276; BASIS 72 to 78). The calculus, Laws of Form, is shown and not counted. Twenty-eight statement readings are disclosed and not counted (record 222). No item is open. Shown and not counted: the grid end's two domain premises. **Leaving the count is not a withdrawal, and mostly not a derivation.** Every sentence that left stays installed in FOUNDATION_INPUTS (revision 2026-12-21.3) and stays of record as the author's ruling; no end leans on it. B01 in particular is not derived. A further swap, on call 8, is in preparation (record 278) and changes no count until the Auditor has verified it. **The files of the new ends (rows 5401 and 5603 to 5609) are on the [`master-ledger`](https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/master-ledger) branch.** This page's `Board.lean`, file list and audit are V1.7's until the next release carries the tree. The section "Since V1.7" gives each step and what it gave up; the sections after it are as released in V1.7.
+> **Status.** At the builder's BASIS version 79 (24 December 2026, release V1.8), **2 inputs and the calculus** stand behind the chain's twenty ends of record: B06, and record 193 (what a hold of a context does). At release V1.7, two days earlier, the number was 13. Eleven items left on 23 and 24 December. The count fell mostly by narrowing the setting and replacing earlier results; in some cases a proof supplied what had been assumed. Each step was made in a scope the Auditor gave and the author approved, and each count became of record only when the Auditor had verified it (records 266 to 269, 272, 274, 276 and 278; BASIS 72 to 79). The calculus, Laws of Form, is shown and not counted. Twenty-nine statement readings are disclosed and not counted (record 222). No item is open. Shown and not counted: the grid end's two domain premises. **Leaving the count is not a withdrawal, and mostly not a derivation.** Every item that left stays of record as the author's ruling or as an installed sentence of FOUNDATION_INPUTS (revision 2026-12-21.3); no end leans on it. B01 in particular is not derived. **The last to leave is call 8, "a context is held rings".** Eleven of the ends are now said of one example that is built, drawn in Spencer-Brown's modulators, where it is proved, and not of every context. The section "Since V1.7" gives each step and what it gave up. The sections before it are as released in V1.7.
 
 ## The chain on this page
 
 ```mermaid
 flowchart TD
     G1["<b>Input</b> · 1<br/>B06: the world is instantiated;<br/>records and what they cost<br/>(FOUNDATION_INPUTS)"]
-    G3["<b>The occupant</b> · 1<br/>call 8 (record 141): a context is held rings,<br/>read as the number of its ways"]
-    G6["<b>Holds</b> · 1<br/>record 193: a hold of a context rearranges<br/>the listed outputs of its held rings,<br/>each turned over or not (C1)"]
+    G6["<b>Holds</b> · 1<br/>record 193: a hold of a context rearranges<br/>the listed outputs of its held rings, each turned<br/>over or not, and respects the common knock (C1)"]
     CALC["<b>The calculus</b><br/>Laws of Form: shown, not counted"]
-    READ["<b>Statement readings</b> · 28, disclosed, not counted"]
-    LEFT["<b>Left the count on 23 December</b> · 10<br/>P10 and P8 (record 266); record 107, call 30 and<br/>the 19 Nov 13:31 ruling (267); call 7 (268);<br/>a kept record stays drawn (269); B01 (272);<br/>record 165 (274); oriented multiplicity (276)"]
-    subgraph ENDS["The chain's twenty ends of record, BASIS 78"]
-        E8["<b>On one fragment of held rings:</b> K1, said of the forms (row 5603);<br/>K2, with its carrier said (row 5609); K3, in forms (row 5607);<br/>K4 and K5, with the rule for a kept record left open (row 5606)"]
-        E9["the closing theorem's six items together on it, item (iv)<br/>as a share of whole bills, not a chance (row 5606)"]
-        E1["one drawing, one number and the grid, said in forms (row 5608);<br/>the members' sum (row 814)"]
-        E2["the field (row 5608) and the circle (row 5401) on held rings,<br/>with no premise on links, places or axes"]
+    READ["<b>Statement readings</b> · 29, disclosed, not counted"]
+    LEFT["<b>Left the count on 23 and 24 December</b> · 11<br/>P10 and P8 (record 266); record 107, call 30 and<br/>the 19 Nov 13:31 ruling (267); call 7 (268);<br/>a kept record stays drawn (269); B01 (272);<br/>record 165 (274); oriented multiplicity (276);<br/>call 8 (278)"]
+    subgraph ENDS["The chain's twenty ends of record, BASIS 79"]
+        E8["<b>On one example, drawn in modulators:</b><br/>K1, K2, K3, K4 and K5 (row 5615)"]
+        E9["the closing theorem's six items together on it, item (iv)<br/>as a share of whole bills, not a chance (row 5615)"]
+        E1["on contexts drawn in modulators: one drawing, one number,<br/>the members' sum, and the circle (row 5616)"]
+        E2["the grid, said in forms, and the field,<br/>on held rings (row 5608)"]
         E4["two rings exchanged by a heading turn and two knocks;<br/>knocks and heading turns give every complex map (row 752)"]
-        E5["K1's and K2's ends on tallies, K2's with clause 5<br/>(rows 2283, 923, 920)"]
+        E5["K1's and K2's ends on tallies (rows 920 and 923), and K2's<br/>with clause 5, on numbers of drawn families (row 5617)"]
         E6["the older K5 end, on two held rings (row 5608)"]
         E7["the far end on n rings, and item (vi): the runs<br/>as the fragment's processes (rows 2287, 2291)"]
     end
     G1 --> ENDS
-    G3 --> ENDS
     G6 --> ENDS
     CALC --> ENDS
     READ -.- ENDS
@@ -37,7 +35,7 @@ flowchart TD
     classDef open fill:#fbd9d9,stroke:#b3261e,stroke-width:2px,color:#3a0b0b;
     classDef inputs fill:#eadcf8,stroke:#6a3fa0,stroke-width:2px,color:#24123a;
     class E1,E2,E4,E5,E6,E7,E8,E9 onrulings;
-    class G3,G6,READ rulings;
+    class G6,READ rulings;
     class G1,CALC inputs;
     class LEFT open;
     subgraph KEY["Key"]
@@ -51,9 +49,9 @@ flowchart TD
     KEY ~~~ G1
 ```
 
-The four ends of row 814 are asked of families with no member repeated; with every family in scope they are the earlier ends of rows 562 and 528, and none of them needs call 24. The grid's end is row 1572's statement 1 (records 219 and 220): B01, the sentence at runs and record 108's condition are said only of runs that can be made, and the condition is read in the edge form, so record 108 is off the open list. Row 877's end, with its all-runs scope, stays in the tree. The circle's end (row 933) has each link act as its number, call 8's own reading (record 191): crossing a link multiplies by its number, so the end needs no walking back. Under record 193, the exchange of two rings is their heading turn then the first knocked twice, and the ring knocks and heading turns generate every complex map (row 752). K1's and K2's ends of record are stated on tallies over the Gaussian integers (record 183a): K2's ends with clause 5 (row 2283, in row 918's place, record 223), and read on S's raw form (row 923); K1's score, read from the tallies' numbers, meets K1's three hypotheses (row 920). The K4 and K5 ends are stated on two whole Gaussian numbers per heading (rows 2272 and 2277, record 221). They bring in call 27, 19 Nov 13:31 and the 00:55 ruling, the last charged once, at the pairing, with the author's direction to derive it. The far end on n rings (row 2287, record 224): the occupant's fragment on n rings has the far end's sound form, by clause 11 and trace duality, with its effects and measurements saturated. Its states are rank-one, so state saturation holds only at one ring. Item (vi) (row 2291, record 225) adds the occupant's runs as the fragment's processes, each acting by one Kraus operator. These two ends bring record 165 back, through the n-ring readout layer. The readout ends on n rings (rows 745 to 751) stay in the tree.
+**The ends as they stood at V1.7.** The four ends of row 814 are asked of families with no member repeated; with every family in scope they are the earlier ends of rows 562 and 528, and none of them needs call 24. The grid's end is row 1572's statement 1 (records 219 and 220): B01, the sentence at runs and record 108's condition are said only of runs that can be made, and the condition is read in the edge form, so record 108 is off the open list. Row 877's end, with its all-runs scope, stays in the tree. The circle's end (row 933) has each link act as its number, call 8's own reading (record 191): crossing a link multiplies by its number, so the end needs no walking back. Under record 193, the exchange of two rings is their heading turn then the first knocked twice, and the ring knocks and heading turns generate every complex map (row 752). K1's and K2's ends of record are stated on tallies over the Gaussian integers (record 183a): K2's ends with clause 5 (row 2283, in row 918's place, record 223), and read on S's raw form (row 923); K1's score, read from the tallies' numbers, meets K1's three hypotheses (row 920). The K4 and K5 ends are stated on two whole Gaussian numbers per heading (rows 2272 and 2277, record 221). They bring in call 27, 19 Nov 13:31 and the 00:55 ruling, the last charged once, at the pairing, with the author's direction to derive it. The far end on n rings (row 2287, record 224): the occupant's fragment on n rings has the far end's sound form, by clause 11 and trace duality, with its effects and measurements saturated. Its states are rank-one, so state saturation holds only at one ring. Item (vi) (row 2291, record 225) adds the occupant's runs as the fragment's processes, each acting by one Kraus operator. These two ends bring record 165 back, through the n-ring readout layer. The readout ends on n rings (rows 745 to 751) stay in the tree.
 
-**Parked:** in FOUNDATION_INPUTS and used by no end: B02, B04, B07a, B07b, record 122 part 2, call 26, and the basement's ruling A.
+**Parked:** in FOUNDATION_INPUTS and used by no end: B02, B04, B07a, B07b, record 122 part 2, call 26, and the basement's ruling A. Since BASIS 72 the items in the red box above are used by no end either.
 
 | | Colour | Meaning |
 |---|---|---|
@@ -100,21 +98,22 @@ It is proved on this fragment directly. It is not a proof of Paper 5's general t
 
 **P10 is still open.** That two occupants at one place share one turn is ruled in two sentences (record 240), with the direction to derive it. Many rows of this release bear on it, and none derives it.
 
-## Since V1.7: from 13 to 3 in one day
+## Since V1.7: from 13 to 2 in two days
 
-On 23 December 2026 the count fell from 13 to 3. Nothing was derived from the six inputs. What happened is narrower and easier to check: each older end that needed an item was either retired, or replaced by an end proved on held rings that does not need it. The count fell mostly by narrowing the setting and replacing earlier results. In some cases a proof supplied what had been assumed: call 7's three ends are proved on held rings (record 268), and Paper 5's carrier is proved to be made of the occupant's raw forms (record 274). Most replacements say less than the end they replaced, and the author approved each narrower scope in the words the Auditor gave. Each count was verified by the Auditor before it became the count of record.
+Between 23 and 24 December 2026 the count fell from 13 to 2. Nothing was derived from the six inputs. What happened is narrower and easier to check: each older end that needed an item was either retired, or replaced by an end that does not need it. The count fell mostly by narrowing the setting and replacing earlier results. In some cases a proof supplied what had been assumed: call 7's three ends are proved on held rings (record 268), and Paper 5's carrier is proved to be made of the occupant's raw forms (record 274). Most replacements say less than the end they replaced, and the author approved each narrower scope in the words the Auditor gave. Each count was verified by the Auditor before it became the count of record.
 
 | BASIS | Count | What changed | What left the count | Record |
 |---|---|---|---|---|
 | 72 | 11 | The older K4 end at a pair of places (row 2272) is retired | P10 (two occupants at one place), and P8 (the grid has three directions) | 266 |
-| 73 | 8 | The field, the circle and the older K5 end are replaced by ends on held rings ([row 5401](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_On_held_rings_the_ends_of_the_circle_and_the_field_and_the_older_K5_end_hold_with_no_premise_on_links_or_places_or_axes_and_three_questions_settle_what_two_rings_hold.lean)) | Record 107 (a place is the family of contexts at a point), call 30 (J3), the ruling of 19 November 13:31, and the open flag on the relay's law and the tick law | 267 |
-| 74 | 7 | One drawing, one number and the grid are replaced by ends on the questions that may be asked ([row 5449](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_On_the_questions_that_may_be_asked_families_of_one_number_are_one_object_the_places_runs_of_hops_reach_on_held_rings_are_the_grid_and_none_is_paid_less_than_nought.lean)) | Call 7 (objects no record tells apart are one) | 268 |
-| 75 | 6 | K2 to K5 and the closing theorem are replaced by the same five with the rule for what follows a kept record left open ([row 5497](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_K2_to_K5_and_the_closing_theorem_are_proved_on_the_rebuilt_occupant_with_the_rule_for_what_follows_a_kept_record_left_open_and_the_five_on_the_tree_are_had_from_them.lean)) | "A kept record is a mark that stays drawn" | 269 |
-| 76 | 5 | One drawing, one number and the grid ([row 5520](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_With_each_mark_by_a_side_of_its_own_and_sides_unnamed_two_families_are_one_form_exactly_when_all_questions_are_paid_alike_so_one_drawing_one_number_and_the_grid_follow.lean)), K3 ([row 5521](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_K3_with_the_circle_exact_holds_with_its_same_object_said_in_forms_a_run_walked_back_and_all_rings_knocked_once_being_one_form_with_the_start_by_the_algebra_of_the_mark.lean)) and K1 ([row 5579](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_K1_on_every_occupant_of_B06_in_held_rings_said_of_the_forms_the_rings_draw_holds_with_no_premise_about_objects_two_states_being_one_object_just_when_their_forms_are_one.lean)) are said of the forms | B01 (a physical object is its admissible continuation profile) | 272 |
-| 77 | 4 | K2's end says its carrier: Paper 5's carrier is made of the occupant's raw forms and is all the vectors ([row 5581](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_The_carrier_Paper_5_builds_from_K1s_score_alone_is_made_of_raw_forms_of_the_occupant_and_is_all_the_vectors_each_form_tells_its_whole_paid_future_and_K2_is_said_on_it.lean)) | Record 165 (the carrier is the raw form of the occupant) | 274 |
-| 78 | **3** | Eleven ends are replaced by the same results with a family scored by its members' own scores added up (rows 5603 to 5609: [row 5603](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_With_the_added_up_score_K1_holds_on_every_occupant_of_B06_in_held_rings_said_of_the_forms_the_rings_draw_and_families_are_told_by_their_joint_counts.lean), [row 5606](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_With_the_added_up_score_K2_K4_K5_and_the_closing_theorem_hold_with_the_rule_for_what_follows_a_kept_record_left_open.lean), [row 5607](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_With_the_added_up_score_K3_holds_in_forms_with_the_circle_exact_and_at_any_numbers_the_two_ended_score_is_the_bills_and_no_more.lean), [row 5608](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_With_the_added_up_score_one_drawing_one_number_and_the_grid_hold_in_forms_and_so_do_the_fields_end_and_the_older_K5_end_on_two_held_rings.lean), [row 5609](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_With_the_added_up_score_Paper_5s_carrier_is_made_of_the_occupants_raw_forms_and_K2_holds_with_that_carrier_said_and_with_families_said_in_forms.lean)) | Oriented multiplicity, said of records | 276 |
+| 73 | 8 | The field, the circle and the older K5 end are replaced by ends on held rings ([row 5401](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_On_held_rings_the_ends_of_the_circle_and_the_field_and_the_older_K5_end_hold_with_no_premise_on_links_or_places_or_axes_and_three_questions_settle_what_two_rings_hold.lean)) | Record 107 (a place is the family of contexts at a point), call 30 (J3), the ruling of 19 November 13:31, and the open flag on the relay's law and the tick law | 267 |
+| 74 | 7 | One drawing, one number and the grid are replaced by ends on the questions that may be asked ([row 5449](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_On_the_questions_that_may_be_asked_families_of_one_number_are_one_object_the_places_runs_of_hops_reach_on_held_rings_are_the_grid_and_none_is_paid_less_than_nought.lean)) | Call 7 (objects no record tells apart are one) | 268 |
+| 75 | 6 | K2 to K5 and the closing theorem are replaced by the same five with the rule for what follows a kept record left open ([row 5497](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_K2_to_K5_and_the_closing_theorem_are_proved_on_the_rebuilt_occupant_with_the_rule_for_what_follows_a_kept_record_left_open_and_the_five_on_the_tree_are_had_from_them.lean)) | "A kept record is a mark that stays drawn" | 269 |
+| 76 | 5 | One drawing, one number and the grid ([row 5520](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_With_each_mark_by_a_side_of_its_own_and_sides_unnamed_two_families_are_one_form_exactly_when_all_questions_are_paid_alike_so_one_drawing_one_number_and_the_grid_follow.lean)), K3 ([row 5521](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_K3_with_the_circle_exact_holds_with_its_same_object_said_in_forms_a_run_walked_back_and_all_rings_knocked_once_being_one_form_with_the_start_by_the_algebra_of_the_mark.lean)) and K1 ([row 5579](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_K1_on_every_occupant_of_B06_in_held_rings_said_of_the_forms_the_rings_draw_holds_with_no_premise_about_objects_two_states_being_one_object_just_when_their_forms_are_one.lean)) are said of the forms | B01 (a physical object is its admissible continuation profile) | 272 |
+| 77 | 4 | K2's end says its carrier: Paper 5's carrier is made of the occupant's raw forms and is all the vectors ([row 5581](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_The_carrier_Paper_5_builds_from_K1s_score_alone_is_made_of_raw_forms_of_the_occupant_and_is_all_the_vectors_each_form_tells_its_whole_paid_future_and_K2_is_said_on_it.lean)) | Record 165 (the carrier is the raw form of the occupant) | 274 |
+| 78 | 3 | Eleven ends are replaced by the same results with a family scored by its members' own scores added up (rows 5603 to 5609: [row 5603](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_With_the_added_up_score_K1_holds_on_every_occupant_of_B06_in_held_rings_said_of_the_forms_the_rings_draw_and_families_are_told_by_their_joint_counts.lean), [row 5606](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_With_the_added_up_score_K2_K4_K5_and_the_closing_theorem_hold_with_the_rule_for_what_follows_a_kept_record_left_open.lean), [row 5607](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_With_the_added_up_score_K3_holds_in_forms_with_the_circle_exact_and_at_any_numbers_the_two_ended_score_is_the_bills_and_no_more.lean), [row 5608](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_With_the_added_up_score_one_drawing_one_number_and_the_grid_hold_in_forms_and_so_do_the_fields_end_and_the_older_K5_end_on_two_held_rings.lean), [row 5609](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFBuilder_With_the_added_up_score_Paper_5s_carrier_is_made_of_the_occupants_raw_forms_and_K2_holds_with_that_carrier_said_and_with_families_said_in_forms.lean)) | Oriented multiplicity, said of records | 276 |
+| 79 | **2** | Eleven ends are replaced by the same results said of one example, drawn in Spencer-Brown's modulators: K1 to K5 and the closing theorem ([row 5615](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFSib_K1_to_K5_and_the_closing_theorem_hold_on_the_occupant_whose_rings_are_Spencer_Browns_modulators_started_settled_side_by_side.lean)); one drawing, one number, the members' sum and the circle ([row 5616](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFSib_One_drawing_one_number_a_familys_number_and_the_circles_end_are_said_of_contexts_drawn_in_modulators.lean)); K2's end with clause 5 ([row 5617](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFSib_The_K2_ends_on_whole_Gaussian_numbers_and_twice_any_of_them_is_the_number_of_a_family_drawn_in_modulators.lean)) | Call 8 (a context is held rings, read as the number of its ways) | 278 |
 
-**What stands at BASIS 78.** Call 8, record 193 and B06; and the calculus, shown and not counted.
+**What stands at BASIS 79.** B06 and record 193; and the calculus, shown and not counted. Record 193 is an adoption and is not derived.
 
 **What each step gave up.** These are the scopes the author approved.
 
@@ -122,13 +121,25 @@ On 23 December 2026 the count fell from 13 to 3. Nothing was derived from the si
 - **The grid and three directions (records 267 and 268).** The grid is the pattern of marks that hops leave on held rings. That the places of the physical grid are such is not shown. The three axes are three questions on two rings; the three directions of space are not derived. That a link of the grid is the held ways it carries is not shown. The older K5 end's seventh part, on two ways and the fold, is not carried.
 - **The object (records 268 and 272).** In K1 an object is a form that a state draws, taken with all that the algebra makes one form with it. Nothing is said of an object given in some other way. How two merged families are compared is a convention of comparison, justified by a theorem at a price that is not nought (row 5522).
 - **After a record is kept (record 269).** A drawing is available exactly at a marked output and leaves the rings undisturbed: this is the chosen test of the fragment, and B06 does not force it on every physical receiver. Which holds are available once a record is kept is left open. K4 certifies both executions, what is drawn and the bill, and promises nothing of the final book.
-
 - **The carrier (record 274).** The carrier is the one Paper 5 builds from K1's score. For the occupant's raw states it is all the vectors, and each raw state sits at the number of its raw form. Nothing is said of a carrier given in some other way, or of a state with a record kept.
 - **The family score (record 276, Auditor 316).** "On the fixed disjoint family fragment we use the ordered score formed by summing calibrated singleton scores in each role. Each singleton score is its bill less half the whole bill. Two families agree on all represented scores exactly when their signed totals agree. The underlying execution can retain individual marks." This is the score that is used. It is not a rule for every physical merger; where that is meant, the line on oriented multiplicity stays counted.
 
 **What did not change.** Records 253 and 255 to 259 stand as they are, on the ends they name. K1 to K5 are discharged only in those scopes, and the closing theorem is an end only in the scope of record 259. Item (iv) is still a share of whole bills. That an answer comes with a chance is in no input, and the Born rule is not derived.
 
-**In preparation, not of record.** A third swap, on call 8, with the fragment drawn in modulators (record 278). It changes no count until the Auditor has verified it.
+**The example (records 278 and 280, Auditor 318 and 321).** The reason for the choice, in the words the author approved:
+
+> **Why we use E4.** We looked for one ring of synchronously updated crosses with a four-knock cycle. Two fixed marks must show the quarter turn, and one renaming that preserves the wiring must realize the half turn. These tests must hold from every rest. Counting directed input connections as in record 215, a finite search found the minimum to be sixteen. Up to renaming and omitting idle marks, only Spencer-Brown’s eight-mark modulator met all the tests at that minimum. That is why we chose it for this example.
+
+And the scope, in the words he approved:
+
+> We work in a fragment built from Spencer-Brown's eight-mark modulators. At each occupied width we put the data rings beside a reference ring, start them settled and let each settle again after crossing its input. We read gates 3 and 7 against the reference. We use the holds of record 193 and the admission and price conditions of B06. This describes the example we use. We make no claim that every context or link has this form.
+
+E4 is that modulator. What this means for a reader:
+- **The results are of one example that is built.** That every physical context, or every link, has this form is not claimed. Call 8 stays on record for any such claim, and it would then be counted.
+- **What call 8 says is proved of the example** (`modulators_side_by_side_are_held_rings`, [row 5615](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFSib_K1_to_K5_and_the_closing_theorem_hold_on_the_occupant_whose_rings_are_Spencer_Browns_modulators_started_settled_side_by_side.lean)): every pair of outputs is met at every ring; a knock feeds each output into the other of its ring, turning one of them over; two knocks turn every output over, and four bring all back; and marks 3 and 7 tell a ring's settled states apart.
+- **Settled** means a Boolean fixed point of the eight marks. Two raw drawings that differ can have the same eight values, so states are told apart as settled Boolean states and no more.
+- **The paragraph on E4 rests on a finite search by program.** It is not proved in Lean, it is a premise of no end, and it does not say that nature selects this ring.
+- **What is still supposed** of the price and the room: the price is positive, and the context has room for a record of each listed output.
 
 ## How the count has moved
 
@@ -186,7 +197,8 @@ From BASIS 32 the count is made by the builder's count tool, by clauses, and inp
 | 23 Dec | BASIS 75 | 6 inputs and the calculus | K2 to K5 and the closing theorem are replaced by the same with the rule for a kept record left open (record 269, row 5497). The kept-record sentence leaves |
 | 23 Dec | BASIS 76 | 5 inputs and the calculus | one drawing, one number, the grid, K3 and K1 are said of the forms (record 272, rows 5520, 5521 and 5579). B01 leaves |
 | 23 Dec | BASIS 77 | 4 inputs and the calculus | K2's end says its carrier (record 274, row 5581). Record 165 leaves |
-| 23 Dec | BASIS 78 | **3 inputs and the calculus** | eleven ends are replaced by the same with a family scored by its members' own scores added up (record 276, rows 5603 to 5609). Oriented multiplicity leaves |
+| 23 Dec | BASIS 78 | 3 inputs and the calculus | eleven ends are replaced by the same with a family scored by its members' own scores added up (record 276, rows 5603 to 5609). Oriented multiplicity leaves |
+| 24 Dec | BASIS 79 | **2 inputs and the calculus** | eleven ends are replaced by the same said of one example, drawn in Spencer-Brown's modulators (record 278, rows 5615, 5616 and 5617). Call 8 leaves, at these ends |
 
 An item that leaves is not withdrawn. It stays of record as the author's ruling; it is only no longer *behind the ends*.
 
@@ -196,24 +208,21 @@ Shown for the ends as they stood at BASIS 35. Every end with hypotheses has a wo
 
 ## The rule for counting
 
-A ruling named in a note of a file under the ends is counted when it gives the meaning of a definition the ends use, or when it grounds a premise an end leaves open. It is not counted when the premise it grounded is supplied by a theorem under the same end (record 125). `FILES.txt` in this folder lists the 619 files in this board's import closure, the ends and the kept entries. The count itself is made from the ends' own inventory by the builder's count tool, with the overlays of record (the BASIS 71 count bundle).
+A ruling named in a note of a file under the ends is counted when it gives the meaning of a definition the ends use, or when it grounds a premise an end leaves open. It is not counted when the premise it grounded is supplied by a theorem under the same end (record 125). `FILES.txt` in this folder lists the 1,411 files in this board's import closure, the ends and the kept entries. The count itself is made from the ends' own inventory by the builder's count tool, with the overlays of record (the BASIS 79 count bundle).
 
 ## The ends
 
-At BASIS 78 the ends of record are twenty theorems:
-- row 5603: K1 on the fragment of held rings, said of the forms the rings draw;
-- row 5609: K2 on that fragment, with its carrier said and families said in forms;
-- row 5606: K4, K5 and the closing theorem on that fragment, with the rule for what follows a kept record left open;
-- row 5607: K3 on that fragment, with the circle exact and "the same object" said in forms;
-- row 5608: one drawing, one number and the grid, said in forms; the field on held rings; and the older K5 end on two held rings;
-- row 5401: the circle on held rings;
-- row 814: a family's number is its members' sum;
+At BASIS 79 the ends of record are twenty theorems in nine files:
+- row 5615: K1, K2, K3, K4, K5 and the closing theorem's six items together, on the occupant drawn in modulators, with the rule for what follows a kept record left open;
+- row 5616: one drawing, one number, a family's number as its members' sum, and the circle, on contexts drawn in modulators;
+- row 5617: K2's ends with clause 5, on whole Gaussian numbers, twice any of which is the number of a family drawn in modulators;
+- row 5608: the grid, said in forms; the field on held rings; and the older K5 end on two held rings;
 - row 752: the exchange of two rings is their heading turn then the first knocked twice, and the ring knocks and heading turns generate every complex map;
-- rows 2283 and 923: K2's ends on tallies with clause 5, and read on S's raw form;
+- row 923: K2's ends on tallies, read on S's raw form;
 - row 920: K1's end on tallies;
 - rows 2287 and 2291: the far end on n rings, and item (vi), the runs as the fragment's processes.
 
-Rows 5401 and 5603 to 5609 are on the `master-ledger` branch and are not yet imported by this board's `Board.lean`.
+All are imported by this board's `Board.lean`. With them are kept the ends of BASIS 72 to 78 that they replace: rows 5401, 5449, 5497, 5520, 5521, 5579, 5581, 5603, 5606, 5607 and 5609.
 
 At BASIS 71 (release V1.7) the ends of record were twenty-one theorems in seventeen files:
 - row 814: one drawing, the members' sum, K3's end at a place and the field, on families with no member repeated;
@@ -238,19 +247,19 @@ All are imported by this board's `Board.lean`. With them are kept the ends of ea
 
 Older forms of the ends stay on [the K3 chain](../K3Chain).
 
-**What this page does not claim:** that any counted item, or any item that has left the count, follows from the six inputs, or that the count cannot change. Records 191 and 193 are a reading and an adoption, not derivations. The 00:55 ruling is charged once, with the author's direction to derive it. The far end's states are rank-one; the reading of its fragment and of its runs makes no claim that they exhaust the physical states, instruments or processes. On the original occupant the record premise is exactly D-OM on the family map (rows 538, 540); where it has been tested since is in the builder's ledger. On the fragment of held rings, a share of whole bills is not said to be a chance, and nothing is said of an arbitrary fragment.
+**What this page does not claim:** that any counted item, or any item that has left the count, follows from the six inputs, or that the count cannot change. Records 191 and 193 are a reading and an adoption, not derivations. The 00:55 ruling (P10) left the count with the older K4 end; it is not derived. The far end's states are rank-one; the reading of its fragment and of its runs makes no claim that they exhaust the physical states, instruments or processes. On the original occupant the record premise is exactly D-OM on the family map (rows 538, 540); where it has been tested since is in the builder's ledger. On the example drawn in modulators, a share of whole bills is not said to be a chance, and nothing is said of an arbitrary fragment.
 
 ## Axiom audit
 
 ```
-modules: 619; theorems audited: 5946
+modules: 1411; theorems audited: 10585
 7 on [Classical.choice, Quot.sound]
-4044 on [Classical.choice, Quot.sound, propext]
-54 on [Quot.sound]
-499 on [Quot.sound, propext]
-546 on [propext]
+7180 on [Classical.choice, Quot.sound, propext]
+70 on [Quot.sound]
+968 on [Quot.sound, propext]
+1054 on [propext]
 18 on [Classical.choice]
-778 on []
+1288 on []
 outside the standard three: 0 []
 ```
 
@@ -298,18 +307,33 @@ Every theorem rests on propext, Classical.choice and Quot.sound, or on fewer. No
 - `Theorems.Thm_APFSib_K4_on_the_rebuilt_occupant_its_four_clauses_together_for_two_members_of_one_context_of_held_rings_read_against_ring_0`
 - `Theorems.Thm_APFSib_K5_on_the_rebuilt_occupant_its_four_clauses_together_for_every_event_of_the_fragment_on_a_member_beside_a_reference_of_the_occupants_own_rings`
 - `Theorems.Thm_APFSib_the_closing_theorem_on_the_rebuilt_occupant_Paper_5s_six_items_together_on_members_of_every_number_of_rings_with_the_share_of_whole_bills_as_the_trace_rule`
+- `Theorems.Thm_APFBuilder_On_held_rings_the_ends_of_the_circle_and_the_field_and_the_older_K5_end_hold_with_no_premise_on_links_or_places_or_axes_and_three_questions_settle_what_two_rings_hold`
+- `Theorems.Thm_APFBuilder_On_the_questions_that_may_be_asked_families_of_one_number_are_one_object_the_places_runs_of_hops_reach_on_held_rings_are_the_grid_and_none_is_paid_less_than_nought`
+- `Theorems.Thm_APFBuilder_K2_to_K5_and_the_closing_theorem_are_proved_on_the_rebuilt_occupant_with_the_rule_for_what_follows_a_kept_record_left_open_and_the_five_on_the_tree_are_had_from_them`
+- `Theorems.Thm_APFBuilder_With_each_mark_by_a_side_of_its_own_and_sides_unnamed_two_families_are_one_form_exactly_when_all_questions_are_paid_alike_so_one_drawing_one_number_and_the_grid_follow`
+- `Theorems.Thm_APFBuilder_K3_with_the_circle_exact_holds_with_its_same_object_said_in_forms_a_run_walked_back_and_all_rings_knocked_once_being_one_form_with_the_start_by_the_algebra_of_the_mark`
+- `Theorems.Thm_APFBuilder_K1_on_every_occupant_of_B06_in_held_rings_said_of_the_forms_the_rings_draw_holds_with_no_premise_about_objects_two_states_being_one_object_just_when_their_forms_are_one`
+- `Theorems.Thm_APFBuilder_The_carrier_Paper_5_builds_from_K1s_score_alone_is_made_of_raw_forms_of_the_occupant_and_is_all_the_vectors_each_form_tells_its_whole_paid_future_and_K2_is_said_on_it`
+- `Theorems.Thm_APFBuilder_With_the_added_up_score_K1_holds_on_every_occupant_of_B06_in_held_rings_said_of_the_forms_the_rings_draw_and_families_are_told_by_their_joint_counts`
+- `Theorems.Thm_APFBuilder_With_the_added_up_score_K2_K4_K5_and_the_closing_theorem_hold_with_the_rule_for_what_follows_a_kept_record_left_open`
+- `Theorems.Thm_APFBuilder_With_the_added_up_score_K3_holds_in_forms_with_the_circle_exact_and_at_any_numbers_the_two_ended_score_is_the_bills_and_no_more`
+- `Theorems.Thm_APFBuilder_With_the_added_up_score_one_drawing_one_number_and_the_grid_hold_in_forms_and_so_do_the_fields_end_and_the_older_K5_end_on_two_held_rings`
+- `Theorems.Thm_APFBuilder_With_the_added_up_score_Paper_5s_carrier_is_made_of_the_occupants_raw_forms_and_K2_holds_with_that_carrier_said_and_with_families_said_in_forms`
+- `Theorems.Thm_APFSib_K1_to_K5_and_the_closing_theorem_hold_on_the_occupant_whose_rings_are_Spencer_Browns_modulators_started_settled_side_by_side`
+- `Theorems.Thm_APFSib_One_drawing_one_number_a_familys_number_and_the_circles_end_are_said_of_contexts_drawn_in_modulators`
+- `Theorems.Thm_APFSib_The_K2_ends_on_whole_Gaussian_numbers_and_twice_any_of_them_is_the_number_of_a_family_drawn_in_modulators`
 
 ## Gauge content, plainly
 
-What the tree carries of gauge form is abelian, and no more.
+What the tree carries of gauge form is abelian, and no more. The first point below is as at V1.7; since BASIS 73 the circle's end needs no premise on links, and since BASIS 79 its links are read as the settled modulators they carry (row 5616).
 
 - **Links carry Gaussian integers.** Read as the number of the ways it carries, a link acts as that number: crossing it multiplies by it (record 191, row 933). With J3 (some link carries ways both of whose sides survive in unequal amounts), the turns that runs carry come near every point of the circle (row 933). So the group these ends reach is the circle's, U(1), abelian, approached by the turns of Gaussian integers. The knock is its quarter turn, i.
 - **A change of frame is local and abelian.** Each place is knocked its own number of times, and each link is turned by the difference of the counts at its ends. A field in step stays in step (rows 423 and 424), and a loop's number is unchanged (row 541).
 - **Flux closure.** For quarter-turn links, the loop counts leaving a unit cube add to nought (row 490). It is checked on the supplied tube form, a world of record for the check, not a stage the chain has reached.
 - **The ring algebra is not a gauge group.** The knocks and heading turns of n held rings generate every complex map on them (row 752). That algebra does not commute, but it acts on the rings of one context. No link carries it.
 - **Not in the tree:** a non-abelian gauge group on links; a link carrying a value that does not commute; any dynamics of a gauge field (no action, no field equation); any derivation of a gauge symmetry from the six inputs.
-- **What the ends of record reach:** the circle's end with links acting as their numbers (row 933, through rows 539 and 550) and the complex maps on rings (row 752). Rows 421 to 424, 490 and 541 are in the tree, but no end of record imports them.
+- **What the ends of record reach:** the circle's end on links drawn in modulators (row 5616), and the complex maps on rings (row 752). Rows 421 to 424, 490 and 541 are in the tree, but no end of record imports them.
 
 ## What this board does not claim
 
-Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings. Nothing is claimed of them for an arbitrary fragment.
+Everything here is proved in a supplied world, on the author's rulings and readings. Nothing here is derived from the six inputs. No claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings. Nothing is claimed of them for an arbitrary fragment, and nothing says that every context or link has the form of the example.
