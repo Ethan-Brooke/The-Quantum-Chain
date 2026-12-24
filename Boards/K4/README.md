@@ -258,6 +258,38 @@ Y = \overline{U_{12}(x)} = i^{-F_{12}(x)}.
 
 **What this card does not claim:** that the rulings it rests on follow from the six inputs, or that K4 holds for an arbitrary fragment.
 
+## Theorem cards: the ends on held rings (BASIS 76)
+
+These cards are for the ends of record that joined or were restated on 23 December 2026. Their files are on the `master-ledger` branch, and this board's `Board.lean` does not import them yet. Each card was written from the statement in the Lean file. The symbols are defined in each card and are not yet in [NOTATION.md](../../NOTATION.md).
+
+**The setting, for every card.** A context of $n$ held rings is read against one more, ring 0. A **reading** $p$ says, for each of the $2n$ listed outputs, marked or not. A family $P$ of readings has a **number** $z(P)\in\mathbb C^{n}$, one Gaussian number for each ring. A **run** $w$ is a list of ring moves (knocks and exchanges); it acts on numbers by a matrix $R(w)\in M_n(\mathbb C)$. A **hold** keeps no record. A **drawing** keeps one record and costs $\varepsilon>0$. The **book** is the set of records kept. Two things are supposed of what may be done: with an empty book a hold can be done and leaves it empty, and a drawing can be made exactly at a marked output and leaves the rings as they are. What may be done once a record is kept is left open (record 269).
+
+### H6 · K4: two members of one context compose, and neither sees what is done to the other
+
+> ```math
+> [\,\iota_1(X),\iota_2(Y)\,]=0,\qquad
+> \iota_1(i\mathbb 1)=i\mathbb 1=\iota_2(i\mathbb 1),\qquad
+> \big\langle\, \iota_1(M_m)\cup\iota_2(M_n)\,\big\rangle_{\mathbb R} = M_{mn}(\mathbb C)
+> ```
+>
+> where
+> - the context has $m\cdot n$ held rings, $m,n\ge2$, and its two **members** have $m$ and $n$;
+> - $\iota_1: M_m(\mathbb C)\to M_{mn}(\mathbb C)$ and $\iota_2: M_n(\mathbb C)\to M_{mn}(\mathbb C)$ embed each member's readout in the context's;
+> - $\langle\cdot\rangle_{\mathbb R}$ is the real algebra generated.
+
+**The physics.** This is the tensor product, with its four marks. The two members' observables commute. Doing nothing to one is doing nothing. One knock of all of either member's rings is one knock of the whole context, so the two share one $i$. And together they generate everything the context can read. Two further facts are what a physicist would call locality: a member's question, asked of a pair, is answered as if the member were alone; and nothing done to the other member changes any answer.
+
+**The math, step by step** (`APFBuilder.AnyRule.K4_for_any_rule`, [row 5497](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_K2_to_K5_and_the_closing_theorem_are_proved_on_the_rebuilt_occupant_with_the_rule_for_what_follows_a_kept_record_left_open_and_the_five_on_the_tree_are_had_from_them.lean)):
+1. **The embeddings are of runs.** A member's run, done on the context, has the embedded matrix. What is null for a member is null in the context, and nothing else is. Each $\iota$ is one to one and keeps the adjoint.
+2. **Clause 25, commuting.** $\iota_1(X)$ and $\iota_2(Y)$ commute, and so do the two members' holds on everything the context holds.
+3. **Clause 26, unital.** $\iota(\mathbb 1)=\mathbb 1$, and the empty run embeds as the empty run.
+4. **Clause 27, one orientation.** $\iota_1(i\mathbb 1)=\iota_2(i\mathbb 1)=i\mathbb 1$.
+5. **Clause 28, generating.** The two images generate $M_{mn}(\mathbb C)$ as a real algebra. Every matrix $Z$ of Gaussian integers has $4Z$ as the number of an actual family of runs, each a run of one member then a run of the other.
+6. **Either order.** The two members' runs and a test can be done in either order from an empty book, drawing the same outputs, with the same records and the same bill, $\varepsilon$ for each output drawn.
+7. **Alone, and untouched.** $\sigma_L(F\times G,\ \iota_1 S)=\sigma_L(F,S)$, and $\sigma_L$ of a first-member question is unchanged by any run of the second.
+
+**Scope** (records 257 and 269, Auditor 290 and 311). These are two members of **one** context, listed and calibrated against the one ring 0. Two occupants prepared apart and brought to one place are not covered: that was P10, and it is outside the claim (record 266). Nothing is promised of the final book once a record is kept; row 4273 keeps the stronger assertion, and K4's discharge names it.
+
 ## Axiom audit
 
 ```

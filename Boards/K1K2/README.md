@@ -161,6 +161,73 @@ This card is pure algebra. There is no number to check by simulation; the proof 
 
 **What this page does not claim:** that records 110 to 112 or 122 follow from the six inputs, or that K2's clauses 8, 11 and 12 hold for an arbitrary fragment.
 
+## Theorem cards: the ends on held rings (BASIS 76)
+
+These cards are for the ends of record that joined or were restated on 23 December 2026. Their files are on the `master-ledger` branch, and this board's `Board.lean` does not import them yet. Each card was written from the statement in the Lean file. The symbols are defined in each card and are not yet in [NOTATION.md](../../NOTATION.md).
+
+**The setting, for every card.** A context of $n$ held rings is read against one more, ring 0. A **reading** $p$ says, for each of the $2n$ listed outputs, marked or not. A family $P$ of readings has a **number** $z(P)\in\mathbb C^{n}$, one Gaussian number for each ring. A **run** $w$ is a list of ring moves (knocks and exchanges); it acts on numbers by a matrix $R(w)\in M_n(\mathbb C)$. A **hold** keeps no record. A **drawing** keeps one record and costs $\varepsilon>0$. The **book** is the set of records kept. Two things are supposed of what may be done: with an empty book a hold can be done and leaves it empty, and a drawing can be made exactly at a marked output and leaves the rings as they are. What may be done once a record is kept is left open (record 269).
+
+### H1 · K1, said of the forms: a score is a bill, and an object is a form
+
+> ```math
+> s(e,q) \;=\; b\big(r_{A(e,q)}\big) \;-\; \tfrac12\, b\big(r_{\mathrm{all}}\big),
+> \qquad
+> b(r_T) \;=\; c\,|T|
+> ```
+>
+> where
+> - $e$ and $q$ are **objects**: an object is the form a state draws, taken with all that the algebra of the mark makes one form with it;
+> - $s(e,q)$ is the completed **score** of the test $e$ on the preparation $q$;
+> - $A(e,q)$ is the set of listed outputs on which $e$ and $q$ read alike;
+> - $r_T$ is any protocol that draws exactly the outputs $T$, and $r_{\mathrm{all}}$ one that draws all $2n$ of them;
+> - $b(r)$ is the **bill** of $r$: what its kept records cost;
+> - $c>0$ is the price of one record, with $c\cdot 2n \le C$, the context's capacity.
+
+**The physics.** The score, the number K1 asks for on each pairing of a test with a preparation, is not put in by hand. It is read off what records cost: the bill for drawing what the two have alike, less half the bill for drawing everything. It meets K1's three hypotheses (it adds over families held side by side, the two roles exchange, and it is nought against itself only for nothing). And "the same object" needs no premise: two states are one object exactly when the calculus makes their forms equal, so B01 is not used.
+
+**The math, step by step** (`APFBuilder.OfTheForms`, [row 5579](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_K1_on_every_occupant_of_B06_in_held_rings_said_of_the_forms_the_rings_draw_holds_with_no_premise_about_objects_two_states_being_one_object_just_when_their_forms_are_one.lean)):
+1. **Same object, one form** (`same_object_exactly_when_one_form`). Two states draw the same object exactly when the algebra carries the form of the one to the form of the other.
+2. **Every object is drawn** (`every_object_is_drawn`) by some state, so nothing is said of an object that no state draws.
+3. **K1's end** (`K1_of_the_forms`). With B06's sentences as hypotheses, each named, and the outputs listed and tested:
+   - the score meets K1's three hypotheses;
+   - two objects fall in one class exactly when no distinction of the context parts them;
+   - every reading of the $n$ rings is some object's;
+   - each score is the bill above, and a protocol that draws exactly $T$ outputs is billed $c\,|T|$;
+   - families held side by side have one score, read off their oriented counts alone, and two families are in one class exactly when those counts agree.
+
+**Scope** (record 272, Auditor 313). Nothing is said of an object given in some other way than as a form the rings draw. B01 is not derived; it stays installed and no end leans on it. K1's discharge (record 253) names row 4127, which stays in the tree.
+
+### H2 · K2: every question is a state's reading of an effect
+
+> ```math
+> \sigma_L(P,S) \;=\; \omega_P\big(E_L(S)\big),
+> \qquad
+> \omega(X) \;=\; \operatorname{Re}\operatorname{tr}(\rho\,X),
+> \qquad
+> \mathcal A_n \;\cong\; M_n(\mathbb C)
+> ```
+>
+> where
+> - $S$ is a family of runs, asked as a question against $L$ runs that do nothing;
+> - $\sigma_L(P,S)$ is the **share**: what the question is paid on the preparation $P$, out of the whole bill;
+> - $E_L(S)\in M_n(\mathbb C)$ is the question's **effect**, and $\omega_P$ the preparation's **state**;
+> - $\rho$ is a density matrix: positive, of trace one;
+> - $\mathcal A_n$ is the **readout algebra**: formal sums of closed runs, two of them one when no completed experiment tells them apart.
+
+**The physics.** This is the algebra of observables, built from what can be done and what it costs. A process that can follow every preparation is exactly one that keeps no record, and it acts as a run. Runs that no later experiment can tell apart are counted as one, and what is left is the full algebra of $n\times n$ complex matrices, with walking a run back as the adjoint. A question's answer is a state's reading of an effect, and it lies between 0 and 1 for every preparation exactly when the effect lies between 0 and the unit.
+
+**The math, step by step** (`APFBuilder.AnyRule.K2_for_any_rule`, [row 5497](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_K2_to_K5_and_the_closing_theorem_are_proved_on_the_rebuilt_occupant_with_the_rule_for_what_follows_a_kept_record_left_open_and_the_five_on_the_tree_are_had_from_them.lean)), for $n\ge 2$:
+1. **Closed processes.** A word of the context can follow every preparation with an empty book exactly when it keeps no record. It then acts as one hold, and that hold respects merging exactly when it is a run.
+2. **A congruence.** Strong equivalence of families of runs is kept by doing runs before and after, and by putting families side by side.
+3. **Completed-record totality.** Two runs score alike in every completed experiment exactly when the same words can follow them from every preparation.
+4. **The readout.** $\mathcal A_n\to M_n(\mathbb C)$ is onto, its kernel is exactly what no context sees, and the walk back of $X$ maps to $X^{*}$.
+5. **Questions.** $\sigma_L(P,S)=\omega_P(E_L(S))$, and $0\le\sigma\le1$ on every preparation exactly when $0\le E_L(S)\le \mathbb 1$.
+6. **A share of whole bills.** For one preparation, $\sigma$ is the sum of the runs' bills over $|S|$ whole bills. Every self-adjoint matrix is a real combination of the effects of single runs.
+7. **The certain effect** is the unit, and it is the only self-adjoint effect that every state reads as 1.
+8. **States.** Every state is positive and unital and is given by one density: $\omega(X)=\operatorname{Re}\operatorname{tr}(\rho X)$, $\rho\ge0$, $\operatorname{tr}\rho=1$.
+
+**Scope** (records 255 and 269). A fixed reference is part of each question. Several preparations with a record kept of which it was are read as the equal mean of their states (a statement reading). $\sigma$ is a share of bills; it is not said to be a chance.
+
 ## Axiom audit
 
 ```

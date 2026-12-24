@@ -168,6 +168,96 @@ A companion theorem shows the sound form needs no complex theory: a representati
 
 **What this page does not claim:** that Born's rule is derived, that the rulings follow from the six inputs, or that K1 to K5 are discharged for an arbitrary fragment. They are discharged only on one fragment of held rings, in the scopes of records 253, 255, 256, 257 and 258.
 
+## Theorem cards: the ends on held rings (BASIS 76)
+
+These cards are for the ends of record that joined or were restated on 23 December 2026. Their files are on the `master-ledger` branch, and this board's `Board.lean` does not import them yet. Each card was written from the statement in the Lean file. The symbols are defined in each card and are not yet in [NOTATION.md](../../NOTATION.md).
+
+**The setting, for every card.** A context of $n$ held rings is read against one more, ring 0. A **reading** $p$ says, for each of the $2n$ listed outputs, marked or not. A family $P$ of readings has a **number** $z(P)\in\mathbb C^{n}$, one Gaussian number for each ring. A **run** $w$ is a list of ring moves (knocks and exchanges); it acts on numbers by a matrix $R(w)\in M_n(\mathbb C)$. A **hold** keeps no record. A **drawing** keeps one record and costs $\varepsilon>0$. The **book** is the set of records kept. Two things are supposed of what may be done: with an empty book a hold can be done and leaves it empty, and a drawing can be made exactly at a marked output and leaves the rings as they are. What may be done once a record is kept is left open (record 269).
+
+### H7 · K5: every event stays positive beside every reference
+
+> ```math
+> (\Phi_E\otimes\mathrm{id}_k)(Z)\ \ge 0 \ \text{ for all } Z\ge0,\ k,
+> \qquad
+> \Phi_E(X)=\sum_j K_j X K_j^{*},
+> \qquad
+> \mathrm{ret}(E,P)=\operatorname{Re}\operatorname{tr}\,\Phi_E(\rho_P)
+> ```
+>
+> where
+> - $E$ is an **event** of the fragment on a member of $n\ge2$ rings: closed runs, merged inside a branch and kept apart between branches;
+> - $\Phi_E$ is the map the event makes on the member's readout;
+> - the **reference** is another member, of any size $k$, held beside this one in one context;
+> - $\mathrm{ret}(E,P)$ is what the event returns on the preparation $P$, counted in whole bills.
+
+**The physics.** This is complete positivity. Whatever is done to one member is still a sound process when that member is part of a larger whole, with any reference beside it. Every event is a sum of conjugations, the Kraus form. One joint preparation decides, for any map of the member, whether it is completely positive: that is the Choi corner. And normalization is an account of bills: an event returns no more than was there exactly when it never makes a trace grow, and returns just what was there exactly when it keeps every trace.
+
+**The math, step by step** (`APFBuilder.AnyRule.K5_for_any_rule`, [row 5497](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_K2_to_K5_and_the_closing_theorem_are_proved_on_the_rebuilt_occupant_with_the_rule_for_what_follows_a_kept_record_left_open_and_the_five_on_the_tree_are_had_from_them.lean)):
+1. **The reference** is made from the seat by a run of its own, and its steps and this member's go in either order.
+2. **Clause 29, the corner.** $M_n(\mathbb C)\otimes M_n(\mathbb C)\cong M_{n^{2}}(\mathbb C)$ by $X\otimes Y\mapsto\iota_1(X)\iota_2(Y)$. The Choi map is one to one and onto. One preparation $D$ of the context has $(\Phi\otimes\mathrm{id})(\rho_D)\ge0$ exactly when $\Phi$ is completely positive.
+3. **Clause 30, local extension.** The event's runs done beside a reference give $\Phi_E\otimes\mathrm{id}_k$, and that extension is the only one. If the event returns exactly what was there, every question of the reference reads as before.
+4. **The runs are allowed** runs of the context, whatever it holds, closed by any test at the test's own bill.
+5. **Clause 31, joint positivity.** $\Phi_E\otimes\mathrm{id}_k$ keeps positive readouts positive for every $k$, and $\Phi_E$ is a sum of conjugations.
+6. **Clause 32, normalization.** $\mathrm{ret}(E,P)=\operatorname{Re}\operatorname{tr}\Phi_E(\rho_P)$, with the two equivalences above, and the same account beside a reference.
+
+**Scope** (records 258 and 269, Auditor 291). The reference is the other member of the same context, not a second occupant prepared apart. Bills are counted over fresh launches; no observed frequency is read. K5's discharge names row 4321.
+
+### H8 · The closing theorem: the six items together, with a share of whole bills as the trace rule
+
+> ```math
+> \sigma(q,F) \;=\; \operatorname{Re}\operatorname{tr}\big(\rho_F\,E_q\big),
+> \qquad
+> \sigma\big(q\otimes q',\,F\times G\big)=\sigma(q,F)\,\sigma(q',G),
+> \qquad
+> \Big\|\,\rho_{p(F)}-\sum_i K_i\,\rho_F\,K_i^{*}\Big\|<\epsilon
+> ```
+>
+> where
+> - $q$ is a **question** of the fragment and $E_q$ its effect, a positive contraction;
+> - $F$ is a kept family of preparations and $\rho_F$ its density;
+> - $\sigma(q,F)$ is the **share of whole bills**: what the question is paid on $F$, out of what all its answers are paid;
+> - $K_1,\dots,K_r$ are any matrices with $\sum_iK_i^{*}K_i=\mathbb 1$, a channel, and $p$ is a change of the fragment that comes within $\epsilon$ of it on every state at once.
+
+**The physics.** This is the whole shape of finite quantum theory in one statement, on one fragment. The observables are the complex matrices. Questions are positive contractions, states are densities, questions asked together sum to the unit, and the number that pairs a state with a question has the form of the trace rule. Two members of one context compose by the whole tensor product, and on a state of each the shares multiply. Every event is completely positive and makes no trace grow. Every effect, density, finite measurement, unitary turn and channel is approached as near as asked.
+
+**The math, step by step** (`APFBuilder.AnyRule.the_closing_theorem_for_any_rule`, [row 5497](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_K2_to_K5_and_the_closing_theorem_are_proved_on_the_rebuilt_occupant_with_the_rule_for_what_follows_a_kept_record_left_open_and_the_five_on_the_tree_are_had_from_them.lean)):
+1. **Every run the bills count is there:** allowed from the reading it starts at, and paying its own whole bill, $\varepsilon$ for each output drawn.
+2. **The readout algebra** of $n$ rings is $M_n(\mathbb C)$, for every $n$.
+3. **Items (i) to (iv).** The fragment meets the complex sound target on $M_n(\mathbb C)$: $\sigma(q,F)=\operatorname{Re}\operatorname{tr}(\rho_FE_q)$.
+4. **Item (v).** Two members compose by the whole tensor product, and the shares multiply.
+5. **Item (vi).** Every question's event is completely positive and trace non-increasing, every change is a channel, and the far end as the author ruled it holds.
+6. **Every channel is approached** by changes of the fragment, on every state at once.
+
+**Not claimed.** Item (iv) is a share of whole bills. **It is not said to be the chance of an outcome,** and Paper 5's words "every actual outcome probability" are not claimed of it. The Born rule is not derived. States, measurements and channels are approached and not reached. A state is families of preparations kept apart and pooled; not every physical mixture is said to be one. "Two systems" are two members of one context. It is proved on this fragment directly, not from Paper 5's premises S1 to S6 (record 259, Auditor 292). The end's scope names row 4344, which stays in the tree.
+
+### H9 · The older K5 end, on two held rings: three axes and back
+
+> ```math
+> C^{3}=(2+2i)\,\mathbb 1,
+> \qquad
+> C^{*}A_kC=2\,A_{k+1},
+> \qquad
+> A_jA_k=-A_kA_j\ \ (j\neq k)
+> ```
+>
+> where
+> - the member has two held rings, and what it holds is one two-part number $x\in\mathbb C^{2}$;
+> - $C$ is the **turn onto the next axis**, the number of two merged runs of the occupant;
+> - $A_0,A_1,A_2$ are the questions **along each of three axes**, each the matrix of one run;
+> - indices are taken round the three.
+
+**The physics.** A two-part number read along three axes is a qubit. The turn takes the question along each axis to the question along the next and is back after three, up to one number over all of it. The three questions anticommute, as the Pauli matrices do. A family is told by its ray alone, a size or phase over all of it is not seen, and the three questions settle everything that can be asked of it.
+
+**The math, step by step** (`APFBuilder.Derived658.the_older_K5_end_on_two_held_rings`, [row 5401](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_On_held_rings_the_ends_of_the_circle_and_the_field_and_the_older_K5_end_hold_with_no_premise_on_links_or_places_or_axes_and_three_questions_settle_what_two_rings_hold.lean)):
+1. **The moves are the occupant's own runs,** merged: the turn, the two sides, and the common knock ($i\,\mathbb 1$).
+2. **On rays.** With $\mathrm{ray}(P)=z(P)\,z(P)^{*}$, a branch $S$ of runs with number $R$ gives $\mathrm{ray}(S\cdot P)=R\,\mathrm{ray}(P)\,R^{*}$.
+3. **As events** the turn and the two sides keep every trace, the common knock changes nothing, and every event is completely positive.
+4. **Three axes and back** (`three_axes_and_back`, `the_turn_goes_round_the_axes`, `the_axes_are_unlike`). Neither $C$ nor $C^{2}$ is a number times the unit.
+5. **Told by its ray** (`told_by_its_ray`): rays equal up to a positive size answer every question alike.
+6. **Nothing more than the three** (`three_questions_settle_it`): two families that answer the three questions alike answer every question alike.
+
+**Scope** (record 267). A way with two headings along an axis is read as a member of two held rings; that a way of the grid is such is not shown. The three axes are three questions on two rings: the three directions of space are not derived. The older end's seventh part, on two ways and the fold, is not carried.
+
 ## Axiom audit
 
 ```

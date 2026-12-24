@@ -266,6 +266,92 @@ This card is pure algebra over the counts. The proof is the check.
 
 **What this page does not claim:** that the basement or the rulings follow from the six inputs, or that K3 holds for the algebra of several sites or for an arbitrary fragment.
 
+## Theorem cards: the ends on held rings (BASIS 76)
+
+These cards are for the ends of record that joined or were restated on 23 December 2026. Their files are on the `master-ledger` branch, and this board's `Board.lean` does not import them yet. Each card was written from the statement in the Lean file. The symbols are defined in each card and are not yet in [NOTATION.md](../../NOTATION.md).
+
+**The setting, for every card.** A context of $n$ held rings is read against one more, ring 0. A **reading** $p$ says, for each of the $2n$ listed outputs, marked or not. A family $P$ of readings has a **number** $z(P)\in\mathbb C^{n}$, one Gaussian number for each ring. A **run** $w$ is a list of ring moves (knocks and exchanges); it acts on numbers by a matrix $R(w)\in M_n(\mathbb C)$. A **hold** keeps no record. A **drawing** keeps one record and costs $\varepsilon>0$. The **book** is the set of records kept. Two things are supposed of what may be done: with an empty book a hold can be done and leaves it empty, and a drawing can be made exactly at a marked output and leaves the rings as they are. What may be done once a record is kept is left open (record 269).
+
+### H3 · K3: the common knock is the complex unit, and the circle is exact
+
+> ```math
+> J^{2}=-\mathbb 1,\quad J \text{ central},
+> \qquad
+> \mathrm{Settled}_r/\ker \;\cong\; SO(2),
+> \qquad
+> \mathrm{Settled}_n/\ker \;\cong\; U(n)
+> ```
+>
+> where
+> - $J$ is the **common knock**: every ring knocked once. On numbers it is multiplication by $i$;
+> - a **loop** is a family of runs that its own walk back undoes, to every completed score;
+> - a family of loops **settles** when the table of its completed scores does;
+> - $\mathrm{Settled}_r$ are the settled families that keep ring $r$ to itself, $\mathrm{Settled}_n$ all of them, and $\ker$ is what no completed score sees.
+
+**The physics.** Complex numbers are not assumed. One knock of every ring is in the readout, commutes with everything, and squares to minus one, so the readout algebra is complex. Continuous phase is not assumed either: a single run only comes near a given turn, but families of loops settle, and the settled families of one ring, counted up to what no experiment sees, are exactly the circle group. Those of the whole context are exactly the unitary group.
+
+**The math, step by step** (`APFBuilder.K3InForms.K3_in_forms`, [row 5521](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_K3_with_the_circle_exact_holds_with_its_same_object_said_in_forms_a_run_walked_back_and_all_rings_knocked_once_being_one_form_with_the_start_by_the_algebra_of_the_mark.lean)), for $n\ge2$:
+1. **Clause 14, loops.** A run walked back, either way about, can be done with an empty book, keeps no record, and ends at **one form with the start** (`a_run_walked_back_is_the_same_form`). A loop is one closed run of a context with rings for each member.
+2. **Clause 15.** Walking back is the adjoint and the inverse of a loop's turn, loops keep the two-ended form, and the form is positive.
+3. **Clause 13.** One ring's number is fixed by its signed count and that count after a knock; its rate of change along the loops is the count after a knock.
+4. **Clauses 16 to 18, exactly.** A turn's table is read off completed scores. $\mathrm{Settled}_r/\ker\cong SO(2)$ and $\mathrm{Settled}_n/\ker\cong U(n)$.
+5. **How fine.** Any unit $u$ is met within $2/N$ by a loop of at most $2N^{2}$ runs. No loop of $L$ runs that turns a ring by $z\neq1$ has $|z-1|^{2}<2/L$.
+6. **Clauses 19 and 20.** A turn carried from ring to ring keeps its way round, and a common turn goes through every family.
+7. **Clauses 21 to 23.** Knocks and exchanges generate the readout; the common knock is in it, central, with $J^{2}=-\mathbb 1$.
+8. **Clause 24.** A turn of ring 0 with a turn of the rings read is seen by no completed score exactly when the two are one turn.
+
+**Scope** (records 256, 269 and 272). "The same object" is said in forms: what the algebra of the mark makes one form. The continuous clauses are read to any fineness, as a closure. The algebra of several sites, and an arbitrary fragment, are not covered. K3's discharge names row 4208.
+
+### H4 · One drawing, one number, and the grid, said in forms
+
+> ```math
+> P \approx P' \;\Longleftrightarrow\; \text{every question that may be asked is paid alike on } P \text{ and } P',
+> \qquad
+> \mathrm{place}(w)=\mathrm{place}(w') \;\Longleftrightarrow\; \mathbf n(w)=\mathbf n(w')
+> ```
+>
+> where
+> - $P\approx P'$ says the two families are **one form**: the one, set beside the other turned over, is its own reverse, with each mark by a side of its own and the sides unnamed;
+> - $w$ is a run of hops, each a step forward or back along one of $d$ axes;
+> - $\mathbf n(w)\in\mathbb Z^{d}$ is its **oriented count**: steps forward less steps back, axis by axis;
+> - $\mathrm{place}(w)$ is the form of the marks the run leaves on held rings, a ring for each axis and one that no hop touches.
+
+**The physics.** Two families are the same thing when no question that can be asked, and paid for, tells them apart. From that alone: families with one drawing are one, families with one number are one, and one form has one number up to a phase over all of it. A lattice follows too. The places that runs reach are told apart only by their oriented counts, so they sit one to one in $\mathbb Z^{d}$, with the start at nought and each hop one step along its axis.
+
+**The math, step by step** (`APFBuilder.FamiliesAsForms`, [row 5520](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_With_each_mark_by_a_side_of_its_own_and_sides_unnamed_two_families_are_one_form_exactly_when_all_questions_are_paid_alike_so_one_drawing_one_number_and_the_grid_follow.lean)):
+1. **A row is its own reverse** exactly when as many of its forms are marked as not (`its_own_reverse_exactly_when`).
+2. **One form, paid alike** (`one_form_exactly_when_every_question_is_paid_alike`). What is paid is $\varepsilon/2$ for each mark left once each mark beside its reverse is gone.
+3. **One drawing, one form** (`one_drawing_one_form`).
+4. **One number, one form** (`one_number_one_form`), and one form gives every self-adjoint reading alike.
+5. **One place, one count** (`one_place_exactly_when_one_count`).
+6. **The grid** (`the_places_are_the_grid`). There is a one-to-one map $E$ from the places reached into $\mathbb Z^{d}$ with $E(\text{start})=0$ and $E(h\,w)=E(w)\pm\hat\mu$, and its image is the counts of the runs that can be made.
+
+**Scope** (records 268 and 272, Auditor 309 and 313). Two premises are shown and not counted: the empty run can be made, and a run that can be made can be made less its last hop. How two merged families are compared is a convention of comparison, justified at a price that is not nought (row 5522). The grid is of marks on held rings. That the places of the physical grid are such is not shown, and the number of directions is not derived.
+
+### H5 · The field and the circle, with nothing supposed of links or places
+
+> ```math
+> z\big(J\,F_x\big)=i\,z(F_x),\quad \sigma_L\big(J\,F_x,S\big)=\sigma_L(F_x,S)
+> \qquad\text{and}\qquad
+> z\big(\ell\cdot P\big)=N(\ell)\,z(P)
+> ```
+>
+> where
+> - $F_x$ is whatever family of readings there is at a point $x$, and $J$ knocks all of it;
+> - $\sigma_L(\cdot,S)$ is the share of any question $S$;
+> - $\ell$ is a **link**, read as the held ways it carries, and $N(\ell)$ is the Gaussian number of those ways;
+> - $\ell\cdot P$ is what a family $P$ holds after crossing the link by the runs those ways give.
+
+**The physics.** The field: one knock of everything at a point turns its number by a quarter turn, at every point at once, and no question at any point can see it. That is a global phase. The circle: a link multiplies what crosses it by its number, and there is a link whose two sides survive in unequal amounts, so the turns that runs over links make come near every point of the circle. That is the gauge group $U(1)$, approached and not assumed.
+
+**The math, step by step** (`APFBuilder.Derived658`, [row 5401](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Theorems/Thm_APFBuilder_On_held_rings_the_ends_of_the_circle_and_the_field_and_the_older_K5_end_hold_with_no_premise_on_links_or_places_or_axes_and_three_questions_settle_what_two_rings_hold.lean)):
+1. **A link acts as its number** (`a_link_acts_as_its_number`).
+2. **There is such a link** (`there_is_such_a_link`): two of one held way and one of another. It is checked by computation.
+3. **The circle's end** (`the_circles_end_on_held_rings`): the turns of runs over links are dense in the circle.
+4. **The field's end** (`the_fields_end_on_held_rings`): $z(JF_x)=i\,z(F_x)$ and every share is unchanged, for any family of contexts at each point.
+
+**Scope** (record 267). A link is read as the held ways it carries; that a link of the grid is such is not shown. Nothing is supposed of what a place is. Record 107 and call 30 are no longer needed by these ends; neither is derived as worded.
+
 ## Axiom audit
 
 ```
