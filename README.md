@@ -12,26 +12,24 @@ The chain follows Paper 5 of the Admissibility Physics Framework (APF), which se
 
 | Stage | What it supplies | In standard terms |
 |---|---|---|
-| **K1**, the score | a number for each pairing of a preparation with a test | a Hermitian form on outcomes |
+| **K1**, the score | a number for each pairing of a preparation with a test | an ordered bilinear pairing, faithful, with a nonnegative diagonal |
 | **K2**, the readout algebra | what can be read, and when two readings are the same | the algebra of observables |
 | **K3**, the quarter turn | a step whose square turns every sign | the complex unit *i*; the algebra is complex |
-| **K4**, two systems together | how two things held together are read | the tensor product |
+| **K4**, two systems together | how two members of one context are read together | the tensor product |
 | **K5**, the Choi corner | which processes stay sound on part of a larger whole | complete positivity |
 | **The closing theorem** | states, effects, measurements and processes, with the rule that reads one against another | the trace form, tr(ρE) |
 
 ### Where it stands (23 December 2026)
 
-**All five stages and the closing theorem are proved together in one setting.** The setting is a fragment of held rings: the settled states of Spencer-Brown's modulator, the eight-mark circuit of *Laws of Form*, which is what this framework places at a point. On that fragment every proof is complete, with no `sorry`, on Lean's three standard axioms or fewer.
+**All five stages and the closing theorem are proved together in one setting.** The proofs use a fixed fragment of held rings with listed, calibrated outputs. Spencer-Brown's eight-mark modulator from *Laws of Form*, read in its settled states, gives a concrete realization. On that fragment every proof is complete, with no `sorry`, on Lean's three standard axioms or fewer.
 
-**They stand on five premises and one calculus.** On 8 December the chain's ends stood on 39 of the author's calls. At release V1.7, on 22 December, they stood on 13. Today they stand on 5. A premise leaves the count only when no end reaches it, by its statement or by its proof, and only after an independent audit of the count. The five are:
+**They stand on three premises and one calculus.** On 8 December the chain's ends stood on 39 of the author's calls. At release V1.7, on 22 December, they stood on 13. Today they stand on 3. A premise leaves the count only when no end reaches it, by its statement or by its proof, and only after an independent audit of the count. The three are:
 
-1. The world is instantiated: distinctions are drawn, each kept record is paid for, and nothing else is (B06).
-2. Marks of one kind drawn side by side add, and a mark beside its reverse leaves nothing (oriented multiplicity, said of records).
-3. A context is held rings, read as the number of its ways (call 8).
-4. A hold of a context rearranges the outputs of its held rings, each turned over or not (record 193).
-5. The carrier is the raw form of the occupant (record 165).
+1. **B06.** An actual occupant carries an irreducibly joint family. One complete protocol in its original class can serve the whole family from an original input within capacity. The process pays the context's fixed positive price once for each distinct record it keeps, and nothing else. (This is a short description; the full sentence is in [FOUNDATION_INPUTS](Inputs/FOUNDATION_INPUTS.json).)
+2. **Call 8.** A context is held rings, read as the number of its ways.
+3. **Record 193.** A hold of a context rearranges the listed outputs of its held rings, each turned over or not, and respects the common knock.
 
-The calculus is Spencer-Brown's *Laws of Form*. It is the language the premises are written in, and it is shown beside the count and not counted. A count of four is prepared and with the Auditor (BASIS 77), and is not yet of record.
+The calculus is Spencer-Brown's *Laws of Form*. It is the language the premises are written in, and it is shown beside the count and not counted.
 
 ### What is not shown
 
@@ -40,14 +38,14 @@ The chain is not yet a derivation of quantum mechanics, and this page should not
 - **Probability.** The closing theorem gives the trace rule's form as a share of whole bills: what a question is paid, out of what all its answers are paid. That an answer comes with a chance, and that its chance is its share, is not proved. **The Born rule is not derived.**
 - **Generality.** The proofs are of one fragment of held rings. Paper 5's stages for an arbitrary fragment of the world, and its closing theorem from its own premises, are not proved.
 - **Systems prepared apart.** "Two systems" here are two members of one context. Two things prepared separately and then brought together are outside the claim.
-- **The premises, and how the count fell.** Three of the five are the author's rulings, recorded with his words and the time. The count fell mostly by narrowing what the ends say: an older end was retired, or replaced by one that claims less and needs less. One item is different. Call 7, "objects no record tells apart are one", left because the three ends that used it are now proved on held rings, in a narrower scope. Twenty-five further readings say how a clause of Paper 5 is taken on this fragment. They are disclosed with the count, audited for faithfulness, and not counted.
+- **The premises, and how the count fell.** Two of the three are the author's rulings, recorded with his words and the time. The count fell mostly by narrowing the setting and replacing earlier results. In some cases a proof supplied what had been assumed: the three ends that used "objects no record tells apart are one" are now proved on held rings, and Paper 5's carrier is proved to be made of the occupant's raw forms. Twenty-eight further readings say how a clause of Paper 5 is taken on this fragment. They are disclosed with the count, audited for faithfulness, and not counted.
 
 ## Status, read before anything else
 
 - **Every theorem is proved as stated, with no sorry,** on Lean's standard axioms (propext, Classical.choice, Quot.sound) or fewer. Each board's audit (below) shows this for every theorem in its chain.
-- **The chain is proved in a supplied world,** on the author's rulings, readings and inputs. At the builder's BASIS version 76 (23 December 2026), 5 inputs and the calculus stand behind the chain's twenty ends of record: B06, oriented multiplicity, call 8 and records 165 and 193. Twenty-five statement readings are disclosed and not counted, and no item is open. At release V1.7 the number was 13; [the Calls page](Boards/Calls) gives each step and what it gave up.
-- **K1 to K5 are discharged on one fragment, and only there.** On one fragment of held rings of the rebuilt occupant, each of Paper 5's K1 to K5 is proved, and the author ruled each discharged in the scope the Auditor gave (records 253, 255, 256, 257 and 258). The six items of Paper 5's closing theorem are proved together on the same fragment, on four readings (record 259). Its item (iv) is about shares of whole bills. That an answer comes with a chance, or that its chance is its share, is not proved. The scopes are on [the Calls page](Boards/Calls). Since V1.7 these ends are restated: K1 and K3 in forms, and K2, K4, K5 and the closing theorem with the rule for what follows a kept record left open. The discharges name the earlier rows, which stay in the tree.
-- **The tree on `main` is V1.7's,** rows to 4420. Rows 4421 to 5581, the new ends among them, are on the [`master-ledger`](https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/master-ledger) branch until the next release carries them. Each board's file list and audit are V1.7's.
+- **The chain is proved in a supplied world,** on the author's rulings, readings and inputs. At the builder's BASIS version 78 (23 December 2026), 3 inputs and the calculus stand behind the chain's twenty ends of record: B06, call 8 and record 193. Twenty-eight statement readings are disclosed and not counted, and no item is open. At release V1.7 the number was 13; [the Calls page](Boards/Calls) gives each step and what it gave up.
+- **K1 to K5 are discharged on one fragment, and only there.** On one fragment of held rings of the rebuilt occupant, each of Paper 5's K1 to K5 is proved, and the author ruled each discharged in the scope the Auditor gave (records 253, 255, 256, 257 and 258). The six items of Paper 5's closing theorem are proved together on the same fragment, on four readings (record 259). Its item (iv) is about shares of whole bills. That an answer comes with a chance, or that its chance is its share, is not proved. The scopes are on [the Calls page](Boards/Calls). Since V1.7 these ends are restated: K1 and K3 in forms, K2 with its carrier said, and K4, K5 and the closing theorem with the rule for what follows a kept record left open, all with a family scored by its members' own scores added up. The discharges name the earlier rows, which stay in the tree.
+- **The tree on `main` is V1.7's,** rows to 4420. Rows 4421 to 5611, the new ends among them, are on the [`master-ledger`](https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/master-ledger) branch until the next release carries them. Each board's file list and audit are V1.7's.
 - **Nothing here is derived from the six inputs** (FOUNDATION_INPUTS, revision 2026-12-21.3).
 - **What this repository does not claim:** that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. Nor that K1 to K5 are discharged for an arbitrary fragment, or anywhere outside those five scopes. Nor that two systems prepared apart compose as quantum theory says: that has been outside the claim since record 266.
 
@@ -85,7 +83,7 @@ flowchart TD
     K3C["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/K3Chain'>The K3 chain</a></b><br/>from the re-entering mark<br/>to the complex unit"]
     ASM["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The assembly theorem</a></b><br/>in the tube-form world, from the mark<br/>to the far end as ruled, at every<br/>situation, no open condition"]
     FEW["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Map'>The far end, in the tube-form world</a></b><br/>effects, states and the trace rule<br/>p = tr(ρE): met"]
-    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>5 inputs and the calculus</a></b><br/>behind the chain's ends of record<br/>(BASIS 76)"]
+    CALLS["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>3 inputs and the calculus</a></b><br/>behind the chain's ends of record<br/>(BASIS 78)"]
     HR["<b><a href='https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/main/Boards/Calls'>One fragment of held rings</a></b><br/>K1 to K5 each discharged there by ruling;<br/>Paper 5's six closing items together, with a<br/>share of whole bills in place of a chance"]
 
     GAP["<b>The derivation from the six inputs</b><br/>not done: nothing in the chain<br/>is derived from the inputs yet"]
@@ -152,7 +150,7 @@ The same colours mean the same thing on every page.
 | [`Boards/K1K2`](Boards/K1K2) | K1 and K2: the score and the readout algebra | 107 | 485 |
 | [`Boards/K3Chain`](Boards/K3Chain) | The K3 chain: from the sentence to the complex unit | 67 | 707 |
 | [`Boards/K4`](Boards/K4) | K4: two systems together (clauses 25 to 28) | 24 | 377 |
-| [`Boards/Calls`](Boards/Calls) | The calls: the inputs behind the chain's ends of record (BASIS 76; entries as at BASIS 71) | 40 | 619 |
+| [`Boards/Calls`](Boards/Calls) | The calls: the inputs behind the chain's ends of record (BASIS 78; entries as at BASIS 71) | 40 | 619 |
 
 Lean builds one copy of each module, so the boards share the one tree in `Chain/`. A board's "tree" is its entry file and everything that file imports. `FILES.txt` in each board lists that tree.
 
