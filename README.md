@@ -39,6 +39,18 @@ The chain is not yet a derivation of quantum mechanics, and this page should not
 - **Systems prepared apart.** "Two systems" here are two members of one context. Two things prepared separately and then brought together are outside the claim.
 - **The premises, and how the count fell.** B06 is an input. Record 193 is the author's ruling, recorded with his words and the time, and it is not derived. The count fell mostly by narrowing the setting and replacing earlier results. The last step, on 24 December, is of that kind: the claim that a context is held rings left the count because the results are now said of the example, where it is proved, and not of every context. In some cases a proof supplied what had been assumed: the three ends that used "objects no record tells apart are one" are now proved on held rings, and Paper 5's carrier is proved to be made of the occupant's raw forms. Paper 5 is written in words, and Lean needs exact statements. Twenty-nine notes record how each unclear phrase was taken, or what the example is. For instance, "two systems" means two members of one context. These notes are not assumptions about the world, so they are not counted, but they do limit what is proved. The Auditor checked them against Paper 5, and they are listed with the count.
 
+### How this was made
+
+This work is a collaboration between one person and several AI systems.
+
+**Ethan Brooke is the author.** The framework and the questions are his. He decides what each idea means, which results count and in what scope, and what is released. His rulings are recorded with his words and the date. He is responsible for the claims.
+
+**The AI systems are sessions of Claude (Anthropic) and Codex (OpenAI).** Each has a set job, such as proving, checking, building the tree or drawing. They wrote the Lean code and most of the text, including this section. They also proposed many of the definitions, proof routes and wordings, some of them in the premises. The author accepted, changed or rejected them.
+
+**What checks the work.** Lean checks every proof, whoever wrote it. It does not check that a statement means what the words around it say, or that a premise is true of the world. For that we rely on the author, and on AI sessions checking each other. This is weaker than outside review. AI systems can share blind spots, and they have made mistakes here. Those we found are corrected in the project's records.
+
+**No outside expert has reviewed this work yet.** Questions are welcome, and so are corrections. Please write to Ethan Brooke at brooke.ethan@gmail.com, or open an issue on [GitHub](https://github.com/Ethan-Brooke/The-Quantum-Chain/issues).
+
 ## Status, read before anything else
 
 - **Every theorem is proved as stated, with no sorry,** on Lean's standard axioms (propext, Classical.choice, Quot.sound) or fewer. Each board's audit (below) shows this for every theorem in its chain.
