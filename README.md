@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25022021.svg)](https://doi.org/10.5281/zenodo.25022021)
 
-**Website: [ethan-brooke.github.io/The-Quantum-Chain](https://ethan-brooke.github.io/The-Quantum-Chain/)**, the chain as an explorable map, with every theorem opening into its physics, its math step by step, and its Lean proof.
+**Website: [ethan-brooke.github.io/The-Quantum-Chain](https://ethan-brooke.github.io/The-Quantum-Chain/)**, the chain as an explorable map, with twenty-four theorem cards. Each card opens into its physics and its math step by step, and names its Lean theorem.
 
 ## Overview
 
@@ -23,7 +23,7 @@ The chain follows Paper 5 of the Admissibility Physics Framework (APF), which se
 
 **All five stages and the closing theorem are proved together on one example.** The example is built from Spencer-Brown's eight-mark modulators, from *Laws of Form*. They start settled and stand side by side, with one of them as the reference, and a fixed list of their outputs is read. On that example every proof is complete, with no `sorry`, on Lean's three standard axioms or fewer.
 
-**They stand on two premises and one calculus.** On 8 December the chain's ends stood on 39 of the author's calls. At release V1.7, on 22 December, they stood on 13. Today they stand on 2. A premise leaves the count only when no end reaches it, by its statement or by its proof, and only after an independent audit of the count. The two are:
+**They stand on two premises and one calculus.** On 8 December the chain's ends stood on 39 of the author's calls. At release V1.7, on 22 December, they stood on 13 premises. Today they stand on 2. The 39 are not counted quite like the other two: the inputs have been counted in since 9 December, and readings of Paper 5's clauses have been listed apart since 16 December. Since V1.7 a premise has left the count only when no end reaches it, by its statement or by its proof, and only after the project's Auditor had checked the count. The Auditor is a seat of this project, separate from the one that builds the tree, and not an outside reviewer. The two are:
 
 1. **B06.** An actual occupant carries an irreducibly joint family. One complete protocol in its original class can serve the whole family from an original input within capacity. The process pays the context's fixed positive price once for each distinct record it keeps, and nothing else. (This is a short description; the full sentence is in [FOUNDATION_INPUTS](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Inputs/FOUNDATION_INPUTS.json).)
 2. **Record 193.** A hold of a context rearranges the listed outputs of its held rings, each turned over or not, and respects the common knock.
@@ -44,7 +44,7 @@ The chain is not yet a derivation of quantum mechanics, and this page should not
 - **Every theorem is proved as stated, with no sorry,** on Lean's standard axioms (propext, Classical.choice, Quot.sound) or fewer. Each board's audit (below) shows this for every theorem in its chain.
 - **The chain is proved in a supplied world,** on the author's rulings, readings and inputs. At the builder's BASIS version 79 (24 December 2026), 2 inputs and the calculus stand behind the chain's twenty ends of record: B06 and record 193. Twenty-nine statement readings are disclosed and not counted, and no item is open. At release V1.7 the number was 13; [the Calls page](Boards/Calls) gives each step and what it gave up.
 - **K1 to K5 are discharged on one fragment, and only there.** On one fragment of held rings of the rebuilt occupant, each of Paper 5's K1 to K5 is proved, and the author ruled each discharged in the scope the Auditor gave (records 253, 255, 256, 257 and 258). The six items of Paper 5's closing theorem are proved together on the same fragment, on four readings (record 259). Its item (iv) is about shares of whole bills. That an answer comes with a chance, or that its chance is its share, is not proved. The scopes are on [the Calls page](Boards/Calls). Since V1.7 these ends are restated: K1 and K3 in forms, K2 with its carrier said, and K4, K5 and the closing theorem with the rule for what follows a kept record left open, all with a family scored by its members' own scores added up, and all said of the one example drawn in modulators ([row 5615](https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/main/Chain/Theorems/Thm_APFSib_K1_to_K5_and_the_closing_theorem_hold_on_the_occupant_whose_rings_are_Spencer_Browns_modulators_started_settled_side_by_side.lean), record 278). The discharges name the earlier rows, which stay in the tree.
-- **The tree is the master's to row 5617.** Release V1.8 adds rows 4421 to 5617, the new ends among them, carried byte for byte. Most of the added rows are research rows: they stand under no end. The working tree goes on, row by row, on the [`master-ledger`](https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/master-ledger) branch. The Calls board imports every end of record; the other four boards' file lists and audits are those of V1.7, and come out the same on this tree.
+- **The tree is the master's to row 5617.** Release V1.8 adds rows 4421 to 5617, the new ends among them, carried byte for byte. Row 549's file is left out because it raises a recursion limit; row 878, its successor, is in. Most of the added rows are research rows: they stand under no end. The working tree goes on, row by row, on the [`master-ledger`](https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/master-ledger) branch. The Calls board imports every end of record; the other four boards' file lists and audits are those of V1.7, and come out the same on this tree.
 - **The two premises are taken as given.** B06 is a sentence of FOUNDATION_INPUTS (revision 2026-12-21.3), and record 193 is the author's ruling. Neither is derived. Nor do the ends follow from the two alone: the calculus, the twenty-nine readings and the choice of the example stand beside them.
 - **What this repository does not claim:** that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived. Nor that K1 to K5 are discharged for an arbitrary fragment, or anywhere outside those five scopes. Nor that two systems prepared apart compose as quantum theory says: that has been outside the claim since record 266.
 
@@ -137,7 +137,7 @@ The same colours mean the same thing on every page.
 
 | Folder | What | Lean files |
 |---|---|---|
-| `Chain/Definitions`, `Chain/Theorems` | The tree: every definition and theorem file of the chain, once | 6,599 |
+| `Chain/Definitions`, `Chain/Theorems` | The tree: every definition and theorem file of the chain, once. Two superseded copies, kept for history in `Chain/Theorems/Old`, are not in this number | 6,599 |
 | `Boards/` | One folder for each of the five whiteboards the work is mapped on. Each has an entry file, its file list with sha256, an axiom audit and a README | 5 boards |
 | `Checks/` | Check files and libraries: the Seeker's ports and check libraries, the *Laws of Form* series, and frame, knock, tube and way-round checks. They are checks of the chain, not part of it | 597 |
 
