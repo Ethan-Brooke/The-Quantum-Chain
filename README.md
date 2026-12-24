@@ -4,7 +4,46 @@
 
 **Website: [ethan-brooke.github.io/The-Quantum-Chain](https://ethan-brooke.github.io/The-Quantum-Chain/)**, the chain as an explorable map, with every theorem opening into its physics, its math step by step, and its Lean proof.
 
-The Lean 4 formalization of the quantum chain of the Admissibility Physics Framework (APF). It goes from the score (Paper 5, K1) through the readout algebra (K2), the quarter turn (K3) and two systems together (K4 and K5) to the far end: effects, states and the trace rule.
+## Overview
+
+Quantum theory is usually taken as given. States are vectors, observables are operators, the numbers are complex, and probabilities come from the trace rule. This repository asks how much of that can be proved instead of assumed. It starts from a short list of stated premises about what a finite physical context can hold and record, and it works in Lean 4, where every step is checked by machine.
+
+The chain follows Paper 5 of the Admissibility Physics Framework (APF), which sets out what a quantum theory has to supply, in five stages and a closing theorem.
+
+| Stage | What it supplies | In standard terms |
+|---|---|---|
+| **K1**, the score | a number for each pairing of a preparation with a test | a Hermitian form on outcomes |
+| **K2**, the readout algebra | what can be read, and when two readings are the same | the algebra of observables |
+| **K3**, the quarter turn | a step whose square turns every sign | the complex unit *i*; the algebra is complex |
+| **K4**, two systems together | how two things held together are read | the tensor product |
+| **K5**, the Choi corner | which processes stay sound on part of a larger whole | complete positivity |
+| **The closing theorem** | states, effects, measurements and processes, with the rule that reads one against another | the trace form, tr(ρE) |
+
+### Where it stands (23 December 2026)
+
+**All five stages and the closing theorem are proved together in one setting.** The setting is a fragment of held rings: the settled states of Spencer-Brown's modulator, the eight-mark circuit of *Laws of Form*, which is what this framework places at a point. On that fragment every proof is complete, with no `sorry`, on Lean's three standard axioms or fewer.
+
+**They stand on six premises and one calculus.** On 8 December the chain's ends stood on 39 of the author's calls. On 16 December they stood on 13. Today they stand on 6. A premise leaves the count only when no end reaches it, by its statement or by its proof, and only after an independent audit of the count. The six are:
+
+1. A physical object is its admissible continuation profile (B01).
+2. The world is instantiated: distinctions are drawn, each kept record is paid for, and nothing else is (B06).
+3. Marks of one kind drawn side by side add, and a mark beside its reverse leaves nothing (oriented multiplicity, said of records).
+4. A context is held rings, read as the number of its ways (call 8).
+5. A hold of a context rearranges the outputs of its held rings, each turned over or not (record 193).
+6. The carrier is the raw form of the occupant (record 165).
+
+The calculus is Spencer-Brown's *Laws of Form*. It is the language the premises are written in, and it is shown beside the count and not counted. A count of five, in which the first premise is no longer needed, is prepared and with the Auditor (BASIS 76).
+
+### What is not shown
+
+The chain is not yet a derivation of quantum mechanics, and this page should not be read as one. Four things stand between.
+
+- **Probability.** The closing theorem gives the trace rule's form as a share of whole bills: what a question is paid, out of what all its answers are paid. That an answer comes with a chance, and that its chance is its share, is not proved. **The Born rule is not derived.**
+- **Generality.** The proofs are of one fragment of held rings. Paper 5's stages for an arbitrary fragment of the world, and its closing theorem from its own premises, are not proved.
+- **Systems prepared apart.** "Two systems" here are two members of one context. Two things prepared separately and then brought together are outside the claim.
+- **The premises.** Three of the six are the author's rulings, recorded with his words and the time. Twenty-four further readings say how a clause of Paper 5 is taken on this fragment. They are disclosed with the count, audited for faithfulness, and not counted. None of this is derived from anything deeper.
+
+The sections below give the detail at the last release, V1.7 (22 December, 13 inputs). The count has moved since; the board pages follow at the next release.
 
 Author: Ethan Brooke ([ORCID 0009-0001-2261-4682](https://orcid.org/0009-0001-2261-4682)). The files were written in the author's Prove2Me work, fall 2026, by the seats named in each file's header (the builder, Sib and the Seeker), on the author's rulings.
 
