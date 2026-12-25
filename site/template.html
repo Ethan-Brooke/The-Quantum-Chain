@@ -56,15 +56,15 @@ pre,.scroll{overflow-x:auto}
 <header class="plate band">
 <div class="wrap" style="max-width:1240px">
 <h1>The Quantum Chain</h1>
-<p class="lede">Quantum theory is usually taken as given. How much of it can be proved instead of assumed? This is a chain of theorems, checked by machine in Lean 4, from two premises and Spencer-Brown's calculus to the trace form of quantum theory. The map shows how each stage stands. Choose a station to open its page, then open its theorem cards: the physics, the math step by step, and the name of the theorem in Lean.</p>
+<p class="lede">Quantum theory is usually taken as given. How much of it can be proved instead of assumed? This is a chain of theorems, checked by machine in Lean 4, from Spencer-Brown's calculus of one mark to the trace form of quantum theory, proved on one drawn example. The map shows how each stage stands. Choose a station to open its page, then open its theorem cards: the physics, the math step by step, and the name of the theorem in Lean.</p>
 <div class="scroll"><div class="route" id="route"><svg id="routeSvg" role="img" aria-label="Route map of the chain"></svg></div></div>
 <div class="key">
 <span><i style="background:#7fd18a"></i>Proved in Lean</span>
-<span><i style="background:#8fb8ff"></i>Proved on the two premises</span>
+<span><i style="background:#8fb8ff"></i>Proved on the one drawn example</span>
 <span><i style="background:#f2c94c"></i>Taken as given</span>
 <span><i style="background:#ff8a80"></i>Not yet done</span>
 </div>
-<p class="claim">Every theorem here is proved as stated, on Lean's standard axioms, with no sorry. The chain is proved in a supplied world on the author's rulings: at release V1.8 (BASIS 79), two premises and the calculus stand behind its ends: B06, a sentence of FOUNDATION_INPUTS, and record 193, the author's ruling on what a hold does. Neither is derived. K1 to K5 and Paper 5's six closing items are proved together on one example, drawn in Spencer-Brown's modulators, with a share of whole bills in place of a chance. No claim is made that every context has that form, and nothing here claims that Born's rule is derived. An older model, the tube-form world, is on the page of the far end. Source: <a href="https://github.com/Ethan-Brooke/The-Quantum-Chain">github.com/Ethan-Brooke/The-Quantum-Chain</a>. <a href="https://admissibilityphysics.com/quantum-chain/">APF status boards</a> · <a href="https://doi.org/10.5281/zenodo.25022021">archive</a>.</p>
+<p class="claim">Every theorem here is proved as stated, on Lean's standard axioms, with no sorry. The chain is proved in a supplied world, on the author's rulings and readings. At release V1.9 (BASIS 81): for this one drawn example, the twenty results stand on the calculus of the Laws of Form alone, with 31 readings disclosed. This says what the drawing proves, and nothing of the world. The twenty include K1 to K5 and Paper 5's six closing items, with a share of whole bills in place of a chance. What the last two premises ask, B06 and record 193, is proved of the drawing, and neither is derived of the world. No claim is made that every context has that form, and nothing here claims that Born's rule is derived. An older model, the tube-form world, is on the page of the far end. Source: <a href="https://github.com/Ethan-Brooke/The-Quantum-Chain">github.com/Ethan-Brooke/The-Quantum-Chain</a>. <a href="https://admissibilityphysics.com/quantum-chain/">APF status boards</a> · <a href="https://doi.org/10.5281/zenodo.25022021">archive</a>.</p>
 </div>
 </header>
 
@@ -117,7 +117,7 @@ th,td{border-bottom:1px solid var(--rule);padding:7px 8px;text-align:left;vertic
 <script>
 {
 const C={g:'#7fd18a',b:'#8fb8ff',y:'#f2c94c',r:'#ff8a80',v:'#c9a6ff'};
-const A=[{t:'Two premises',u:'and one calculus',s:'y',h:'calls'},{t:'K1',u:'the score',s:'b',h:'k1k2'},{t:'K2',u:'readout algebra',s:'b',h:'k1k2'},{t:'K3',u:'the quarter turn',s:'b',h:'k3'},{t:'K4',u:'two members',s:'b',h:'k4'},{t:'K5',u:'Choi corner',s:'b',h:'map'},{t:'Closing theorem',u:'the trace form',s:'b',h:'map'},{t:'Probability',u:'is a share a chance?',s:'r',h:'overview',gap:1}];
+const A=[{t:'One calculus',u:'and 31 readings',s:'y',h:'calls'},{t:'K1',u:'the score',s:'b',h:'k1k2'},{t:'K2',u:'readout algebra',s:'b',h:'k1k2'},{t:'K3',u:'the quarter turn',s:'b',h:'k3'},{t:'K4',u:'two members',s:'b',h:'k4'},{t:'K5',u:'Choi corner',s:'b',h:'map'},{t:'Closing theorem',u:'the trace form',s:'b',h:'map'},{t:'Probability',u:'is a share a chance?',s:'r',h:'overview',gap:1}];
 const B=[{t:'K1',u:'the score',s:'g',h:'k1k2'},{t:'K2',u:'readout algebra',s:'g',h:'k1k2'},{t:'K3',u:'one site only',s:'g',h:'k3'},{t:'K4',u:'two systems',s:'r',h:'k4'},{t:'K5',u:'Choi corner',s:'r',h:'map'},{t:'Far end',u:'the trace rule',s:'r',h:'map'}];
 const svg=document.getElementById('routeSvg');
 const esc=t=>String(t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
@@ -127,7 +127,7 @@ const seg=(x1,y1,x2,y2,dash,col)=>`<line x1="${x1}" y1="${y1}" x2="${x2}" y2="${
 const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;let s='';
  if(W>=780){const m=70,ya=H*.36,yb=H*.76;
   const xa=i=>m+i*(W-2*m)/(A.length-1);const xb=i=>xa(i+1);
-  s+=`<text x="${m-40}" y="20" fill="#8fd3ff" font-size="14">On one example, drawn in Spencer-Brown's modulators</text>`;
+  s+=`<text x="${m-40}" y="20" fill="#8fd3ff" font-size="14">On one drawn example, and nothing of the world</text>`;
   s+=`<text x="${m-40}" y="${yb-42}" fill="#8fd3ff" font-size="14">For any fragment of the world</text>`;
   for(let i=0;i<A.length-1;i++)s+=seg(xa(i),ya,xa(i+1),ya,A[i+1].gap);
   for(let i=0;i<B.length-1;i++)s+=seg(xb(i),yb,xb(i+1),yb,B[i+1].s==='r');
@@ -135,7 +135,7 @@ const draw=()=>{const W=svg.clientWidth,H=svg.clientHeight;let s='';
   A.forEach((n,i)=>s+=node(xa(i),ya,n,xa(i),ya-44,'middle',fs));B.forEach((n,i)=>s+=node(xb(i),yb,n,xb(i),yb+34,'middle',fs));
  }else{const t=40,ya=i=>t+i*(H-t-30)/(A.length-1),xA=16,xB=Math.max(W*.55,176);
   const yb=i=>ya(i+1);
-  s+=`<text x="0" y="14" fill="#8fd3ff" font-size="13">On one example</text><text x="${xB-14}" y="${ya(1)-26}" fill="#8fd3ff" font-size="13">Any fragment</text>`;
+  s+=`<text x="0" y="14" fill="#8fd3ff" font-size="13">On one drawn example</text><text x="${xB-14}" y="${ya(1)-26}" fill="#8fd3ff" font-size="13">Any fragment</text>`;
   for(let i=0;i<A.length-1;i++)s+=seg(xA,ya(i),xA,ya(i+1),A[i+1].gap);
   for(let i=0;i<B.length-1;i++)s+=seg(xB,yb(i),xB,yb(i+1),B[i+1].s==='r');
   A.forEach((n,i)=>s+=node(xA,ya(i),n,xA+22,ya(i)-2,'start',13));B.forEach((n,i)=>s+=node(xB,yb(i),n,xB+22,yb(i)-2,'start',13));

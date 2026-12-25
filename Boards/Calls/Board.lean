@@ -1,14 +1,13 @@
 /-
 Board Calls: imports the end modules of this whiteboard. `lake build Boards.Calls.Board` builds exactly its chain.
-The ends of record at the builder's BASIS version 79 (24 December 2026), twenty theorems in nine files: row 5615 (K1 to
-K5 and the closing theorem on the occupant drawn in Spencer-Brown's modulators, record 278), row 5616 (one drawing, one
-number, a family's number as its members' sum, and the circle, on contexts drawn in modulators), row 5617 (K2's ends with
-clause 5, on numbers of families drawn in modulators), row 5608 (the grid in forms, the field on held rings, and the older
-K5 end on two held rings), row 752 (the exchange of two rings is their heading turn then the first knocked twice, and the
-knocks and heading turns generate every complex map), row 923 (K2's ends read on S's raw form), row 920 (K1's end on
-tallies), and rows 2287 and 2291 (the far end on n rings, and its item (vi)).
-With them, kept as entries, the ends of earlier BASIS versions they replace and the forms they stand beside. Of BASIS 72
-to 78: rows 5401, 5449, 5497, 5520, 5521, 5579, 5581, 5603, 5606, 5607 and 5609. Of BASIS 71 and before: rows 814, 1572,
+The ends of record at the builder's BASIS version 81 (24 December 2026), twenty theorems in four files, all on one drawn
+example (records 283 and 284): row 5683 (K1 to K5, the closing theorem, the field's end and the older K5 end, on the page
+with its records drawn), row 5673 (one drawing, one number, the grid, the circle, the exchange of two rings, every complex
+map, and the ends on whole Gaussian numbers and on tallies, in lines crossed), row 5647 (a family's number is its members'
+sum) and row 5675 (the far end on n rings, and its item (vi)). Row 5631 is K1 to K5 and the closing theorem at BASIS 80.
+Beside them, under no end, the companions of rows 5684 to 5731.
+With them, kept as entries, the ends of earlier BASIS versions they replace and the forms they stand beside. Of BASIS 79:
+rows 5615, 5616, 5617, 5608, 752, 923, 920, 2287 and 2291. Of BASIS 72 to 78: rows 5401, 5449, 5497, 5520, 5521, 5579, 5581, 5603, 5606, 5607 and 5609. Of BASIS 71 and before: rows 814, 1572,
 933, 2283, 2272 and 2277, and on held rings rows 4127, 4157, 4208, 4273, 4321 and 4344; row 877 (the grid without ruling
 A), row 918 (K2's ends on tallies), row 880 (the circle with the knock respected and walking back the mirror), rows 745 to
 751 (K2's readout on n rings), row 562 (one tally and K3's end in the installed sentence's own scope), row 528 (the
@@ -73,3 +72,16 @@ import Theorems.Thm_APFBuilder_With_the_added_up_score_Paper_5s_carrier_is_made_
 import Theorems.Thm_APFSib_K1_to_K5_and_the_closing_theorem_hold_on_the_occupant_whose_rings_are_Spencer_Browns_modulators_started_settled_side_by_side
 import Theorems.Thm_APFSib_One_drawing_one_number_a_familys_number_and_the_circles_end_are_said_of_contexts_drawn_in_modulators
 import Theorems.Thm_APFSib_The_K2_ends_on_whole_Gaussian_numbers_and_twice_any_of_them_is_the_number_of_a_family_drawn_in_modulators
+import Theorems.Thm_APFSib_K1_to_K5_and_the_closing_theorem_hold_on_the_occupant_whose_rings_and_movers_are_both_drawn_in_marks_and_whose_every_hold_is_a_run_of_crossings
+import Theorems.Thm_APFSib_Fourteen_results_said_of_runs_of_crossings_on_the_drawn_form_among_them_that_a_familys_number_is_its_members_numbers_added_up
+import Theorems.Thm_APFSib_Twelve_more_results_hold_in_lines_crossed_among_them_one_drawing_one_form_and_one_number_one_form_and_the_grid_and_the_older_K1_K2_and_K5
+import Theorems.Thm_APFSib_The_older_far_end_and_the_older_fragment_hold_in_lines_crossed_on_the_occupant_drawn_in_marks
+import Theorems.Thm_APFBuilder_On_the_page_what_is_recorded_stays_so_the_bill_counts_the_marks_that_stay_and_B06s_nine_sentences_K1_to_K5_and_the_closing_theorem_ask_for_no_price_or_room
+import Theorems.Thm_APFSib_Every_context_whose_own_steps_can_do_the_common_knock_has_its_ends_whatever_it_is_made_of_and_however_few_its_holds
+import Theorems.Thm_APFSib_With_rings_side_by_side_what_rests_is_what_is_at_each_ring_by_itself_and_a_merge_is_had_exactly_when_it_asks_each_ring_by_itself
+import Theorems.Thm_APFSib_Two_rings_with_two_steps_and_only_sixteen_actions_are_one_piece_with_the_common_knock_and_tests_of_their_own_so_the_class_holds_more_than_the_drawn_example
+import Theorems.Thm_APFSib_With_the_common_knock_a_context_is_one_piece_exactly_when_it_meets_every_state_and_every_bounded_question_of_the_drawn_example
+import Theorems.Thm_APFSib_The_drawn_example_and_the_sixteen_are_in_the_class_and_two_of_the_sixteen_side_by_side_are_in_it_though_they_cannot_test_every_state
+import Theorems.Thm_APFBuilder_Once_a_ring_is_recorded_the_sixteen_do_less_than_the_page_and_from_three_rings_up_the_page_holds_back_a_run_that_would_leave_the_record_as_it_was
+import Theorems.Thm_APFSib_A_record_tells_the_drawn_example_from_the_sixteen_and_records_kept_at_the_members_pass_to_pairs
+import Theorems.Thm_APFSib_Two_states_that_one_share_tells_apart_on_a_blank_page_are_told_apart_by_no_share_once_the_ring_they_share_is_recorded

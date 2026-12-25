@@ -43,7 +43,7 @@ identifiers:
 repository-code: "https://github.com/Ethan-Brooke/The-Quantum-Chain"
 url: "https://ethan-brooke.github.io/The-Quantum-Chain/"
 license: Apache-2.0
-version: "V1.8"
+version: "V1.9"
 date-released: 2026-12-24
 keywords:
   - Admissibility Physics Framework
@@ -60,12 +60,13 @@ keywords:
 abstract: >-
   The Lean 4 tree of the quantum chain of Admissibility Physics, from G. Spencer-Brown's mark through
   Paper 5's K1 to K5 stages toward the far end (effects, states and the trace rule). Every theorem builds
-  on at most Lean's three standard axioms, with no sorry. The chain's ends of record are proved on stated
-  hypotheses: two inputs and the calculus, read as one list (BASIS 79). They are B06, a sentence of the
-  inputs, and record 193, the author's ruling on what a hold of a context does; it is not derived.
-  Twenty-nine statement readings are disclosed and not counted. K1 to K5 and the six items of Paper 5's
-  closing theorem are proved together on one example, drawn in Spencer-Brown's modulators, with a share of
-  whole bills in place of an outcome probability; no claim is made that every context or link has that form.
+  on at most Lean's three standard axioms, with no sorry. For one drawn example, the chain's twenty ends of
+  record stand on the calculus of the Laws of Form alone, with 31 readings disclosed (BASIS 81). This says
+  what the drawing proves, and nothing of the world. They include K1 to K5 and the six items of Paper 5's
+  closing theorem together, with a share of whole bills in place of an outcome probability. Two premises
+  are proved of that drawing, and are not derived of the world: B06, a sentence of the inputs, and record
+  193, the author's ruling on what a hold of a context does. No claim is made that every context or link
+  has its form.
   Each of K1 to K5 is discharged by the author's ruling only in the scopes of records 253, 255, 256, 257 and
   258. Nothing here claims that the ends follow from the inputs alone, that the quantum transfer is forced,
   that the carrier gap is closed or narrowed, or that the Born rule is derived; nor that K1 to K5 are

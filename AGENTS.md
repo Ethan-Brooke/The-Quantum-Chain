@@ -13,11 +13,13 @@ The Lean 4 tree of the quantum chain of the Admissibility Physics Framework (APF
 3. **The chain's definitions live in `Chain/Definitions/`.** Some theorem files also define the small worlds, models and counterexamples their own theorems use; those definitions are local to that file's results.
 4. **Keep the claims as they are stated.** Anything you write about this repository (READMEs, the site, release notes, summaries) must keep its limits:
    - the chain is proved in a supplied world, on the author's rulings, readings and inputs;
-   - the two premises behind the ends, B06 and record 193, are taken as given and not derived;
+   - give the scope with the count every time: for one drawn example, the twenty results stand on the calculus of the Laws of Form alone, with 31 readings disclosed; this says what the drawing proves, and nothing of the world;
+   - what B06 and record 193 ask is proved of that drawing, and neither is derived of the world; for any wider claim they are premises again, and so is call 8;
+   - say that the example's choices are choices: a completed action is assigned no record, a record holds back every line that would move its ring, each place drawn costs one unit, and an attempt that fails or is held back costs nothing;
    - say what the ends stand on, by name. Do not speak of the inputs as a set with a number (the author, 24 December 2026);
    - no claim that the transfer is forced, that the carrier gap is closed or narrowed, or that Born is derived;
    - K1 to K5 are discharged, by the author's ruling, only in the scopes of records 253, 255, 256, 257 and 258, on one fragment of held rings; no claim is made of them for an arbitrary fragment;
-   - since BASIS 79 those ends are said of one example, drawn in Spencer-Brown's modulators (record 278); no claim that every context or link has that form;
+   - since BASIS 79 those ends are said of one example, and since BASIS 81 of one drawn with its movers and its records too (records 278, 283 and 284); no claim that every context or link has that form;
    - the closing theorem's item (iv) is about shares of whole bills; no claim that a share is a chance.
 
    A theorem's scope is what its header's `statement` says, on the hypotheses named there. Do not generalize it.
@@ -80,4 +82,4 @@ To rebuild the website after a board README changes: `(cd site && npm install)` 
 
 - Start from `index.json`: search `title` and `status`, then the theorem names. File names are long sentences; the header's `title` is the short form.
 - A board's README gives its diagram and a card for each entry theorem, with every symbol defined.
-- `Boards/Calls/README.md` lists what the ends stand on, at the current BASIS version.
+- `Boards/Calls/README.md` lists what the ends stand on, at the current BASIS version, and the companions with their limits.
