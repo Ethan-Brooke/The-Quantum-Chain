@@ -74,13 +74,14 @@ Each file's header carries its own `status`, `source` and `statement`. They say 
 
 ## Gauge content, plainly
 
-What the tree carries of gauge form is abelian, and no more. The first point below is as at V1.7. Since BASIS 73 the circle's end needs no premise on links. Since BASIS 80 it is said of lines crossed on the drawing, with a link read as the settled modulators it carries (row 5673). Row 933 stays in the tree as a theorem, and J3 is no longer counted.
+What the ends carry of gauge form is abelian, and no more. The first point below is as at V1.7. Since BASIS 73 the circle's end needs no premise on links. Since BASIS 80 it is said of lines crossed on the drawing, with a link read as the settled modulators it carries (row 5673). Row 933 stays in the tree as a theorem, and J3 is no longer counted.
 
 - **Links carry Gaussian integers.** Read as the number of the ways it carries, a link acts as that number: crossing it multiplies by it (record 191, row 933). With J3 (some link carries ways both of whose sides survive in unequal amounts), the turns that runs carry come near every point of the circle (row 933). So the group these ends reach is the circle's, U(1), abelian, approached by the turns of Gaussian integers. The knock is its quarter turn, i.
-- **A change of frame is local and abelian.** Each place is knocked its own number of times, and each link is turned by the difference of the counts at its ends. A field in step stays in step (rows 423 and 424), and a loop's number is unchanged (row 541).
+- **A change of frame is local and abelian.** Each place is knocked its own number of times, and each link is turned by the difference of the counts at its ends. A field in step stays in step (rows 423 and 424), and a loop's number is unchanged (row 541). On the supplied grid, the tick carries a turn made place by place only through links turned by that difference (row 1638).
 - **Flux closure.** For quarter-turn links, the loop counts leaving a unit cube add to nought (row 490). It is checked on the supplied tube form, a world of record for the check, not a stage the chain has reached.
-- **The ring algebra is not a gauge group.** The knocks and heading turns of n held rings generate every complex map on them (row 752). That algebra does not commute, but it acts on the rings of one context. No link carries it.
-- **Not in the tree:** a non-abelian gauge group on links; a link carrying a value that does not commute; any dynamics of a gauge field (no action, no field equation); any derivation of a gauge symmetry from the premises.
+- **The ring algebra is not a gauge group.** The knocks and heading turns of n held rings generate every complex map on them (row 752). That algebra does not commute, but it acts on the rings of one context. No link of the drawing carries it.
+- **Links that carry maps: one test, on supplied links (row 1605).** Links are given maps of two rings' algebra. A change of frame turns a loop's map about by the frame at its place and keeps its trace, and two loops at one place need not commute in any frame. No link of the drawing is shown to carry such a map, and no end uses this row.
+- **Not in the tree:** a non-abelian gauge group that the ends reach, or that is shown of links on the drawing; any dynamics of a gauge field (no action, no field equation); any derivation of a gauge symmetry from the premises.
 - **What the ends of record reach:** the circle's end on links drawn in modulators, and the complex maps on rings, both by lines crossed on the drawing (row 5673). Rows 421 to 424, 490 and 541 are in the tree, but no end of record imports them.
 
 ## The chain
