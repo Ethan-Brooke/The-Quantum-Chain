@@ -3,16 +3,18 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>The Quantum Chain: Interactive Lean 4 Proof Atlas</title>
-<meta name="description" content="Explore an interactive atlas of Lean 4 proofs of APF quantum structure under stated assumptions, with theorem explanations, axiom audits and source links.">
+<title>The Quantum Chain V1.9 | Interactive Lean 4 Proof Atlas</title>
+<meta name="description" content="Explore the Lean 4 proofs for one system drawn in Spencer-Brown’s Laws of Form, from shared records to complex inner products and a trace rule for cost shares.">
 <link rel="canonical" href="https://ethan-brooke.github.io/The-Quantum-Chain/">
 <meta property="og:type" content="website">
-<meta property="og:title" content="The Quantum Chain: Interactive Lean 4 Proof Atlas">
-<meta property="og:description" content="Explore an interactive atlas of Lean 4 proofs of APF quantum structure under stated assumptions, with theorem explanations, axiom audits and source links.">
+<meta property="og:title" content="The Quantum Chain V1.9 | Interactive Lean 4 Proof Atlas">
+<meta property="og:description" content="Explore the Lean 4 proofs for one system drawn in Spencer-Brown’s Laws of Form, from shared records to complex inner products and a trace rule for cost shares.">
 <meta property="og:url" content="https://ethan-brooke.github.io/The-Quantum-Chain/">
 <meta name="twitter:card" content="summary">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://ethan-brooke.github.io/The-Quantum-Chain/","url":"https://ethan-brooke.github.io/The-Quantum-Chain/","name":"The Quantum Chain: Interactive Lean 4 Proof Atlas","description":"Explore an interactive atlas of Lean 4 proofs of APF quantum structure under stated assumptions, with theorem explanations, axiom audits and source links.","author":{"@type":"Person","name":"Ethan Brooke","@id":"https://orcid.org/0009-0001-2261-4682"},"dateModified":"2026-12-11","inLanguage":"en","about":{"@id":"https://admissibilityphysics.com/quantum-chain/#software"},"isRelatedTo":{"@type":"CollectionPage","url":"https://admissibilityphysics.com/quantum-chain/","name":"The Quantum Chain status boards"}}</script>
-<meta name="claude:search" content="Explore an interactive atlas of Lean 4 proofs of APF quantum structure under stated assumptions, with theorem explanations, axiom audits and source links.">
+<meta name="twitter:title" content="The Quantum Chain V1.9 | Interactive Lean 4 Proof Atlas">
+<meta name="twitter:description" content="Explore the Lean 4 proofs for one system drawn in Spencer-Brown’s Laws of Form, from shared records to complex inner products and a trace rule for cost shares.">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","@id":"https://ethan-brooke.github.io/The-Quantum-Chain/","url":"https://ethan-brooke.github.io/The-Quantum-Chain/","name":"The Quantum Chain V1.9 | Interactive Lean 4 Proof Atlas","description":"Explore the Lean 4 proofs for one system drawn in Spencer-Brown’s Laws of Form, from shared records to complex inner products and a trace rule for cost shares.","author":{"@type":"Person","name":"Ethan Brooke","@id":"https://orcid.org/0009-0001-2261-4682"},"dateModified":"2026-12-24","inLanguage":"en","about":{"@id":"https://admissibilityphysics.com/quantum-chain/#software"},"isRelatedTo":{"@type":"CollectionPage","url":"https://admissibilityphysics.com/quantum-chain/","name":"The Quantum Chain status boards"}}</script>
+<meta name="claude:search" content="Explore the Lean 4 proofs for one system drawn in Spencer-Brown’s Laws of Form, from shared records to complex inner products and a trace rule for cost shares.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@300;400;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/KaTeX/0.16.9/katex.min.css">
@@ -56,7 +58,8 @@ pre,.scroll{overflow-x:auto}
 <header class="plate band">
 <div class="wrap" style="max-width:1240px">
 <h1>The Quantum Chain</h1>
-<p class="lede">Quantum theory is usually taken as given. How much of it can be proved instead of assumed? This is a chain of theorems, checked by machine in Lean 4, from Spencer-Brown's calculus of one mark to the trace form of quantum theory, proved on one drawn example. The map shows how each stage stands. Choose a station to open its page, then open its theorem cards: the physics, the math step by step, and the name of the theorem in Lean.</p>
+<p class="lede">How do shared records become an inner product? In V1.9 we follow one system drawn in Spencer-Brown’s calculus through to a trace rule for cost shares. The probability interpretation remains open. Choose a station to see the physics, the mathematics and the Lean theorems.</p>
+<p class="lede"><a href="https://admissibilityphysics.com/#record-test">Try the record experiment</a> · <a href="https://admissibilityphysics.com/quantum-chain/#proof">What the proof assumes and establishes</a> · <a href="https://doi.org/10.5281/zenodo.25621419">Cite V1.9</a></p>
 <div class="scroll"><div class="route" id="route"><svg id="routeSvg" role="img" aria-label="Route map of the chain"></svg></div></div>
 <div class="key">
 <span><i style="background:#7fd18a"></i>Proved in Lean</span>
@@ -108,8 +111,10 @@ th,td{border-bottom:1px solid var(--rule);padding:7px 8px;text-align:left;vertic
 @media(max-width:600px){body{font-size:16px}table{font-size:13px}}
 </style>
 <main>
-<section class="stage" id="overview"><div class="band body"><h2>Overview</h2><p>Quantum theory is usually taken as given. States are vectors, observables are operators, the numbers are complex, and probabilities come from the trace rule. This repository asks how much of that can be proved instead of assumed. It starts from G. Spencer-Brown's calculus of one mark and a short list of stated premises about what a finite physical context can hold and record, and it works in Lean 4, where every step is checked by machine.</p>
-<p>The chain follows Paper 5 of the Admissibility Physics Framework (APF), which sets out what a quantum theory has to supply, in five stages and a closing theorem.</p>
+<section class="stage" id="overview"><div class="band body"><h2>Overview</h2><p>How much of quantum theory can we recover from a distinction and a crossing? In <strong>The Quantum Chain V1.9</strong>, we draw one system in G. Spencer-Brown's <em>Laws of Form</em>. We wire eight-mark rings together, choose a reference ring and specify which outputs we can test. The moves and the places that store answers are drawn in the same calculus.</p>
+<p>In this system, Lean 4 verifies that the allowed moves are reversible before a record is made and that a recorded answer persists. We compare a preparation with a test by counting the records they share. The proof leads to a complex inner product, quantum measurements and the trace rule for each answer's share of the total cost. Interpreting that share as a probability remains open, as does the case of systems prepared independently.</p>
+<p><a href="https://admissibilityphysics.com/#record-test">Try the record experiment</a> · <a href="https://admissibilityphysics.com/quantum-chain/#proof">See exactly what we choose and prove</a> · <a href="https://doi.org/10.5281/zenodo.25621419">Cite V1.9</a></p>
+<p>The chain follows <a href="https://admissibilityphysics.com/papers/paper-5/">Paper 5 of the Admissibility Physics Framework (APF)</a>, which sets out what a quantum theory has to supply, in five stages and a closing theorem.</p>
 <table>
 <thead>
 <tr>
@@ -154,7 +159,7 @@ th,td{border-bottom:1px solid var(--rule);padding:7px 8px;text-align:left;vertic
 <h3>Where it stands (24 December 2026, release V1.9)</h3>
 <p><strong>All five stages and the closing theorem are proved together on one example.</strong> The example is built from Spencer-Brown's eight-mark modulators, from <em>Laws of Form</em>. They start settled and stand side by side, with one of them as the reference, and a fixed list of their outputs is read. The moves and the records are drawn in the same marks: two movers rearrange the rings, and each output has a place for its record. On that example every proof is complete, with no <code>sorry</code>, on Lean's three standard axioms or fewer.</p>
 <p><strong>For this one drawn example, the twenty results stand on the calculus of the Laws of Form alone, with 31 readings disclosed.</strong> This says what the drawing proves, and nothing of the world. The project's Auditor has checked the count. The Auditor is a seat of this project, separate from the one that builds the tree, and not an outside reviewer.</p>
-<p><strong>Any wider claim needs premises, and they are not derived.</strong> The example was drawn so that what the two main ones ask can be proved of it. That does not make them true of the world. The two are:</p>
+<p><strong>Any wider claim needs premises, and they are not derived.</strong> We prove the following properties for this drawing. Applying them to the world requires a separate argument, including the assumption that a context consists of held rings (call 8).</p>
 <ol>
 <li><strong>B06.</strong> An actual occupant carries an irreducibly joint family. One complete protocol in its original class can serve the whole family from an original input within capacity. The process pays the context's fixed positive price once for each distinct record it keeps, and nothing else. (This is a short description; the full sentence is in <a href="https://github.com/Ethan-Brooke/The-Quantum-Chain/blob/master-ledger/Inputs/FOUNDATION_INPUTS.json">FOUNDATION_INPUTS</a>.)</li>
 <li><strong>Record 193.</strong> A hold of a context rearranges the listed outputs of its held rings, each turned over or not, and respects the common knock.</li>
