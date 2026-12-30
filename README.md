@@ -4,13 +4,15 @@
 
 **Website: [ethan-brooke.github.io/The-Quantum-Chain](https://ethan-brooke.github.io/The-Quantum-Chain/)**, the chain as an explorable map, with twenty-four theorem cards. Each card opens into its physics and its math step by step, and names its Lean theorem.
 
+**Looking for Paper 50?** This repository documents the earlier V1.9 construction. For the newer argument from bits and records, see the [interactive walkthrough](https://admissibilityphysics.com/quantum-chain/), [Paper 50 preprint](https://doi.org/10.5281/zenodo.25806138), [Paper 50 Lean files](https://github.com/Ethan-Brooke/A-Finite-Foundation-For-Quantum-Mechanics) and [Prove2Me collection](https://prove2.me/collections/a-finite-foundation-for-quantum-mechanics-from-bits-and-records). The [mission guide](https://admissibilityphysics.com/quantum-chain/#missions) identifies the editions used.
+
 ## Overview
 
 How much of quantum theory can we recover from a distinction and a crossing? In **The Quantum Chain V1.9**, we draw one system in G. Spencer-Brown's *Laws of Form*. We wire eight-mark rings together, choose a reference ring and specify which outputs we can test. The moves and the places that store answers are drawn in the same calculus.
 
 In this system, Lean 4 verifies that the allowed moves are reversible before a record is made and that a recorded answer persists. We compare a preparation with a test by counting the records they share. The proof leads to a complex inner product, quantum measurements and the trace rule for each answer's share of the total cost. Interpreting that share as a probability remains open, as does the case of systems prepared independently.
 
-[Try the record experiment](https://admissibilityphysics.com/#record-test) · [See exactly what we choose and prove](https://admissibilityphysics.com/quantum-chain/#proof) · [Cite V1.9](https://doi.org/10.5281/zenodo.25621419)
+[Try the record experiment](https://admissibilityphysics.com/walkthrough.html#record-test) · [See exactly what we choose and prove](https://admissibilityphysics.com/quantum-chain/v1-9.html#proof) · [Cite V1.9](https://doi.org/10.5281/zenodo.25621419)
 
 The chain follows [Paper 5 of the Admissibility Physics Framework (APF)](https://admissibilityphysics.com/papers/paper-5/), which sets out what a quantum theory has to supply, in five stages and a closing theorem.
 
