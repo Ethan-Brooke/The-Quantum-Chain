@@ -1,12 +1,350 @@
 {
   "schema_version": 1,
-  "revision": "2026-12-21.3",
+  "revision": "2026-12-31.1",
   "owner": "Ethan Brooke (author); amendment authority reserved to the author under standing rule2",
   "regeneration": "AUTHORED",
   "check": "Verify source hashes and exact approval/ratification scopes; labels below do not replace source definitions.",
-  "status": "AUTHOR_DEFINITION_CORRECTIONS_RECORDED_FORMAL_IMPLEMENTATION_PENDING",
+  "status": "THE_PAGE_IS_THE_INPUTS_EARLIER_ENTRIES_KEPT_AS_WORDS_THEOREMS_OR_HISTORY",
   "mission": "APF Reconstruction Spine",
   "path_base": "__APF Library",
+  "the_page_20261231": {
+    "status": "THE INPUTS, FROM REVISION 2026-12-31.1 ON. ONE PAGE: THE CALCULUS AND ONE LINE.",
+    "line": "The occupant is everything. There is only one, and it is finite.",
+    "calculus": {
+      "short": [
+        "A call made again is the call.",
+        "A crossing made again is no crossing.",
+        "Equals may be put for equals.",
+        "Marks side by side stand in no order."
+      ],
+      "full": "calculus.lines, C1 to C7",
+      "count": "The language. It says nothing of the world and is not counted."
+    },
+    "words": [
+      {
+        "word": "The ring",
+        "meaning": "A ring is two pairs of marks that hold one another, with one twist. It has two outputs. Its step takes it to the next of four settings. Two steps cross both outputs, and two more cross them again."
+      },
+      {
+        "word": "A system",
+        "meaning": "A system is finitely many rings of the occupant, all wired the same way round. One of them is the reference, and the others are read against it."
+      },
+      {
+        "word": "A run",
+        "meaning": "A run is a row of ways, side by side. A way is at a ring, at one of its settings. To step a ring or to exchange two is done to each way of the row. Once more all the way round is no difference, for a crossing made again is no crossing."
+      },
+      {
+        "word": "A question",
+        "meaning": "The question is whether it is here. It is drawn on each way: yes is written on a way that is here. A question that is put is answered, and the answer is that of a way that is drawn. When several are put, their answers together are those of one way.",
+        "exact": "On every proper course that the occupant does, all the answers together are those of one drawn way (AsWritten.question, builder 929). Proper: each question has a name of its own, and each step of several ways has at least one and is without loss. The way itself need not have an amount that is left. No condition is needed on what is left of the course: whatever was proved under that condition follows without it (as_written_gives_the_page), there can be such an occupant (there_can_be_one_always), and none does four given things again and again of which nothing is left (one_would_be_one_and_a_half). Born's rule itself is a theorem about a run of which something is left: elsewhere its ratio is nought over nought."
+      },
+      {
+        "word": "A record",
+        "meaning": "An answer is written down, and what is written stays."
+      },
+      {
+        "word": "One thing",
+        "meaning": "Two things are the same when the calculus makes their drawings equal."
+      },
+      {
+        "word": "How often",
+        "meaning": "Of the times that it does a thing, the part with that answer."
+      },
+      {
+        "word": "Everything",
+        "meaning": "Nothing is left out. How the occupant stands and what it does next are two things about it, and each goes with each: every pair of the two comes, once in a round. How it stands tells every answer that it has had. What it does next tells which course it does.",
+        "exact": "Every state returns. Fix any beginning. Look at the states in which the occupant does a proper recurring course with that beginning. Each such state has two coordinates. The first tells all the answers already given. The second tells which continuation it does, counting courses with the same drawing as one. Each pair of coordinate values occurs in exactly one of those states, once per round. (The Auditor, 436, said there of a beginning in which something is left. AsWritten.pairs says it of each.) The coordinates are finite and may depend on the beginning. A course can stop at that beginning. \"Next\" means the course in this state, and not the next tick of the orbit."
+      }
+    ],
+    "words_count": "They say what the words mean. The weight of the page is on \"everything\". Wherever the count is given it is to be said: one line and eight meanings, on the calculus; that an answer is that of a drawn way; and what each of the two in \"everything\" tells. It is not shown that this is one premise.",
+    "whose_words": "The line: the author, 31 December 2026, 00:43 (\"The occupant is everything. There is only one.\") and 13:19 and 13:48 (finite). That nothing is left out is what \"everything\" means: the author, 13:48. The page with the meaning of \"everything\" as worded here by session EthanBrooke-01WrrBvu: approved by the author, 13:56, \"bingo - thats it. that and only that.\" (record 363). The last two sentences of \"everything\" and the last of \"a question\" were added after Auditor 436: approved by the author, 14:39, \"yes\" (record 364). A condition proposed after Auditor 436A is not added: the author, 14:45, had it derived (builder 929). The other meanings are worded by the same session.",
+    "chosen_and_not_derived": [
+      "How the occupant and a question are drawn.",
+      "What \"everything\" means.",
+      "That the law of crossing is said of a run (record 298).",
+      "That the same thing is the same drawing (record 270).",
+      "That it does enough: the theorems speak of the things that it does again and again.",
+      "That a physical system is such a drawing."
+    ],
+    "lean": {
+      "file": "builder/929/NothingLeftIsNotDone.lean and OneAsWritten.lean, on builder/926/ThePage.lean, private Closet",
+      "declaration": "Paper50.InMarks.AsWritten, of an Occupant",
+      "standing": "Research. Not gated and not certified."
+    }
+  },
+  "disposition_of_the_44_sentences_20261231": {
+    "what_it_is": "What each sentence of revision 2026-12-21.3 is from this revision on. No text of an entry below is changed or removed.",
+    "standings": {
+      "CALCULUS": "The language. Shown, and not counted.",
+      "WORD": "It says what a word of the drawing means, in the scope given. Not a claim.",
+      "THEOREM_OF_THE_DRAWING": "A theorem of the drawn system, in the scope given: some rings that are read, and one reference. No longer an input. That a physical system is such a one is an interpretation.",
+      "READ_WITH_THE_LINE": "A reading of the line, and not a consequence of it.",
+      "THEOREM_IN_A_SCOPE": "A theorem for the oriented score and for the first question on where. Not for every family or hop.",
+      "MOVED_SPACE_AND_LINKS": "Not an input from this revision on. A result that uses it states it as an assumption of its own.",
+      "MOVED_LEAST_COST": "Not an input from this revision on. A result that uses it states it as an assumption of its own.",
+      "NOT_NEEDED": "Not an input from this revision on. P10 left the count on 23 December (record 266)."
+    },
+    "counts": {
+      "CALCULUS": 2,
+      "WORD": 13,
+      "THEOREM_OF_THE_DRAWING": 12,
+      "READ_WITH_THE_LINE": 2,
+      "THEOREM_IN_A_SCOPE": 1,
+      "MOVED_SPACE_AND_LINKS": 10,
+      "MOVED_LEAST_COST": 2,
+      "NOT_NEEDED": 2
+    },
+    "sentences": [
+      {
+        "sentence": "M.1",
+        "text": "Beneath the commitments is the calculus of the mark of G. Spencer-Brown's Laws of Form: its arithmetic, its algebra, and its re-entry (Chapter 11).",
+        "standing": "CALCULUS"
+      },
+      {
+        "sentence": "M.26",
+        "text": "This is not said of the calculus, where a call made again is the call.",
+        "standing": "CALCULUS"
+      },
+      {
+        "sentence": "B01.1",
+        "text": "A physical object is its admissible continuation profile.",
+        "standing": "WORD",
+        "scope": "At the same records, two drawings are one exactly when they allow the same continuations at the same price (Auditor 436, fixedBook). At different records they need not be (profile)."
+      },
+      {
+        "sentence": "B01.3",
+        "text": "Objects no record tells apart are one.",
+        "standing": "WORD",
+        "scope": "Of the listed outputs. One record tests each."
+      },
+      {
+        "sentence": "B02.1",
+        "text": "A distinction is a finite, enforceable separator of continuation profiles.",
+        "standing": "WORD",
+        "scope": "A choice of tests: the listed outputs."
+      },
+      {
+        "sentence": "M.2",
+        "text": "A kept record is a mark that stays drawn.",
+        "standing": "WORD",
+        "scope": "Said in a run. It is not said that the page is kept from one trial to the next. Record 246 is not changed."
+      },
+      {
+        "sentence": "M.3",
+        "text": "A held state is a mark that re-enters.",
+        "standing": "WORD",
+        "scope": "A definition of held."
+      },
+      {
+        "sentence": "M.4",
+        "text": "\"Held\" is said relative to the records the occupant keeps: a state is held on a distinction when every step of its own re-entry is allowed by those records, and the distinction re-enters along it.",
+        "standing": "WORD",
+        "scope": "A definition. It is relative to the records."
+      },
+      {
+        "sentence": "M.5",
+        "text": "The potential states of a context are its static forms; its held states are re-entrant forms running through them, and are not potential states.",
+        "standing": "WORD",
+        "scope": "A definition."
+      },
+      {
+        "sentence": "M.6",
+        "text": "Where the occupant keeps no record of a mark drawn round its own cell, that mark's re-entry crosses it, and keeps no record of any distinction the occupant does record.",
+        "standing": "WORD",
+        "scope": "The rule for a ring without a record. It is prescribed."
+      },
+      {
+        "sentence": "M.8",
+        "text": "A hold is the occupant's own step of re-entry.",
+        "standing": "WORD",
+        "scope": "The step of a ring. The occupant going from one state to the next is another thing. The note beside M.24 is read here for own step only."
+      },
+      {
+        "sentence": "M.11",
+        "text": "The carrier is the raw form of the occupant.",
+        "standing": "WORD",
+        "scope": "A name."
+      },
+      {
+        "sentence": "M.12",
+        "text": "The raw form of the occupant has one orientation, the same in every occupant: it reads its two outputs the same way round.",
+        "standing": "WORD",
+        "scope": "A convention of the drawing."
+      },
+      {
+        "sentence": "M.18",
+        "text": "A context is held rings.",
+        "standing": "WORD",
+        "scope": "A name. The reference is one of the rings."
+      },
+      {
+        "sentence": "M.19",
+        "text": "Whatever holds or carries held ways, a context or a link, is read as the number of those ways, a ring's ways being what tells its held states apart.",
+        "standing": "WORD",
+        "scope": "Its part on rings. Its part on links moves with the links."
+      },
+      {
+        "sentence": "B02.2",
+        "text": "Every combination of sides of every finite family of distinctions is held by some potential state.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "Of the listed outputs, on a drawing without records (assignments)."
+      },
+      {
+        "sentence": "B04.1",
+        "text": "Each physical context has finite available capacity, C_Gamma < infinity.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "With g rings read and one reference there is room for just 2g records, so 2(n-1) for n rings with the reference counted. With a price for each it is afforded exactly when 2g prices are (bound, priced). How the names of the questions of a course use that room is not yet said: many names for one output need not use many records."
+      },
+      {
+        "sentence": "B06.2",
+        "text": "For at least one actually instantiated irreducibly joint structural alignment o in its original context Gamma, let S be its entire nonempty carried family.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "For one ring read or more."
+      },
+      {
+        "sentence": "B06.3",
+        "text": "In addition to the original held-family bound kappa_Gamma(S) <= C_Gamma, there exist a whole protocol p in the unchanged original joint class J_Gamma(S) and an original raw input x such that the same complete p belongs to Cont_Gamma(x).",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "In the same system."
+      },
+      {
+        "sentence": "B06.4",
+        "text": "The original full task conditions, support, whole-resource accounting, calibration and context budget are retained.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "In the same system."
+      },
+      {
+        "sentence": "B06.5",
+        "text": "To draw a distinction is to keep its record: each distinction has one record, the same in every protocol, and a protocol draws the distinction exactly when it keeps that record.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "One record for each output, as drawn."
+      },
+      {
+        "sentence": "B06.6",
+        "text": "Every record a protocol keeps is the record of some tested distinction or family of tested distinctions, and is used for it.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "As drawn."
+      },
+      {
+        "sentence": "B06.7",
+        "text": "Every process pays epsilon for each record it keeps, and nothing else, where epsilon is positive and fixed by the context.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "The unit is a choice."
+      },
+      {
+        "sentence": "B06.8",
+        "text": "In every context some protocol draws no distinction.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "As drawn."
+      },
+      {
+        "sentence": "B06.9",
+        "text": "The occupant draws exactly its family, and every part of that family is drawn alone by some protocol.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "In the same system."
+      },
+      {
+        "sentence": "M.9",
+        "text": "A hold of a context rearranges the listed outputs of its held rings, each turned over or not.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "With the exchanges of rings given."
+      },
+      {
+        "sentence": "M.10",
+        "text": "It respects the common knock, keeps K1's table, keeps no record in any party of having been taken, has a reverse that is itself a hold, and is reached from doing nothing through holds.",
+        "standing": "THEOREM_OF_THE_DRAWING",
+        "scope": "The knock, the table and the way back are theorems, on records that stay the same. That no party anywhere keeps a record of it is not, and nor is the way to each of them from doing nothing through holds."
+      },
+      {
+        "sentence": "B06.1",
+        "text": "The world is instantiated: distinctions are actually drawn, including irreducibly joint distinctions.",
+        "standing": "READ_WITH_THE_LINE",
+        "scope": "The line says that there is the one. It does not say that it draws distinctions, joint ones among them. The theorems speak of what it does. One state doing the two cancelling ways with both answers yes keeps the page too. Nothing it does has a nonzero total (929, one_alone_can_be and Auditor 436C, stillNoLive)."
+      },
+      {
+        "sentence": "B01.2",
+        "text": "Physical facts are fixed by that structure.",
+        "standing": "READ_WITH_THE_LINE",
+        "scope": "The line says that there is nothing further. That physical facts are fixed by the continuation profile is a reading of it."
+      },
+      {
+        "sentence": "M.25",
+        "text": "A record of a family that keeps no record of its members reads the family's ways, and a record of a run of hops reads its hops, only through their oriented multiplicity: marks of one kind drawn side by side add, and a mark drawn beside its reverse leaves nothing.",
+        "standing": "THEOREM_IN_A_SCOPE",
+        "scope": "Two opposite ways leave nothing in the score, and the calculus does not make them the empty drawing (opposite). The list of things and the return of each, in where_it_is, belong to it."
+      },
+      {
+        "sentence": "M.7",
+        "text": "The held distinctions of the grid are forms of the mark.",
+        "standing": "MOVED_SPACE_AND_LINKS"
+      },
+      {
+        "sentence": "M.13",
+        "text": "A place is the family of contexts at a point.",
+        "standing": "MOVED_SPACE_AND_LINKS"
+      },
+      {
+        "sentence": "M.14",
+        "text": "What is held there is held in contexts of marks, and a place's neighbours are the places at the neighbouring points.",
+        "standing": "MOVED_SPACE_AND_LINKS"
+      },
+      {
+        "sentence": "M.15",
+        "text": "The point of a place is what its kept marks tell.",
+        "standing": "MOVED_SPACE_AND_LINKS"
+      },
+      {
+        "sentence": "M.16",
+        "text": "Every ring at a place is held.",
+        "standing": "MOVED_SPACE_AND_LINKS"
+      },
+      {
+        "sentence": "M.17",
+        "text": "Where nothing is held, the rule is the same at every place.",
+        "standing": "MOVED_SPACE_AND_LINKS"
+      },
+      {
+        "sentence": "M.20",
+        "text": "A link read as the number of the ways it carries acts as that number: crossing it multiplies by that number.",
+        "standing": "MOVED_SPACE_AND_LINKS"
+      },
+      {
+        "sentence": "M.21",
+        "text": "The grid of contexts has three directions.",
+        "standing": "MOVED_SPACE_AND_LINKS"
+      },
+      {
+        "sentence": "M.22",
+        "text": "For a way that keeps no record, on a grid of contexts with three directions: at a place, the way holds one two-part number, read along each of the three axes, and nothing more.",
+        "standing": "MOVED_SPACE_AND_LINKS"
+      },
+      {
+        "sentence": "M.27",
+        "text": "Some link carries ways two sides of which survive in their oriented multiplicity, in unequal amounts.",
+        "standing": "MOVED_SPACE_AND_LINKS"
+      },
+      {
+        "sentence": "B07a.1",
+        "text": "Realization is the minimum-cost admissible configuration.",
+        "standing": "MOVED_LEAST_COST"
+      },
+      {
+        "sentence": "B07b.1",
+        "text": "The admissibility cost is non-degenerate on the admissible set: the cost spectrum is rich enough that, generically, configurations are separated by their total costs rather than identified.",
+        "standing": "MOVED_LEAST_COST"
+      },
+      {
+        "sentence": "M.23",
+        "text": "At one place, two occupants hold pairs of their two numbers and sums of such pairs, and nothing more.",
+        "standing": "NOT_NEEDED"
+      },
+      {
+        "sentence": "M.24",
+        "text": "A turn of either of the two is a turn of what their joint holds, the same way round.",
+        "standing": "NOT_NEEDED"
+      }
+    ]
+  },
   "authority": [
     {
       "path": "Artifacts_2026-09-07_session/astra/brook-01a07caf/foundation_diagnostic/ORIGINAL_INPUT_ADOPTION_EXTRACT.json",
@@ -1597,7 +1935,8 @@
     "A2 and BW are separately adopted commitments and must receive separate per-result premise dispositions. The old B07 aggregate is not an active input entry.",
     "For each provenance entry, current_wording is effective when present; original_wording records the earlier adoption and is never silently overwritten.",
     "B06 revision2026-09-14.1 adds same-original whole joint process/input availability for one co-chosen actual whole occurrence. E is an adopted clause of this revised input, not derived from the earlier basis. T affordability still requires separately checked original same-ledger admission; no generic T or full transfer is certified.",
-    "Every result must identify its input revision. Earlier accepted statements, definitions, native IDs and proofs retain their old basis/scope and are not retrospectively regraded by this amendment. B05, full A2 and qualified BW are unchanged."
+    "Every result must identify its input revision. Earlier accepted statements, definitions, native IDs and proofs retain their old basis/scope and are not retrospectively regraded by this amendment. B05, full A2 and qualified BW are unchanged.",
+    "From revision 2026-12-31.1 on, the inputs are the_page_20261231 and nothing else. An entry of commitments or of basement_20261126 is what the disposition says that it is. A result that was accepted under an earlier revision keeps that revision, its basis and its scope, and is not regraded."
   ],
   "historical_identifiers": [
     {
@@ -2555,9 +2894,22 @@
           "The items held at revision 2026-12-21.1 stay held as listed there."
         ]
       }
+    },
+    {
+      "revision": "2026-12-31.1",
+      "recorded_utc": "2026-12-31T23:24:45Z",
+      "author_line": "Ethan Brooke. For the page of revision 2026-12-31.1: the calculus and one line, \"The occupant is everything. There is only one, and it is finite.\", with the meanings of its words. 2026-12-31, Pacific, to session EthanBrooke-01WrrBvu. 13:56, asked whether he wants the one-line page with the meaning of \"everything\" written in the definitions: \"bingo - thats it. that and only that.  LETS GO!\" (record 363). 14:39, to the three sentences added to the meanings: \"yes\" (record 364). 14:40, asked \"If the Auditor's build passes, do you lift the hold and approve installing this page as the new inputs, with those twelve sentences leaving?\": \"yes\" (record 365). The author's lines for the earlier revisions are retained in revision_history.",
+      "prepared_by": "Builder, session EthanBrooke-01WrrBvu.",
+      "installed_by": "Claude seat, session EthanBrooke-01WrrBvu (the builder), on the author's word in author_line, which lifts record 242 for this one revision, after the Auditor's build from nothing passed (436C, 159 files and the two of builder 929). Written as a new version of the same Drive file, id 1RhxN7cmYXHHD-ooMxgXbIyKvgkNxgTWh. Revision 2026-12-21.3 is kept at prior_path.",
+      "change": "Add the_page_20261231 and the disposition of the 44 sentences, and one interpretation rule. Revision, status, author line and application note changed, the last two kept in this entry. No text of an earlier entry is changed or removed.",
+      "prior_revision": "2026-12-21.3",
+      "prior_path": "APF Reference Docs/APF Reconstruction Spine/Old/FOUNDATION_INPUTS_2026-12-21.3.json",
+      "prior_sha256": "2a130f8d5b05eca6c018f6fc0b162a8387da690febf7ae807aec0bf17222be87",
+      "prior_author_line": "Ethan Brooke. For the note beside P10's second sentence giving records 247 and 248, revision 2026-12-21.3: not counted, no sentence of the file changed. 2026-12-21, Pacific, 22:48, to session EthanBrooke-01WrrBvu, with the note's words set before him and asked \"Do you lift the hold (record 242) for this one note, and approve installing it as the next inputs revision?\": \"yea\". The author's lines for the earlier revisions are retained in revision_history.",
+      "prior_application_note": "This is a proposed exact replacement for author review under standing rule2. Saving this file does not install it, implement the corrected definitions, prove their consequences or certify the Foundation Ledger. Canonical FOUNDATION_INPUTS.json remains unchanged until the author authorizes/installs the correction."
     }
   ],
-  "application_note": "This is a proposed exact replacement for author review under standing rule2. Saving this file does not install it, implement the corrected definitions, prove their consequences or certify the Foundation Ledger. Canonical FOUNDATION_INPUTS.json remains unchanged until the author authorizes/installs the correction.",
+  "application_note": "Installed at revision 2026-12-31.1 on the author's line. Installing it does not certify the Foundation Ledger, regrade a result or change a count.",
   "amendment_source_versions": [
     {
       "path": "Papers/Paper 00 - What Physics Permits/Paper_0_What_Physics_Permits_v6.2.57.tex",
@@ -2568,7 +2920,7 @@
       "sha256": "ae697aaa3f1123812ad15adadc0b85ccd99ca965d8118bc7e17efbe56fac63ad"
     }
   ],
-  "author_line": "Ethan Brooke. For the note beside P10's second sentence giving records 247 and 248, revision 2026-12-21.3: not counted, no sentence of the file changed. 2026-12-21, Pacific, 22:48, to session EthanBrooke-01WrrBvu, with the note's words set before him and asked \"Do you lift the hold (record 242) for this one note, and approve installing it as the next inputs revision?\": \"yea\". The author's lines for the earlier revisions are retained in revision_history.",
+  "author_line": "Ethan Brooke. For the page of revision 2026-12-31.1: the calculus and one line, \"The occupant is everything. There is only one, and it is finite.\", with the meanings of its words. 2026-12-31, Pacific, to session EthanBrooke-01WrrBvu. 13:56, asked whether he wants the one-line page with the meaning of \"everything\" written in the definitions: \"bingo - thats it. that and only that.  LETS GO!\" (record 363). 14:39, to the three sentences added to the meanings: \"yes\" (record 364). 14:40, asked \"If the Auditor's build passes, do you lift the hold and approve installing this page as the new inputs, with those twelve sentences leaving?\": \"yes\" (record 365). The author's lines for the earlier revisions are retained in revision_history.",
   "definition_corrections_20261004": {
     "authority": {
       "path": "C:\\Users\\brook\\My Drive\\__APF Library\\APF Reference Docs\\APF Reconstruction Spine\\USER_DIRECTION_Clean_Spine_2026-10-04.md",
