@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use these files, please cite them, and the paper whose results they use."
+title: "The Quantum Chain"
+type: software
+authors:
+  - family-names: Brooke
+    given-names: "Ethan S."
+    affiliation: "Independent Researcher, San Anselmo, California, USA"
+    orcid: "https://orcid.org/0009-0001-2261-4682"
+repository-code: "https://github.com/Ethan-Brooke/The-Quantum-Chain"
+license: Apache-2.0
+version: "2.0"
+references:
+  - type: article
+    title: "A Finite Foundation for Quantum Mechanics from Bits and Records"
+    authors:
+      - family-names: Brooke
+        given-names: "Ethan S."
+        orcid: "https://orcid.org/0009-0001-2261-4682"
+    year: 2026
+    doi: 10.5281/zenodo.25728551
