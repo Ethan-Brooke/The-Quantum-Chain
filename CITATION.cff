@@ -10,6 +10,7 @@ authors:
 repository-code: "https://github.com/Ethan-Brooke/The-Quantum-Chain"
 license: Apache-2.0
 version: "2.0"
+doi: 10.5281/zenodo.25022021
 references:
   - type: article
     title: "A Finite Foundation for Quantum Mechanics from Bits and Records"

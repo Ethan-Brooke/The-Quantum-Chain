@@ -1,5 +1,7 @@
 # The Quantum Chain
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25022021.svg)](https://doi.org/10.5281/zenodo.25022021)
+
 *Version 2.0. Quantum mechanics of finite systems from a calculus, eight definitions and one statement about the world. The proofs are checked in Lean 4.*
 
 The Quantum Chain is part of a structural realist program in the foundations of physics. It asks how little has to be assumed in order to obtain quantum mechanics. This version assumes a calculus, in which a physical system is drawn, and one statement:
