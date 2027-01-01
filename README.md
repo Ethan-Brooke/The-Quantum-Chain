@@ -2,6 +2,8 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25022021.svg)](https://doi.org/10.5281/zenodo.25022021)
 
+**Version 2.0** starts from a calculus and one statement about the world. It is on the branch [`foundation`](https://github.com/Ethan-Brooke/The-Quantum-Chain/tree/foundation).
+
 **Website: [ethan-brooke.github.io/The-Quantum-Chain](https://ethan-brooke.github.io/The-Quantum-Chain/)**, the chain as an explorable map, with twenty-four theorem cards. Each card opens into its physics and its math step by step, and names its Lean theorem.
 
 **Looking for Paper 50?** This repository documents the earlier V1.9 construction. For the newer argument from bits and records, see the [interactive walkthrough](https://admissibilityphysics.com/quantum-chain/), [Paper 50 preprint](https://doi.org/10.5281/zenodo.25806138), [Paper 50 Lean files](https://github.com/Ethan-Brooke/A-Finite-Foundation-For-Quantum-Mechanics) and [Prove2Me collection](https://prove2.me/collections/a-finite-foundation-for-quantum-mechanics-from-bits-and-records). The [mission guide](https://admissibilityphysics.com/quantum-chain/#missions) identifies the editions used.
