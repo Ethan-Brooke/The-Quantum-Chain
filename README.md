@@ -63,7 +63,7 @@ The system is therefore found at the first place one time in five, and at the se
 
 The strong reading of "everything" is needed. If it only said that every state and every answer occurs, the square would not follow. The files contain an occupant with this weaker property that is found at the first place half of the time.
 
-[Paper 50](https://doi.org/10.5281/zenodo.25728551) assumes the condition of step 2. Here it follows from the statement about the occupant. Without such a condition or statement the drawing alone does not determine Born's rule, and this remains a theorem.
+Version 2.0 of [Paper 50](https://doi.org/10.5281/zenodo.25728551) gives this argument with its proofs in words. Without such a statement the drawing alone does not determine Born's rule, and this remains a theorem.
 
 ## What is put in, and what is not shown
 
